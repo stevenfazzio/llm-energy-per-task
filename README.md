@@ -10,8 +10,8 @@ only when a more frugal model is good enough. Fixing the quality is what makes
 the comparison mean something, since the most frugal model is always a weak one.
 
 **Status: measured, and the lines are published.** The chart on
-[AI Trends](https://stevenfazzio.com/ai-trends/) still draws the first version
-of them, set by percentage bars (see "Bars and lines"). All 80 models
+[AI Trends](https://stevenfazzio.com/ai-trends/#energy-per-task) draws the
+headline lines, with the range across the five references shaded. All 80 models
 ran on one NVIDIA L40S on 11 October 2026. Two of them turned out to be
 reasoning-only and are left out, which makes the dataset 78 models.
 `results/summary.csv` has every model's scores and energy, and
@@ -183,7 +183,7 @@ line.
 How a bar is chosen and what counts as clearing one were settled before the
 models were measured, so the result could not pick its own bars:
 
-- **Two bars a task are meant for a chart**, named in the `chart` column. One
+- **Two bars a task were meant for a chart**, named in the `chart` column. One
   is the highest bar that some model released in 2023 clears (`2023`), so the
   line starts where the dataset does. The other is the highest that at least
   three models clear (`three_models`). They came out as 0.55 and 0.70 for
@@ -202,7 +202,7 @@ recorded with the kind `near_miss`. It does not move the line. There are 61 of
 them across the grid against 36 straddling steps, so a line is as likely to be
 missing a step by a hair as to have one by a hair.
 
-The tool-call lines want the most care. On the two bars a chart shows, 9 of
+The tool-call lines want the most care. On the two bars marked for a chart, 9 of
 their 10 steps straddle, because 400 items leave an interval nearly as wide as
 the gap between bars.
 

@@ -99,8 +99,8 @@ Decided, with what the full run added:
   4.2x at 0.90 but 22.5x at 0.80), and 90%, 55% and 85% are not alike. The rule
   came after the data and the README says so; it counts as set in advance only
   for what is measured from here on, so do not adjust it after a new run.
-  `frontier.csv` is unchanged, byte for byte, because the `ai-trends` chart
-  reads it. Quote a headline fall only with its range.
+  `frontier.csv` was left unchanged, byte for byte, because the `ai-trends`
+  chart read it at the time. Quote a headline fall only with its range.
 - **Intent scorer, 2026-10-12.** The score is whether the reply names the right
   intent and no other (`names_intent`). A name counts wherever it is written as
   the label is, underscores and all, or when the first line is nothing but the
@@ -204,9 +204,11 @@ What they do not say:
 
 ## Next steps
 
-The `ai-trends` chart is live and still reads the 2023 percentage bars from
-`results/frontier.csv`. Moving it to `matched.csv` is a change in that repo, and
-its page cannot draw a shaded range yet. The one extension discussed, large
+The `ai-trends` chart is live and, since 2026-12-30, reads `results/matched.csv`:
+the headline line for each task, with the range across the five references
+shaded. It reads `summary.csv` for the newest model's date, and no longer reads
+`frontier.csv`. Its note quotes the falls by hand, so when `falls.csv` changes,
+update the note in that repo's `registry.py`. The one extension discussed, large
 models, is described under "Where this is going".
 
 All 14 gated models are measured. The read-only token went to the pod as a
@@ -234,7 +236,7 @@ two or three models from this run beside it, and see the 3% above.
 
 ## Where this is going
 
-`ai-trends` (`~/repos/ai-trends`) will plot the result as a chart, ingesting a
+`ai-trends` (`~/repos/ai-trends`) plots the result as a chart, ingesting a
 CSV published from this repo like any other upstream. That site's rule is that
 it plots other people's published numbers, so this repo is the publisher and
 needs to stand on its own: method, caveats and data all here.
