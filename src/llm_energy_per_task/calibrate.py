@@ -22,7 +22,7 @@ from . import RESULTS, run
 from .energy import GpuMeter
 from .files import write_json
 from .models import Model, load_models
-from .tasks import TASKS, load_items
+from .tasks import DEFAULT, TASKS, load_items
 
 # The small pilot model: the loaded card is the same whichever model it holds,
 # since the engine reserves the same memory each time, and this one loads fastest.
@@ -56,10 +56,11 @@ def calibrate(model: Model, empty_s: float, quiet_s: float) -> dict:
     meter = GpuMeter()
     empty = meter.trace(empty_s)
 
-    answer = run.load_engine(model)
-    for name, task in TASKS.items():
+    engine = run.load_engine(model)
+    for name in DEFAULT:
+        task = TASKS[name]
         prompts = [task.prompt(item) for item in load_items(name)[: run.WARMUP_ITEMS]]
-        answer(prompts, task.max_tokens)
+        engine.answer(prompts, task.max_tokens)
     quiet = meter.trace(quiet_s)
 
     def rounded(rows: Trace) -> list[list]:

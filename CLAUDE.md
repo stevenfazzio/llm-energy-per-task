@@ -17,21 +17,66 @@ any task there was a time when only the biggest models could do it, and this
 dataset catches each line after that expensive beginning. The README says so
 under "Not every open model".
 
+## State (2026-12-30): a second run is prepared, and nothing is rented
+
+Steven approved `docs/next-run-plan.md` on 2026-12-30: three new tasks, 21 more
+models, thinking on for 16 models on `maths` and `code`, and October's tasks
+measured again on vLLM 0.36.0. Everything that needs no GPU is built. **Renting
+the pod needs its own yes**, with the price and the estimate.
+
+What is where:
+
+- October's records moved to `results/2026-10/`. The CSVs in `results/` are
+  copies that the live `ai-trends` chart reads from `main`, so they stay until
+  the new run replaces them. `frontier.py --results results/2026-10` still
+  writes all four byte for byte.
+- The second run writes to `results/`, with answers compressed (`.jsonl.gz`).
+  A model measured with thinking on has `__thinking` after its slug.
+- **Second labels on `intent` wait on Steven.** He judges 100 with
+  `python -m llm_energy_per_task.label_review`, and that writes
+  `data/tasks/intent_accepted.json` if he and Claude disagree on 10 or fewer. It
+  has to be settled before the run. Until then the intent score is the old one.
+  Two Claude judges, each reading blind, differed on 4 of the same 100.
+- `code` has no score until `score_code.py` has run here, in Docker, and
+  `frontier.py` stops and says so. Never run those programs outside it.
+
+What was learnt in preparing it:
+
+- vLLM 0.36.0 takes all of a CUDA card's memory by default, where 0.31.0 took
+  0.92. `run.py` sets 0.92, which October's models are known to load with. If
+  the references show many preemptions, that is the first setting to look at,
+  before anything else is measured. Its wheels are built for CUDA 13.0.
+- **Untested until a pod runs it:** `get_metrics()` with `disable_log_stats=False`,
+  which counts preemptions, and thinking mode. Both were written from the
+  0.36.0 source. The smoke run has to cover them.
+- Some templates open `<think>` in the prompt (LFM2.5-2.6B, Qwen3.5, granite-4.2
+  and others). `run.py` puts the mark back on the stored answer, or a cut-off
+  thought would be scored as an answer. Gemma 4 marks thinking with special
+  tokens, which is why they are kept in that mode.
+- Two of the 21 need `trust_remote_code`: Ling-mini-2.0 and Nanbeige4.3-3B. Their
+  configuration files were read at the pinned commits and only set numbers. The
+  modelling files beside them were not read; vLLM has its own.
+- Nanbeige4.3-3B runs its 22 layers twice, so its energy per parameter will look
+  about double.
+- 256 long answers at once may not fit in the card's memory for models without
+  grouped attention, such as Llama-2-7b. The plan's time estimate does not allow
+  for that, and the check after the five references is where it would show.
+
 ## State (2026-10-12)
 
 The dataset is measured. All 80 loadable models ran on one pod on 2026-10-11
 (`hr1nmckg7ts46y`: one L40S, driver 580.126.09, vLLM 0.31.0), on 2,000 intent
 items, 2,000 extraction items and the 400 tool calls. None failed and none
-timed out. `results/runs/` has the 80 records, `results/outputs/` every raw
-answer, and `results/calibration.json` what the card draws doing nothing.
-Two of the 80 are marked `excluded` in `models.toml` (see below), so the
+timed out. `results/2026-10/` has the 80 records in `runs/`, every raw answer in
+`outputs/`, and what the card draws doing nothing in `calibration.json`.
+Two of the 80 always think and are left out (see below), so the
 dataset is 78 models. `frontier.py` has the bar rule and has been run:
 `results/summary.csv` has 234 rows and `results/frontier.csv` 418 (321 steps,
 36 straddling steps, 61 near misses). Steven is making the chart in an
 `ai-trends` session, so it is not this repo's work.
 
 A four-model pilot came first, on 500 items a task. Its rows are not
-comparable and sit under `results/pilot/`, which `frontier.py` does not read.
+comparable and sit under `results/2026-10/pilot/`, which `frontier.py` does not read.
 That folder also holds the two extra runs of the 0.5B model made for noise.
 
 What the pilot and the full run confirmed:
@@ -128,9 +173,11 @@ Decided, with what the full run added:
   `LiquidAI/LFM2.5-2.6B` always reason and have no switch: their cards say so,
   and the 2.6B's template opens `<think>` itself. The token caps cut off every
   intent and extraction answer mid-thought, so their rows said "could not
-  answer inside the cap", not "cannot do the task". They are marked `excluded`
-  in `models.toml`, which keeps them out of `summary.csv` and out of any later
-  run; their records stay in `results/`. Neither set a step at any bar on the
+  answer inside the cap", not "cannot do the task". They are marked
+  `thinking = "always"` in `models.toml` (until 2026-12-30, `excluded`), which
+  keeps October's rows for them out of `summary.csv`; their records stay in
+  `results/2026-10/`. **Brought back 2026-12-30:** the second run measures both
+  with room to think. Neither set a step at any bar on the
   0.05 grid, so excluding them moved no line. The 8B is capable given room: of
   the 155 tool calls it finished inside 192 tokens, 96.8% were right. No other
   model is a case of this: 17 templates take `enable_thinking` and ran with it
@@ -226,12 +273,13 @@ two or three models from this run beside it, and see the 3% above.
   incomparable. If one must change, every model is measured again.
 - **One GPU model for every run.** Energy on different cards is not comparable;
   `frontier.py` warns if runs span more than one.
-- **Fix scoring bugs by rescoring, not rerunning.** `results/outputs/` holds
+- **Fix scoring bugs by rescoring, not rerunning.** `outputs/` holds
   every raw answer for that reason, and `python -m llm_energy_per_task.rescore`
   redoes the scores from them (`--dry-run` first). Run with no scorer changed
   it reports nothing moved and leaves every file byte for byte as it was; that
   was checked on all 80 records before its first use. It does not touch
-  `results/pilot/`.
+  the pilot. Leave October's scores as published: `--results results/2026-10` is
+  there for `--dry-run`.
 - Smoke runs (`--limit N`) write to `results/smoke/`, which is ignored by git.
 
 ## Where this is going
@@ -248,7 +296,7 @@ scanned for tokens and keys before the push and held none.
 The repo is MIT (`LICENSE`, added 2026-10-12), which covers the code and the
 measurements. The README says what it does not cover: the task items keep
 their datasets' licences (the SQuAD sample is CC BY-SA), and the raw answers
-in `results/outputs/` stay under whatever each model's licence says of its
+in `outputs/` stay under whatever each model's licence says of its
 outputs.
 
 The models' licences were reviewed on 2026-10-12 for anything against
@@ -262,7 +310,11 @@ Falcon licence (Falcon-H1-Tiny; its card links a page of several TII
 licences without saying which, and the Falcon 3 one was read). The Llama and
 Gemma terms were searched for the same clauses, not read end to end. What
 several do restrict is using outputs to train or improve another model, which
-is why the README keeps the raw answers out of the MIT grant. This is a
+is why the README keeps the raw answers out of the MIT grant. The seven of the
+second run's 21 with terms of their own were read on 2026-12-30, and none limits
+publishing either: LFM Open License (LFM2-8B-A1B, LFM3), Tongyi Qianwen
+(Qwen1.5-MoE), DeepSeek's (V2-Lite, coder-1.3b), Llama 2 (CodeLlama) and Stability
+AI's non-commercial research licence (stablelm-2-zephyr). This is a
 reading, not legal advice.
 
 Discussed on 2026-10-12 and put off: measuring a handful of large open models,

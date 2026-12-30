@@ -3,7 +3,8 @@
 Every raw answer is kept in results/outputs, so changing how an answer is
 scored needs no GPU. This works each answer's scores out again and rewrites
 them, there and in the run files. Energy, tokens and everything else that was
-measured are left exactly as they were.
+measured are left exactly as they were. So are the verdicts on programs, which
+come from running them: score_code.py is what redoes those.
 
     uv run python -m llm_energy_per_task.rescore --dry-run   # say what would change
     uv run python -m llm_energy_per_task.rescore
@@ -16,7 +17,7 @@ import json
 from pathlib import Path
 
 from . import RESULTS
-from .files import read_jsonl, write_json, write_jsonl
+from .files import answers_file, read_jsonl, write_json, write_jsonl
 from .run import answer_row, task_scores
 from .tasks import TASKS, load_items
 
@@ -35,7 +36,9 @@ def rescore(root: Path, write: bool = True) -> list[tuple[str, str, str, float, 
         run = json.loads(path.read_text())
         for name, entry in run["tasks"].items():
             task = TASKS[name]
-            answers = root / "outputs" / path.stem / f"{name}.jsonl"
+            if task.score is None:
+                continue
+            answers = answers_file(root, path.stem, name)
             before_rows = read_jsonl(answers)
             if len(before_rows) != entry["items"]:
                 raise ValueError(f"{answers}: {len(before_rows)} answers, not {entry['items']}")
@@ -62,9 +65,10 @@ def rescore(root: Path, write: bool = True) -> list[tuple[str, str, str, float, 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--dry-run", action="store_true", help="report, and write nothing")
+    parser.add_argument("--results", type=Path, default=RESULTS, help="which results to rescore")
     args = parser.parse_args()
 
-    moved = rescore(RESULTS, write=not args.dry_run)
+    moved = rescore(args.results, write=not args.dry_run)
     for model, name, metric, before, after in moved:
         print(f"{name:11s} {model:44s} {before:.4f} -> {after:.4f}  ({metric})")
     print(f"{len(moved)} scores {'would move' if args.dry_run else 'moved'}")

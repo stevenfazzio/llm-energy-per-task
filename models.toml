@@ -1,4 +1,4 @@
-# The models to measure: instruction-tuned and open-weight. They stop at about 15B
+# The models to measure: instruction-tuned and open-weight. They stop at about 16B
 # parameters because that is what the one card they are measured on can hold, not
 # because larger models are out of scope.
 #
@@ -11,7 +11,10 @@
 #   released = 2025-03-12      when the repo's creation date is not the launch date
 #   params = 6_740_000_000     when the repo publishes no parameter count
 #   trust_remote_code = true   when the engine cannot load the model without it
-#   excluded = "why"           left out of the dataset, and not measured again
+#   sparse = true              a mixture of experts: part of it works on each token
+#   thinking = "switch"        can reason first; measured again with that turned on
+#   thinking = "always"        cannot answer without reasoning; only measured so
+#   retired = "why"            not measured in new runs; what was measured stands
 
 # --- 2023 ---------------------------------------------------------------------
 [[model]]
@@ -20,6 +23,7 @@ id = "tiiuae/falcon-7b-instruct"
 id = "meta-llama/Llama-2-7b-chat-hf"
 [[model]]
 id = "meta-llama/Llama-2-13b-chat-hf"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "mistralai/Mistral-7B-Instruct-v0.1"
 [[model]]
@@ -33,6 +37,19 @@ pilot = true
 id = "microsoft/phi-2"
 [[model]]
 id = "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+[[model]]
+id = "codellama/CodeLlama-7b-Instruct-hf"
+[[model]]
+id = "teknium/OpenHermes-2.5-Mistral-7B"
+[[model]]
+id = "openchat/openchat_3.5"
+params = 7_241_748_480
+[[model]]
+id = "deepseek-ai/deepseek-coder-1.3b-instruct"
+[[model]]
+id = "GeneZC/MiniChat-3B"
+[[model]]
+id = "01-ai/Yi-6B-Chat"
 
 # --- 2024 ---------------------------------------------------------------------
 [[model]]
@@ -45,6 +62,7 @@ id = "Qwen/Qwen1.5-4B-Chat"
 id = "Qwen/Qwen1.5-7B-Chat"
 [[model]]
 id = "Qwen/Qwen1.5-14B-Chat"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "google/gemma-2b-it"
 [[model]]
@@ -55,6 +73,7 @@ id = "meta-llama/Meta-Llama-3-8B-Instruct"
 id = "microsoft/Phi-3-mini-4k-instruct"
 [[model]]
 id = "microsoft/Phi-3-medium-4k-instruct"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "mistralai/Mistral-7B-Instruct-v0.3"
 pilot = true
@@ -76,6 +95,7 @@ id = "HuggingFaceTB/SmolLM-1.7B-Instruct"
 id = "google/gemma-2-2b-it"
 [[model]]
 id = "mistralai/Mistral-Nemo-Instruct-2407"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "meta-llama/Llama-3.1-8B-Instruct"
 [[model]]
@@ -92,6 +112,7 @@ pilot = true
 id = "Qwen/Qwen2.5-7B-Instruct"
 [[model]]
 id = "Qwen/Qwen2.5-14B-Instruct"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "meta-llama/Llama-3.2-1B-Instruct"
 [[model]]
@@ -104,6 +125,26 @@ id = "HuggingFaceTB/SmolLM2-360M-Instruct"
 id = "HuggingFaceTB/SmolLM2-1.7B-Instruct"
 [[model]]
 id = "microsoft/phi-4"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
+[[model]]
+id = "h2oai/h2o-danube-1.8b-chat"
+[[model]]
+id = "stabilityai/stablelm-2-zephyr-1_6b"
+[[model]]
+id = "Qwen/Qwen1.5-MoE-A2.7B-Chat"
+sparse = true
+[[model]]
+id = "deepseek-ai/DeepSeek-V2-Lite-Chat"
+sparse = true
+[[model]]
+id = "allenai/OLMoE-1B-7B-0924-Instruct"
+sparse = true
+[[model]]
+id = "ibm-granite/granite-3.1-1b-a400m-instruct"
+sparse = true
+[[model]]
+id = "ibm-granite/granite-3.1-3b-a800m-instruct"
+sparse = true
 
 # --- 2025 ---------------------------------------------------------------------
 [[model]]
@@ -116,18 +157,24 @@ id = "google/gemma-3-1b-it"
 id = "google/gemma-3-4b-it"
 [[model]]
 id = "google/gemma-3-12b-it"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "Qwen/Qwen3-0.6B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3-1.7B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3-4B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3-8B"
 [[model]]
 id = "Qwen/Qwen3-14B"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "HuggingFaceTB/SmolLM3-3B"
+thinking = "switch"
 [[model]]
 id = "LiquidAI/LFM2-350M"
 [[model]]
@@ -140,38 +187,62 @@ id = "LiquidAI/LFM2-2.6B"
 id = "ibm-granite/granite-4.0-micro"
 [[model]]
 id = "ibm-granite/granite-4.0-h-tiny"
+sparse = true
 [[model]]
 id = "mistralai/Ministral-3-3B-Instruct-2512"
 [[model]]
 id = "mistralai/Ministral-3-8B-Instruct-2512"
 [[model]]
 id = "mistralai/Ministral-3-14B-Instruct-2512"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "allenai/Olmo-3-7B-Instruct"
+[[model]]
+id = "allenai/OLMoE-1B-7B-0125-Instruct"
+sparse = true
+[[model]]
+id = "baidu/ERNIE-4.5-0.3B-PT"
+[[model]]
+id = "microsoft/Phi-mini-MoE-instruct"
+sparse = true
+[[model]]
+id = "inclusionAI/Ling-mini-2.0"
+sparse = true
+trust_remote_code = true
+[[model]]
+id = "LiquidAI/LFM2-8B-A1B"
+sparse = true
 
 # --- 2026 ---------------------------------------------------------------------
 [[model]]
 id = "tiiuae/Falcon-H1-Tiny-90M-Instruct"
 [[model]]
 id = "Qwen/Qwen3.5-0.8B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3.5-2B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3.5-4B"
+thinking = "switch"
 [[model]]
 id = "Qwen/Qwen3.5-9B"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "google/gemma-4-E2B-it"
+thinking = "switch"
 [[model]]
 id = "google/gemma-4-E4B-it"
 [[model]]
 id = "google/gemma-4-12B-it"
+retired = "dense and over 9.5B: without it, October's matched lines are the same"
 [[model]]
 id = "ibm-granite/granite-4.1-3b"
 [[model]]
 id = "ibm-granite/granite-4.1-8b"
 [[model]]
 id = "ibm-granite/granite-4.2-3b"
+thinking = "switch"
 [[model]]
 id = "ibm-granite/granite-4.2-8b"
 [[model]]
@@ -180,11 +251,25 @@ id = "LiquidAI/LFM2.5-350M"
 id = "LiquidAI/LFM2.5-230M"
 [[model]]
 id = "LiquidAI/LFM2.5-8B-A1B"
-excluded = "always reasons before it answers, and has no switch"
+sparse = true
+thinking = "always"
 [[model]]
 id = "LiquidAI/LFM2.5-2.6B"
-excluded = "always reasons before it answers, and has no switch"
+thinking = "always"
 [[model]]
 id = "openbmb/MiniCPM5-1B"
+thinking = "switch"
 [[model]]
 id = "openbmb/MiniCPM5-2B"
+thinking = "switch"
+[[model]]
+id = "LiquidAI/LFM3-1.7B"
+thinking = "switch"
+[[model]]
+id = "openbmb/MiniCPM5-15B-A2.5B"
+sparse = true
+thinking = "switch"
+[[model]]
+id = "Nanbeige/Nanbeige4.3-3B"
+trust_remote_code = true
+thinking = "switch"

@@ -10,10 +10,27 @@ from __future__ import annotations
 
 from .. import TASK_DATA
 from ..files import read_jsonl
-from . import extraction, intent, toolcall
+from . import code, extraction, intent, maths, toolcall, toolchoice
 from .base import Task, strip_thinking
 
-TASKS: dict[str, Task] = {task.name: task for task in (intent.TASK, extraction.TASK, toolcall.TASK)}
+TASKS: dict[str, Task] = {
+    task.name: task
+    for task in (
+        intent.TASK,
+        extraction.TASK,
+        toolcall.TASK,
+        toolchoice.TASK,
+        maths.TASK,
+        code.TASK,
+        maths.EASIER,
+        maths.HARDER,
+    )
+}
+# What a run measures unless told otherwise. The other two maths sets are spares.
+DEFAULT = ("intent", "extraction", "toolcall", "toolchoice", "maths", "code")
+# What a model that can reason is measured on again with its reasoning on. On the
+# others there is nothing to work out, and reasoning only costs more.
+THINKING = ("maths", "code")
 
 
 def load_items(name: str) -> list[dict]:
@@ -25,4 +42,4 @@ def load_items(name: str) -> list[dict]:
     return read_jsonl(path)
 
 
-__all__ = ["TASKS", "Task", "load_items", "strip_thinking"]
+__all__ = ["DEFAULT", "TASKS", "THINKING", "Task", "load_items", "strip_thinking"]

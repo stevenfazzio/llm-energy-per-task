@@ -1,4 +1,20 @@
 {
+ "01-ai/Yi-6B-Chat": {
+  "created": "2023-11-22",
+  "params": 6061035520,
+  "revision": "2dbf63b0cb7bc493c0243502c6e6111a36e3a093",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "GeneZC/MiniChat-3B": {
+  "created": "2023-11-11",
+  "params": 3020442624,
+  "revision": "5b9109277d6cc23013f741f4fe93414d6f33c2c2",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
  "HuggingFaceH4/zephyr-7b-beta": {
   "created": "2023-10-26",
   "params": 7241732096,
@@ -95,6 +111,14 @@
   "chat_template": true,
   "license": "other"
  },
+ "LiquidAI/LFM2-8B-A1B": {
+  "created": "2025-10-07",
+  "params": 8339929856,
+  "revision": "7ed1404fdf502a5446c1b67d4fe1533158d6f2ad",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
+ },
  "LiquidAI/LFM2.5-2.6B": {
   "created": "2026-07-28",
   "params": 2697198592,
@@ -126,6 +150,22 @@
   "gated": false,
   "chat_template": true,
   "license": "other"
+ },
+ "LiquidAI/LFM3-1.7B": {
+  "created": "2026-10-23",
+  "params": 1728801536,
+  "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
+ },
+ "Nanbeige/Nanbeige4.3-3B": {
+  "created": "2026-12-08",
+  "params": 4169800704,
+  "revision": "1839e48bbb22c1991b1b7ff53122a26d981fc82d",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
  },
  "Qwen/Qwen1.5-0.5B-Chat": {
   "created": "2024-01-31",
@@ -163,6 +203,14 @@
   "created": "2024-01-30",
   "params": 7721324544,
   "revision": "5f4f5e69ac7f1d508f8369e977de208b4803444b",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
+ },
+ "Qwen/Qwen1.5-MoE-A2.7B-Chat": {
+  "created": "2024-03-14",
+  "params": 14315784192,
+  "revision": "ec052fda178e241c7c443468d2fa1db6618996be",
   "gated": false,
   "chat_template": true,
   "license": "other"
@@ -311,6 +359,22 @@
   "chat_template": true,
   "license": "apache-2.0"
  },
+ "allenai/OLMoE-1B-7B-0125-Instruct": {
+  "created": "2025-01-27",
+  "params": 6919161856,
+  "revision": "b89a7c4bc24fb9e55ce2543c9458ce0ca5c4650e",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "allenai/OLMoE-1B-7B-0924-Instruct": {
+  "created": "2024-08-13",
+  "params": 6919161856,
+  "revision": "7f1c97f440f06ce36705e4f2b843edb5925f4498",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
  "allenai/Olmo-3-7B-Instruct": {
   "created": "2025-11-19",
   "params": 7298011136,
@@ -318,6 +382,38 @@
   "gated": false,
   "chat_template": true,
   "license": "apache-2.0"
+ },
+ "baidu/ERNIE-4.5-0.3B-PT": {
+  "created": "2025-06-28",
+  "params": 360748032,
+  "revision": "b565cf6caebdb7a1eadf00100857b1ed5e044f12",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "codellama/CodeLlama-7b-Instruct-hf": {
+  "created": "2023-08-24",
+  "params": 6738546688,
+  "revision": "22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed",
+  "gated": false,
+  "chat_template": true,
+  "license": "llama2"
+ },
+ "deepseek-ai/DeepSeek-V2-Lite-Chat": {
+  "created": "2024-05-15",
+  "params": 15706484224,
+  "revision": "85864749cd611b4353ce1decdb286193298f64c7",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
+ },
+ "deepseek-ai/deepseek-coder-1.3b-instruct": {
+  "created": "2023-10-29",
+  "params": 1346471936,
+  "revision": "e063262dac8366fc1f28a4da0ff3c50ea66259ca",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
  },
  "google/gemma-2-2b-it": {
   "created": "2024-07-16",
@@ -407,6 +503,30 @@
   "chat_template": true,
   "license": "gemma"
  },
+ "h2oai/h2o-danube-1.8b-chat": {
+  "created": "2024-01-25",
+  "params": 1831201280,
+  "revision": "ff4789b36ed0875184b8c67697e434dbd63bb04f",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "ibm-granite/granite-3.1-1b-a400m-instruct": {
+  "created": "2024-12-06",
+  "params": 1334628352,
+  "revision": "0da7a48b0276d500ce5922fd2b33944091fc6c09",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "ibm-granite/granite-3.1-3b-a800m-instruct": {
+  "created": "2024-12-06",
+  "params": 3298793472,
+  "revision": "a02780686e08a03fe0d2679a293b5c74a90efa89",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
  "ibm-granite/granite-4.0-h-tiny": {
   "created": "2025-09-16",
   "params": 6939037248,
@@ -454,6 +574,14 @@
   "gated": false,
   "chat_template": true,
   "license": "apache-2.0"
+ },
+ "inclusionAI/Ling-mini-2.0": {
+  "created": "2025-09-08",
+  "params": 16255643392,
+  "revision": "a810f6416bc4e1e29c9d7f271dd2fa7e56e71eab",
+  "gated": false,
+  "chat_template": true,
+  "license": "mit"
  },
  "meta-llama/Llama-2-13b-chat-hf": {
   "created": "2023-07-13",
@@ -535,6 +663,14 @@
   "chat_template": true,
   "license": "mit"
  },
+ "microsoft/Phi-mini-MoE-instruct": {
+  "created": "2025-06-23",
+  "params": 7647632704,
+  "revision": "f620b32c0d3e8f7e76f57ccdaa88e0df8bc8bfcd",
+  "gated": false,
+  "chat_template": true,
+  "license": "mit"
+ },
  "microsoft/phi-2": {
   "created": "2023-12-13",
   "params": 2779683840,
@@ -607,6 +743,14 @@
   "chat_template": true,
   "license": "apache-2.0"
  },
+ "openbmb/MiniCPM5-15B-A2.5B": {
+  "created": "2026-11-18",
+  "params": 15002556640,
+  "revision": "060a32668a2363f99451509bac436c103e7c5268",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
  "openbmb/MiniCPM5-1B": {
   "created": "2026-05-21",
   "params": 1080632832,
@@ -623,6 +767,22 @@
   "chat_template": true,
   "license": "apache-2.0"
  },
+ "openchat/openchat_3.5": {
+  "created": "2023-10-30",
+  "params": null,
+  "revision": "0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
+ },
+ "stabilityai/stablelm-2-zephyr-1_6b": {
+  "created": "2024-01-19",
+  "params": 1644515328,
+  "revision": "2f275b1127d59fc31e4f7c7426d528768ada9ea4",
+  "gated": false,
+  "chat_template": true,
+  "license": "other"
+ },
  "stabilityai/stablelm-zephyr-3b": {
   "created": "2023-11-21",
   "params": 2795443200,
@@ -630,6 +790,14 @@
   "gated": false,
   "chat_template": true,
   "license": "other"
+ },
+ "teknium/OpenHermes-2.5-Mistral-7B": {
+  "created": "2023-10-29",
+  "params": 7241748480,
+  "revision": "24c0bea14d53e6f67f1fbe2eca5bfe7cae389b33",
+  "gated": false,
+  "chat_template": true,
+  "license": "apache-2.0"
  },
  "tiiuae/Falcon-H1-Tiny-90M-Instruct": {
   "created": "2026-01-12",

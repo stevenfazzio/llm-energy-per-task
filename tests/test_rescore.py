@@ -50,6 +50,7 @@ def test_scores_are_redone_and_measurements_left_alone(stale):
         "output",
         "score",
         "first_line",
+        "original_label",
         "prompt_tokens",
         "output_tokens",
         "finish_reason",
@@ -59,7 +60,7 @@ def test_scores_are_redone_and_measurements_left_alone(stale):
     entry = json.loads((stale / "runs" / "example__m.json").read_text())["tasks"]["intent"]
     assert entry["metric"] == "names_intent"
     assert entry["score"] == 2 / 3
-    assert entry["also"] == {"first_line": 1 / 3}
+    assert entry["also"] == {"first_line": 1 / 3, "original_label": 2 / 3}
     assert entry["joules_per_item"] == 1.5
 
 

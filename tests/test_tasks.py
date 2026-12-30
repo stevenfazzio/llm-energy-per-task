@@ -1,10 +1,23 @@
-from llm_energy_per_task.tasks import extraction, intent, strip_thinking, toolcall
+import json
+
+from llm_energy_per_task.tasks import (
+    code,
+    extraction,
+    intent,
+    maths,
+    strip_thinking,
+    toolcall,
+    toolchoice,
+)
 
 
 def test_strip_thinking_removes_closed_and_unclosed_blocks():
     assert strip_thinking("<think>hmm</think>\ncard_arrival") == "card_arrival"
     assert strip_thinking("<think>never finished") == ""
     assert strip_thinking("no reasoning here") == "no reasoning here"
+    # Gemma's way of marking it.
+    assert strip_thinking("<|channel>thought\nhm\n<channel|>Answer: 4") == "Answer: 4"
+    assert strip_thinking("<|channel>thought\nnever finished 12") == ""
 
 
 def test_intent_credits_the_right_label_however_it_is_wrapped():
@@ -135,3 +148,68 @@ def test_toolcall_checks_a_list_of_dicts_element_by_element():
     assert toolcall.score(item, answer(("age", "25"), ("job", "Engineer"))) == 1.0
     assert toolcall.score(item, answer(("age", "25"))) == 0.0
     assert toolcall.score(item, answer(("age", "30"), ("job", "engineer"))) == 0.0
+
+
+def test_intent_accepts_a_second_label_only_where_a_review_found_one(monkeypatch):
+    monkeypatch.setattr(intent, "_also_accepted", lambda: {"a": ["card_delivery_estimate"]})
+    reviewed, other = ({"id": i, "label": "card_arrival"} for i in ("a", "b"))
+    assert intent.score(reviewed, "card_delivery_estimate") == 1.0
+    assert intent.score(reviewed, "card_arrival") == 1.0
+    assert intent.score(other, "card_delivery_estimate") == 0.0
+    # Naming both is still a hedge, and the old score is kept beside the new one.
+    assert intent.score(reviewed, "card_arrival or card_delivery_estimate") == 0.0
+    assert intent.TASK.also["original_label"](reviewed, "card_delivery_estimate") == 0.0
+
+
+def test_maths_reads_the_answer_line_and_falls_back_on_the_last_number():
+    item = {"answer": 1234}
+    for answer in [
+        "First 1000, then 234 more.\nAnswer: 1234",
+        "**Answer:** $1,234.00.",
+        "Answer: 1000 + 234 = 1234 dollars",
+        "The answer is 1234 rolls in 5 bags.",
+        "So she has \\boxed{1234}",
+        "1000 plus 234 is 1234.",
+        "Answer: 7\nThat was wrong.\nAnswer: 1234",
+    ]:
+        assert maths.score(item, answer) == 1.0, answer
+    for answer in ["", "no idea", "Answer: 123", "Answer: 1234.5", "Answer: -1234", "1234 or 7"]:
+        assert maths.score(item, answer) == 0.0, answer
+    assert maths.as_asked(item, "1000 plus 234 is 1234.") == 0.0
+
+
+def test_maths_works_out_whole_answers_or_none():
+    assert maths.work_out("(a*b-c)/d", {"a": 5, "b": 12, "c": 20, "d": 4}) == 10
+    assert maths.work_out("(a*b-c)/d", {"a": 5, "b": 12, "c": 21, "d": 4}) is None
+    # Whole in the end and not on the way: half a box was paid for.
+    assert maths.work_out("a/2*c", {"a": 3, "c": 2}) is None
+    assert maths.work_out("a-c", {"a": 3, "c": 5}) is None
+    assert maths.template("two_trains-3") == "two_trains"
+
+
+def test_toolchoice_wants_the_right_function_and_the_right_arguments():
+    functions = [{"name": "add"}, {"name": "take"}]
+    item = {"functions": functions, "name": "take", "expected": {"n": [2]}, "request": "take 2"}
+
+    def call(name, n):
+        return json.dumps({"name": name, "arguments": {"n": n}})
+
+    assert toolchoice.score(item, call("take", 2)) == 1.0
+    assert toolchoice.score(item, call("take", 3)) == 0.0
+    assert toolchoice.score(item, call("add", 2)) == 0.0
+    assert toolchoice.right_function(item, call("take", 3)) == 1.0
+    assert toolchoice.score(item, "take two") == 0.0
+
+
+def test_code_finds_the_program_in_a_reply():
+    item = {"function": "area", "before": "import math\n"}
+    wanted = "def area(r):\n    return math.pi * r * r\n"
+    for reply in [
+        f"Sure:\n```python\n{wanted}```\nThis uses pi.",
+        f"```\nprint('usage')\n```\n```py\n{wanted}```",
+        f"```python\n{wanted}",  # cut off before the block was closed
+        wanted,
+    ]:
+        assert code.program(item, reply).strip() == f"import math\n\n{wanted}".strip(), reply
+    # An answer that never defines it still goes to the tests, which it fails.
+    assert "42" in code.program(item, "```python\n42\n```")

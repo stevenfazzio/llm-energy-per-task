@@ -22,6 +22,8 @@ from .files import write_json
 
 REGISTRY = ROOT / "models.toml"
 LOCK = ROOT / "models.lock.json"
+# Marks the files of a model measured with its reasoning on.
+THINKING_SUFFIX = "__thinking"
 
 
 @dataclass(frozen=True)
@@ -37,13 +39,21 @@ class Model:
     license: str | None
     pilot: bool = False
     trust_remote_code: bool = False
-    # Why the model is left out of the dataset, when it is. Its records, if it
-    # was measured before that was known, stay where they are.
-    excluded: str | None = None
+    # How it reasons before answering: "switch" when its template can turn that on
+    # and off, "always" when it cannot be turned off, None when it does not.
+    thinking: str | None = None
+    # Whether only some of its parameters work on each token (mixture of experts).
+    sparse: bool = False
+    # Why new runs do not measure it, when they do not. What was measured stands.
+    retired: str | None = None
 
     @property
     def slug(self) -> str:
         return self.id.replace("/", "__")
+
+    def entry(self, thinking: bool) -> str:
+        """What this model's files are called, measured with reasoning on or off."""
+        return f"{self.slug}{THINKING_SUFFIX}" if thinking else self.slug
 
 
 def _entries() -> list[dict]:
@@ -82,7 +92,9 @@ def load_models() -> list[Model]:
                 license=facts["license"],
                 pilot=entry.get("pilot", False),
                 trust_remote_code=entry.get("trust_remote_code", False),
-                excluded=entry.get("excluded"),
+                thinking=entry.get("thinking"),
+                sparse=entry.get("sparse", False),
+                retired=entry.get("retired"),
             )
         )
     return models

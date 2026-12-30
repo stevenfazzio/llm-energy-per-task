@@ -9,6 +9,7 @@ import pytest
 from test_run import MODEL
 
 from llm_energy_per_task import frontier, run_all
+from llm_energy_per_task.models import load_models
 
 
 def test_skip_reasons(tmp_path, monkeypatch):
@@ -23,8 +24,15 @@ def test_skip_reasons(tmp_path, monkeypatch):
         replace(MODEL, chat_template=False), tmp_path, limit, False
     )
 
-    left_out = replace(MODEL, excluded="reasons, with no switch")
-    assert "reasons" in run_all.skip_reason(left_out, tmp_path, limit, True)
+    retired = replace(MODEL, retired="too big to matter")
+    assert "too big" in run_all.skip_reason(retired, tmp_path, limit, True)
+
+    # Reasoning is measured apart: only for the models marked for it, and for one
+    # that cannot answer without, only so.
+    always, switch = replace(MODEL, thinking="always"), replace(MODEL, thinking="switch")
+    for model, off, on in ((MODEL, True, False), (always, False, True), (switch, True, True)):
+        assert (run_all.skip_reason(model, tmp_path, limit) is None) == off
+        assert (run_all.skip_reason(model, tmp_path, limit, thinking=True) is None) == on
 
     gated = replace(MODEL, gated=True)
     assert "HF_TOKEN" in run_all.skip_reason(gated, tmp_path, limit, False)
@@ -39,6 +47,17 @@ def test_skip_reasons(tmp_path, monkeypatch):
     (tmp_path / "runs").mkdir()
     (tmp_path / "runs" / f"{MODEL.slug}.json").write_text("{}")
     assert run_all.skip_reason(MODEL, tmp_path, limit, True) == "already measured"
+    assert run_all.skip_reason(MODEL, tmp_path, limit, True, again=True) is None
+    # Being measured one way is not being measured the other.
+    assert run_all.skip_reason(switch, tmp_path, limit, True, thinking=True) is None
+
+
+def test_the_sets_a_run_is_made_of():
+    models = load_models()
+    picked = {name: [m.id for m in models if test(m)] for name, test in run_all.SETS.items()}
+    assert set(picked["references"]) == set(frontier.REFERENCES)
+    assert len(picked["sparse"]) == 12
+    assert len(picked["all"]) == len(models)
 
 
 def test_a_timeout_takes_the_whole_process_tree_with_it(tmp_path):
@@ -96,10 +115,9 @@ def test_summary_reads_run_files_and_prefers_the_registry_date(tmp_path, monkeyp
     }
     (tmp_path / "runs").mkdir()
     (tmp_path / "runs" / f"{MODEL.slug}.json").write_text(json.dumps(run))
-    monkeypatch.setattr(frontier, "RESULTS", tmp_path)
 
     monkeypatch.setattr(frontier, "load_models", lambda: [MODEL])
-    (row,) = frontier.summary()
+    (row,) = frontier.summary(tmp_path)
     assert row["released"] == MODEL.released
     assert row["wh_per_1000_items"] == 1.0
     assert row["token_f1"] == 0.5
@@ -108,14 +126,14 @@ def test_summary_reads_run_files_and_prefers_the_registry_date(tmp_path, monkeyp
     assert frontier.per_unit_of_work(3.6, None, 400.0) is None  # no parameter count published
 
     monkeypatch.setattr(frontier, "load_models", lambda: [])
-    assert frontier.summary()[0]["released"] == "2024-12-25"
+    assert frontier.summary(tmp_path)[0]["released"] == "2024-12-25"
 
-    # A model the registry leaves out keeps its run file and has no row.
-    monkeypatch.setattr(frontier, "load_models", lambda: [replace(MODEL, excluded="reasons")])
-    assert frontier.summary() == []
+    # A model that always reasons, measured as if it did not, keeps its run file and has no row.
+    monkeypatch.setattr(frontier, "load_models", lambda: [replace(MODEL, thinking="always")])
+    assert frontier.summary(tmp_path) == []
     monkeypatch.setattr(frontier, "load_models", lambda: [MODEL])
 
-    monkeypatch.setattr("sys.argv", ["frontier"])
+    monkeypatch.setattr("sys.argv", ["frontier", "--results", str(tmp_path)])
     frontier.main()
     lines = (tmp_path / "frontier.csv").read_text().splitlines()
     assert lines[0].startswith("bar,chart,kind,task,model")

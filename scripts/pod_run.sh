@@ -3,8 +3,9 @@
 # measures a set of models. Safe to run again after an interruption -- models
 # already measured are skipped.
 #
-#   bash scripts/pod_run.sh pilot
+#   bash scripts/pod_run.sh references
 #   bash scripts/pod_run.sh all --max-hours 8
+#   bash scripts/pod_run.sh all --thinking
 #   bash scripts/pod_run.sh calibrate     # what the card draws doing nothing; run it last
 set -euo pipefail
 

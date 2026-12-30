@@ -4,8 +4,9 @@ Resumable: a model with a run file is skipped, so a pod that dies partway costs
 only the model it was on. A model that fails is recorded and passed over rather
 than ending the run, and stays passed over until --retry-failed.
 
-    uv run python -m llm_energy_per_task.run_all --set pilot
+    uv run python -m llm_energy_per_task.run_all --set references
     uv run python -m llm_energy_per_task.run_all --set all --max-hours 8
+    uv run python -m llm_energy_per_task.run_all --set all --thinking
 """
 
 from __future__ import annotations
@@ -21,11 +22,21 @@ import time
 from pathlib import Path
 
 from .files import write_atomic
+from .frontier import REFERENCES
 from .models import Model, load_models
 from .run import results_root
 
 # What fits on one 48 GB card at 16 bits per weight, with room to work.
-MAX_PARAMS = 15_000_000_000
+MAX_PARAMS = 16_500_000_000
+
+# Which models each --set names. The references come first in a run, because the
+# lines are measured against them and they show whether a task works at all.
+SETS = {
+    "references": lambda model: model.id in REFERENCES,
+    "sparse": lambda model: model.sparse,
+    "pilot": lambda model: model.pilot,
+    "all": lambda model: True,
+}
 
 
 def weights_dir(model: Model) -> Path:
@@ -58,12 +69,23 @@ def run_model(command: list[str], log: Path, timeout_s: float) -> int | str:
             process.wait()
 
 
-def skip_reason(model: Model, root: Path, max_params: int, retry_failed: bool) -> str | None:
-    if model.excluded:
-        return f"excluded: {model.excluded}"
-    if (root / "runs" / f"{model.slug}.json").exists():
+def skip_reason(
+    model: Model,
+    root: Path,
+    max_params: int,
+    retry_failed: bool = False,
+    thinking: bool = False,
+    again: bool = False,
+) -> str | None:
+    if model.retired:
+        return f"retired: {model.retired}"
+    if thinking and not model.thinking:
+        return "not measured with reasoning on"
+    if not thinking and model.thinking == "always":
+        return "always reasons, so only measured with reasoning on"
+    if (root / "runs" / f"{model.entry(thinking)}.json").exists() and not again:
         return "already measured"
-    if (root / "failed" / f"{model.slug}.txt").exists() and not retry_failed:
+    if (root / "failed" / f"{model.entry(thinking)}.txt").exists() and not retry_failed:
         return "failed before (--retry-failed to try again)"
     if model.params and model.params > max_params:
         return f"over {max_params / 1e9:g}B parameters"
@@ -77,12 +99,15 @@ def skip_reason(model: Model, root: Path, max_params: int, retry_failed: bool) -
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     choice = parser.add_mutually_exclusive_group(required=True)
-    choice.add_argument("--set", choices=["pilot", "all"])
+    choice.add_argument("--set", choices=list(SETS))
     choice.add_argument("--models", help="comma-separated model ids")
     parser.add_argument("--max-params", type=float, default=MAX_PARAMS)
     parser.add_argument("--max-hours", type=float, help="start no new model after this long")
     parser.add_argument("--timeout-min", type=float, default=40, help="per model")
     parser.add_argument("--retry-failed", action="store_true")
+    parser.add_argument("--again", action="store_true", help="replace runs already there")
+    parser.add_argument("--thinking", action="store_true", help="passed to run.py")
+    parser.add_argument("--tasks", help="passed to run.py")
     parser.add_argument("--keep-weights", action="store_true", help="leave downloads in place")
     parser.add_argument("--limit", type=int, help="passed to run.py: smoke test on N items")
     args = parser.parse_args()
@@ -94,15 +119,17 @@ def main() -> None:
         if unknown:
             parser.error(f"not in models.toml: {unknown}")
         models = [m for m in models if m.id in wanted]
-    elif args.set == "pilot":
-        models = [m for m in models if m.pilot]
+    else:
+        models = [m for m in models if SETS[args.set](m)]
     # Smallest first: if the budget runs out, it runs out on the costly ones.
     models.sort(key=lambda m: (m.params is None, m.params or 0))
 
     root = results_root(args.limit)
     todo = []
     for model in models:
-        reason = skip_reason(model, root, int(args.max_params), args.retry_failed)
+        reason = skip_reason(
+            model, root, int(args.max_params), args.retry_failed, args.thinking, args.again
+        )
         if reason:
             print(f"skip {model.id}: {reason}")
         else:
@@ -120,19 +147,24 @@ def main() -> None:
         command = [sys.executable, "-m", "llm_energy_per_task.run", "--model", model.id]
         if args.limit:
             command += ["--limit", str(args.limit)]
-        log = root / "logs" / f"{model.slug}.log"
+        if args.tasks:
+            command += ["--tasks", args.tasks]
+        if args.thinking:
+            command += ["--thinking"]
+        entry = model.entry(args.thinking)
+        log = root / "logs" / f"{entry}.log"
         log.parent.mkdir(parents=True, exist_ok=True)
         started = time.monotonic()
         code = run_model(command, log, args.timeout_min * 60)
         minutes = (time.monotonic() - started) / 60
 
         if code == 0:
-            (root / "failed" / f"{model.slug}.txt").unlink(missing_ok=True)
+            (root / "failed" / f"{entry}.txt").unlink(missing_ok=True)
             outcome = "ok"
         else:
             failed.append(model.id)
             tail = "\n".join(log.read_text().splitlines()[-40:])
-            write_atomic(root / "failed" / f"{model.slug}.txt", f"exit {code}\n\n{tail}\n")
+            write_atomic(root / "failed" / f"{entry}.txt", f"exit {code}\n\n{tail}\n")
             outcome = f"FAILED ({code}); see {log}"
         if not args.keep_weights:
             shutil.rmtree(weights_dir(model), ignore_errors=True)

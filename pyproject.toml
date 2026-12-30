@@ -11,7 +11,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Only the pod needs the inference engine; it has no macOS build worth installing.
-gpu = ["vllm==0.31.0; sys_platform == 'linux'"]
+gpu = ["vllm==0.36.0; sys_platform == 'linux'"]
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.6"]
@@ -28,6 +28,8 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
+# A table of sentences, one line each, and easier to check that way.
+extend-exclude = ["src/llm_energy_per_task/tasks/maths_templates.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

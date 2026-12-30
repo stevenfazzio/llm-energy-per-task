@@ -32,5 +32,65 @@
   "items": 400,
   "seed": 0,
   "longest_prompt_chars": 1758
+ },
+ "toolchoice": {
+  "dataset": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+  "revision": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+  "files": [
+   "BFCL_v3_multiple.json",
+   "possible_answer/BFCL_v3_multiple.json",
+   "BFCL_v3_live_multiple.json",
+   "possible_answer/BFCL_v3_live_multiple.json",
+   "BFCL_v3_live_simple.json",
+   "possible_answer/BFCL_v3_live_simple.json",
+   "BFCL_v3_simple.json"
+  ],
+  "origin": "Berkeley Function-Calling Leaderboard v3, multiple, live_multiple and live_simple categories (Apache-2.0)",
+  "items": 910,
+  "seed": 0,
+  "longest_prompt_chars": 4400
+ },
+ "code": {
+  "sources": [
+   {
+    "dataset": "evalplus/mbppplus",
+    "revision": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+    "files": [
+     "data/test-00000-of-00001-d5781c9c51e02795.parquet"
+    ]
+   },
+   {
+    "dataset": "evalplus/humanevalplus",
+    "revision": "d32357cf319e50e9c8d8dab5ea876c72b0fd321b",
+    "files": [
+     "data/test-00000-of-00001-5973903632b82d40.parquet"
+    ]
+   }
+  ],
+  "origin": "MBPP+ and HumanEval+, Liu et al. (Apache-2.0), from MBPP, Austin et al. (CC BY 4.0), and HumanEval, Chen et al. (MIT)",
+  "items": 537,
+  "seed": 0,
+  "longest_prompt_chars": 1484
+ },
+ "maths_easier": {
+  "origin": "this repo's own templates, src/llm_energy_per_task/tasks/maths_templates.py",
+  "draws_per_template": 8,
+  "items": 1000,
+  "seed": 0,
+  "longest_prompt_chars": 249
+ },
+ "maths": {
+  "origin": "this repo's own templates, src/llm_energy_per_task/tasks/maths_templates.py",
+  "draws_per_template": 8,
+  "items": 1000,
+  "seed": 0,
+  "longest_prompt_chars": 328
+ },
+ "maths_harder": {
+  "origin": "this repo's own templates, src/llm_energy_per_task/tasks/maths_templates.py",
+  "draws_per_template": 8,
+  "items": 1000,
+  "seed": 0,
+  "longest_prompt_chars": 416
  }
 }

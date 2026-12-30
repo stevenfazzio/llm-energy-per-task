@@ -17,7 +17,14 @@ reasoning-only and are left out, which makes the dataset 78 models.
 `results/summary.csv` has every model's scores and energy, and
 `results/matched.csv` the lines. A four-model pilot ran first, on 500 items a
 task; the item sets were then enlarged, so its numbers are not comparable.
-They are kept under `results/pilot/` for the record.
+They are kept under `results/2026-10/pilot/` for the record.
+
+**A second run is prepared and has not been measured.** It adds three tasks and
+21 models, and measures the October tasks again on a newer engine. What it will
+do was settled first and is described here, marked *second run*. The plan is
+`docs/next-run-plan.md`. Until it is measured, every result here is October's:
+the records are in `results/2026-10/`, and the four CSV files in `results/` are
+copies of the ones there.
 
 ## What gets measured
 
@@ -30,6 +37,9 @@ and joules per item.
 | `intent` — route a customer message to one of 77 intents | 2,000 | Banking77, test split | the reply names the right intent and no other |
 | `extraction` — answer a question with a span from a passage | 2,000 | SQuAD v1.1, validation split | a reference answer appears in the reply |
 | `toolcall` — turn a request into one call to a described function | 400 | Berkeley Function-Calling Leaderboard v3, "simple" | name and arguments match |
+| `toolchoice` — pick the right function out of several and call it (*second run*) | 910 | Berkeley Function-Calling Leaderboard v3, "multiple", "live_multiple" and "live_simple" | name and arguments match |
+| `maths` — solve a word problem (*second run*) | 1,000 | written for this repo | the number given is right |
+| `code` — write a Python function (*second run*) | 537 | MBPP+ and HumanEval+ | the function passes every test |
 
 These stand in for everyday work a language model is put to: routing, pulling an
 answer out of retrieved text, and filling in a function call. The tool-call
@@ -68,6 +78,36 @@ Rescoring cannot give back what the 24-token cap took. Llama-2-13b was cut off
 before naming any intent in 27% of its replies and gemma-7b-it in 36%, so those
 two are still understated on intent.
 
+### The second run's tasks
+
+- **`maths`** is eight draws from each of 125 templates, which are in
+  `tasks/maths_templates.py`. No model can have seen them, and each answer is
+  worked out in code. Fresh readers solved every template at every level: 369 of
+  375 answers matched, the misses were faulty wording, and what was reworded was
+  read again. The prompt asks for a last line of `Answer: <number>`. Without one,
+  the last number in the reply counts; `answer_line` is the score that insists.
+  Easier and harder sets were frozen at the same time. If the headline reference
+  gets under 30% or over 80% of the middle set right, the run switches once to
+  another, and if it is still outside, `maths` is dropped.
+- **`code`** answers are programs nobody has read, so they are stored on the pod
+  and run afterwards, by `score_code.py`, in a container with no network and
+  limits on time and memory. All 537 reference solutions pass there. Five more
+  problems were dropped because their own tests are broken: three never check the
+  answer, one crashes on every answer, and one wants an exact last decimal that
+  differs between machines.
+- **`toolchoice`** items with one function get two more from other requests.
+  Three with faulty reference answers were dropped, as were prompts too long for
+  the 2,048 tokens that the oldest models hold.
+
+**Second labels on `intent`.** Some messages fit two of the 77 intents. Where
+many models gave the same other label (657 messages, 707 labels), Claude judged
+whether it fits too, without being told which label was the dataset's or that
+models had picked the others. It found that 269 do. They count only if a person
+agrees: `label_review.py` asks for a random 100, blind in the same way, and with
+more than 10 disagreements they are not used. The dataset's label always stays
+right, so no score can fall. The old score is published beside the new one as
+`original_label`.
+
 ## The protocol
 
 Held fixed for every model, and written into every result file:
@@ -76,14 +116,18 @@ Held fixed for every model, and written into every result file:
 - **16-bit weights** (`bfloat16`), whatever precision the model was published in.
 - **One prompt shape.** Each item is a single user turn through the model's own
   chat template. No system prompt, because several templates reject one.
-- **Thinking off** wherever a template has the switch, as 17 of them do. A model
-  that cannot answer without thinking first is out of scope for now.
+- **Thinking off** wherever a template has the switch, as 17 of October's do. In
+  the *second run*, 16 models are also measured with it on, for `maths` and
+  `code` only, with a 4,096-token cap and an 8,192-token context.
 - **Greedy decoding**, with a per-task cap on answer length.
 - **Batched hard.** All of a task's items are submitted together and the engine
   works on up to 256 of them at a time. That is vLLM's own choice for a 48 GB
   card, set explicitly so a different card cannot change it. This is the most
   favourable regime; serving one request at a time would cost several times
   more per item.
+- **A fixed share of the card's memory,** 92%. Long answers can fill it, and the
+  engine then drops some and starts them again. That energy is counted, and
+  `preemptions_per_item` shows how often it happened (*second run*).
 - **Prefix caching off.** It is on by default in vLLM and would make every
   repeated pass nearly free.
 - **A window of at least 30 seconds.** A tiny model clears a task in a second or
@@ -98,7 +142,7 @@ during the window. For scale, the card that measured the dataset drew 33 W
 empty and 94 W with a model loaded and nothing to do, against about 340 W
 while answering. Each run also records `idle_watts`, read for five seconds
 shortly after warm-up; in a test at the end of the run that reading caught
-93 W (`results/calibration.json`), and across the 80 models it ran from 95 to
+93 W (`results/2026-10/calibration.json`), and across the 80 models it ran from 95 to
 104 W.
 
 ## Bars and lines
@@ -143,7 +187,18 @@ falls. The rule:
     happens to the headline model, the task needs a rule of its own, written
     before any other model is measured on it.
 
-On the October 2026 data that gives:
+Added on 30 December 2026, before the second run:
+
+11. **A model that can think has two entries,** one with it on and one with it
+    off, and either can set a step. All its thinking is charged for. An answer
+    cut off at the cap is scored as it stands.
+12. **Intervals on `maths` are worked out by template,** because eight draws of
+    one problem are not eight independent answers.
+13. **`toolchoice` is the chart's function-call line** from the second run on,
+    whatever it shows. `toolcall` is still measured and published.
+14. **The second run replaces October's numbers.** No line mixes the two.
+
+On the October 2026 data the rule gives:
 
 | Task | Fall from start | Range | Fall since end of 2023 | Range |
 |---|---|---|---|---|
@@ -218,15 +273,20 @@ the gap between bars.
   models, prompted.
 - **Not every open model.** Size is no part of the question: if the most frugal
   model to clear a bar is a large one, it belongs on the line. But one 48 GB
-  card holds about 15B parameters at 16 bits a weight, and nothing larger was
-  measured. That shows in two ways. Three of the six charted percentage lines begin on the
+  card holds about 16B parameters at 16 bits a weight, and nothing over 15B was
+  measured in October. That shows in two ways. Three of the six charted percentage lines begin on the
   largest models measured (Llama-2-13b, Phi-3-medium and gemma-3-12b), so a
   larger model released earlier may have cleared those bars sooner and at a
   higher cost, and the 2023 bars were picked from 2023 models under the limit.
   The lines probably start late, and understate the fall. And size is not
   energy: granite-4.0-h-tiny, a mixture-of-experts model with 7B parameters,
   costs about what a 2B to 3B model does here. A model of that kind above 15B
-  could sit on a line, and is missing.
+  could sit on a line, and is missing. The *second run* adds nine more models of
+  that kind, up to 16.3B. It leaves out the 11 dense models over 9.5B, because
+  without them October's matched lines are the same. On its new tasks that is an
+  assumption.
+- **Not every kind of model.** Only models that take a chat and generate text
+  from it, and that publish the template for doing so.
 - **Not hardware-neutral at the small end.** A very small model cannot keep a
   48 GB card and its serving stack fully busy, so part of its figure is not the
   model's. In the four-model pilot, energy per item followed model size times
@@ -238,16 +298,17 @@ the gap between bars.
   `summary.csv` has two columns for spotting it: `mean_watts`, and
   `joules_per_billion_params_per_1000_tokens`, which is level across models
   when energy tracks the work done.
-- **Not a measure of reasoning.** Every model answers directly, and the caps on
-  answer length are sized for that. Two models in `models.toml` always think
+- **Not a measure of reasoning, in October.** Every model answers directly, and
+  the caps on answer length are sized for that. Two models in `models.toml` always think
   before they answer and have no switch to stop them:
   `LiquidAI/LFM2.5-8B-A1B` and `LiquidAI/LFM2.5-2.6B`. The cap cut them off
   mid-thought, so they are left out of `summary.csv`; their records stay in
-  `results/`. Both date from mid-2026. If models that only reason become
+  `results/2026-10/`. The *second run* measures both with room to think. Both date from mid-2026. If models that only reason become
   common, this dataset stops seeing the newest ones, and a line going flat
   would not mean the gains had stopped.
-- **Not free of contamination.** All three datasets are public and old enough to
-  be in training data, more so for newer models.
+- **Not free of contamination.** The datasets are public and old enough to be in
+  training data, more so for newer models. That goes for the coding problems
+  above all. Only `maths` is new.
 
 Release dates are the creation date of the model's Hugging Face repo unless
 `models.toml` overrides it. Publishers often create a repo privately some weeks
@@ -267,13 +328,18 @@ src/llm_energy_per_task/
   run_all.py         loop over models, resumable  (pod)
   calibrate.py       what the card draws doing nothing, once per pod  (pod)
   rescore.py         score the stored answers again, after a scorer changes
+  score_code.py      run the coding answers against their tests, in Docker
+  label_review.py    the check on second labels for intent
   frontier.py        results -> summary.csv, matched.csv, falls.csv and frontier.csv
+sandbox/             the container the coding answers run in
 scripts/pod_run.sh   install and run, on the pod
 scripts/pod_guard.sh has the pod terminate itself after a time limit
 results/
-  runs/              one JSON per model: scores, energy, and the environment it ran in
-  outputs/           every raw answer, so scoring can be redone without a GPU
-  pilot/             the four-model pilot, measured on smaller item sets
+  *.csv              what is published now
+  2026-10/           the October run
+    runs/            one JSON per model: scores, energy, and the environment it ran in
+    outputs/         every raw answer, so scoring can be redone without a GPU
+    pilot/           the four-model pilot, measured on smaller item sets
 ```
 
 ## Running it
@@ -284,25 +350,29 @@ Locally, no GPU needed:
 uv sync
 uv run pytest
 uv run python -m llm_energy_per_task.models      # lock any models added to models.toml
-uv run python -m llm_energy_per_task.frontier    # once there are results
+uv run python -m llm_energy_per_task.score_code  # once there are results; needs Docker
+uv run python -m llm_energy_per_task.frontier    # then this
 uv run python -m llm_energy_per_task.rescore     # after changing how an answer is scored
 ```
 
-`data/tasks/` is already frozen. `tasks/prepare.py` regenerates it and refuses to
-overwrite without `--force`, because changing the items invalidates every
-measurement made on them.
+The last three read `results/`; `--results results/2026-10` points them at
+October's. Do not rescore October's: its scores are kept as published.
+
+`data/tasks/` is already frozen. `tasks/prepare.py` makes the items of a task that
+has none, and replaces a task's items only when told to by name with `--force`,
+because changing them invalidates every measurement made on them.
 
 On a rented GPU (run twice on RunPod's secure cloud: the pilot, then all 80
 models in a little over five hours):
 
-1. Start a pod with one 48 GB card, a host CUDA of 12.9 or newer (what the
-   pinned vLLM wheels are built for), about 60 GB of volume at `/workspace`, and
+1. Start a pod with one 48 GB card, a host CUDA of 13.0 or newer (what the
+   pinned vLLM and torch wheels are built for), about 60 GB of volume at `/workspace`, and
    SSH on a public IP, which copying files needs:
 
    ```sh
    runpodctl pod create --name llm-energy --template-id runpod-torch-v280 \
      --gpu-id "NVIDIA L40S" --cloud-type COMMUNITY --public-ip \
-     --min-cuda-version 12.9 --ports 22/tcp --volume-in-gb 60 --wait
+     --min-cuda-version 13.0 --ports 22/tcp --volume-in-gb 60 --wait
    runpodctl ssh info POD_ID      # HOST and PORT for the steps below
    ```
 
@@ -350,7 +420,10 @@ models in a little over five hours):
 a failure and moves on, and deletes each model's weights when it is done.
 `--max-hours` stops it starting new models after a time budget. Gated models
 (Llama, and Gemma before version 4) are skipped unless a token is on the pod,
-and so is a model marked `excluded` in `models.toml`.
+and so is a model marked `retired` in `models.toml`. `--set references` measures
+the five reference models and `--set sparse` the mixtures of experts, which go
+first in the second run; `--thinking` measures the models that can think, with
+that on.
 One whose licence that account has not accepted is recorded as failed, and
 `--retry-failed` picks it up once it has.
 
@@ -366,6 +439,9 @@ Everything else about it is fetched.
 - **SQuAD v1.1** — Rajpurkar et al., 2016. CC BY-SA 4.0. The sample in
   `data/tasks/extraction.jsonl` is redistributed under the same licence.
 - **Berkeley Function-Calling Leaderboard** — Patil et al. Apache-2.0.
+- **MBPP+ and HumanEval+** — Liu et al., 2023. Apache-2.0. Built on MBPP (Austin
+  et al., 2021, CC BY 4.0) and HumanEval (Chen et al., 2021, MIT).
+- **The maths problems** are this repo's own.
 
 Exact dataset commits are in `data/tasks/manifest.json`.
 
@@ -373,15 +449,15 @@ Exact dataset commits are in `data/tasks/manifest.json`.
 
 The code and this repo's own measurements (`results/summary.csv`,
 `results/matched.csv`, `results/falls.csv`, `results/frontier.csv`,
-`results/runs/` and `results/calibration.json`) are
-under the MIT licence in `LICENSE`.
+and the run files and `calibration.json` in `results/2026-10/`) are
+under the MIT licence in `LICENSE`. So are the maths problems.
 
 Two things here are not this repo's to license:
 
-- **The task items** in `data/tasks/` keep the licences of the datasets they
+- **The other task items** in `data/tasks/` keep the licences of the datasets they
   were drawn from, listed above. The SQuAD sample is CC BY-SA 4.0, which the
   MIT licence does not replace.
-- **The raw answers** in `results/outputs/` are the models' outputs, published
+- **The raw answers** in `results/2026-10/outputs/` are the models' outputs, published
   so the scoring can be checked. Each model's own licence governs what its
   outputs may be used for, and several restrict using them to train or improve
   another model. Extraction answers also quote the SQuAD passages.
@@ -389,4 +465,5 @@ Two things here are not this repo's to license:
 The models' licences were read for anything against publishing scores or
 outputs, and none has it. Four Qwen models (Qwen1.5 0.5B, 1.8B and 4B, and
 Qwen2.5 3B) are licensed for research and evaluation only, which is what was
-done with them here.
+done with them here. In the second run, stablelm-2-zephyr-1.6b is limited to
+non-commercial research in the same way.

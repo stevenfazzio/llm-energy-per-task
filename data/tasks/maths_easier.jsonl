@@ -1,0 +1,1000 @@
+{"id": "rolls-0", "problem": "A bakery bakes 9 trays of rolls with 36 rolls on each tray. How many rolls does it bake?", "answer": 324}
+{"id": "rolls-1", "problem": "A bakery bakes 7 trays of rolls with 40 rolls on each tray. How many rolls does it bake?", "answer": 280}
+{"id": "rolls-2", "problem": "A bakery bakes 9 trays of rolls with 16 rolls on each tray. How many rolls does it bake?", "answer": 144}
+{"id": "rolls-3", "problem": "A bakery bakes 5 trays of rolls with 16 rolls on each tray. How many rolls does it bake?", "answer": 80}
+{"id": "rolls-4", "problem": "A bakery bakes 3 trays of rolls with 32 rolls on each tray. How many rolls does it bake?", "answer": 96}
+{"id": "rolls-5", "problem": "A bakery bakes 9 trays of rolls with 24 rolls on each tray. How many rolls does it bake?", "answer": 216}
+{"id": "rolls-6", "problem": "A bakery bakes 3 trays of rolls with 24 rolls on each tray. How many rolls does it bake?", "answer": 72}
+{"id": "rolls-7", "problem": "A bakery bakes 6 trays of rolls with 16 rolls on each tray. How many rolls does it bake?", "answer": 96}
+{"id": "bus-0", "problem": "A bus leaves the depot with 43 passengers. At the first stop 15 get off. How many passengers are left?", "answer": 28}
+{"id": "bus-1", "problem": "A bus leaves the depot with 39 passengers. At the first stop 4 get off. How many passengers are left?", "answer": 35}
+{"id": "bus-2", "problem": "A bus leaves the depot with 42 passengers. At the first stop 9 get off. How many passengers are left?", "answer": 33}
+{"id": "bus-3", "problem": "A bus leaves the depot with 48 passengers. At the first stop 14 get off. How many passengers are left?", "answer": 34}
+{"id": "bus-4", "problem": "A bus leaves the depot with 42 passengers. At the first stop 13 get off. How many passengers are left?", "answer": 29}
+{"id": "bus-5", "problem": "A bus leaves the depot with 23 passengers. At the first stop 12 get off. How many passengers are left?", "answer": 11}
+{"id": "bus-6", "problem": "A bus leaves the depot with 35 passengers. At the first stop 13 get off. How many passengers are left?", "answer": 22}
+{"id": "bus-7", "problem": "A bus leaves the depot with 37 passengers. At the first stop 14 get off. How many passengers are left?", "answer": 23}
+{"id": "library-0", "problem": "A library has 10 shelves with 37 books on each. How many books are on the shelves?", "answer": 370}
+{"id": "library-1", "problem": "A library has 4 shelves with 27 books on each. How many books are on the shelves?", "answer": 108}
+{"id": "library-2", "problem": "A library has 5 shelves with 21 books on each. How many books are on the shelves?", "answer": 105}
+{"id": "library-3", "problem": "A library has 8 shelves with 23 books on each. How many books are on the shelves?", "answer": 184}
+{"id": "library-4", "problem": "A library has 9 shelves with 39 books on each. How many books are on the shelves?", "answer": 351}
+{"id": "library-5", "problem": "A library has 12 shelves with 19 books on each. How many books are on the shelves?", "answer": 228}
+{"id": "library-6", "problem": "A library has 12 shelves with 29 books on each. How many books are on the shelves?", "answer": 348}
+{"id": "library-7", "problem": "A library has 10 shelves with 23 books on each. How many books are on the shelves?", "answer": 230}
+{"id": "paint-0", "problem": "One coat of paint for one room takes 4 litres, and a house has 6 rooms. How many litres are needed to give every room one coat?", "answer": 24}
+{"id": "paint-1", "problem": "One coat of paint for one room takes 6 litres, and a house has 9 rooms. How many litres are needed to give every room one coat?", "answer": 54}
+{"id": "paint-2", "problem": "One coat of paint for one room takes 8 litres, and a house has 9 rooms. How many litres are needed to give every room one coat?", "answer": 72}
+{"id": "paint-3", "problem": "One coat of paint for one room takes 3 litres, and a house has 5 rooms. How many litres are needed to give every room one coat?", "answer": 15}
+{"id": "paint-4", "problem": "One coat of paint for one room takes 5 litres, and a house has 4 rooms. How many litres are needed to give every room one coat?", "answer": 20}
+{"id": "paint-5", "problem": "One coat of paint for one room takes 4 litres, and a house has 11 rooms. How many litres are needed to give every room one coat?", "answer": 44}
+{"id": "paint-6", "problem": "One coat of paint for one room takes 7 litres, and a house has 12 rooms. How many litres are needed to give every room one coat?", "answer": 84}
+{"id": "paint-7", "problem": "One coat of paint for one room takes 8 litres, and a house has 12 rooms. How many litres are needed to give every room one coat?", "answer": 96}
+{"id": "savings-0", "problem": "Mina saves 35 dollars every week for 12 weeks. How many dollars does she save?", "answer": 420}
+{"id": "savings-1", "problem": "Mina saves 35 dollars every week for 8 weeks. How many dollars does she save?", "answer": 280}
+{"id": "savings-2", "problem": "Mina saves 45 dollars every week for 4 weeks. How many dollars does she save?", "answer": 180}
+{"id": "savings-3", "problem": "Mina saves 20 dollars every week for 6 weeks. How many dollars does she save?", "answer": 120}
+{"id": "savings-4", "problem": "Mina saves 15 dollars every week for 11 weeks. How many dollars does she save?", "answer": 165}
+{"id": "savings-5", "problem": "Mina saves 15 dollars every week for 6 weeks. How many dollars does she save?", "answer": 90}
+{"id": "savings-6", "problem": "Mina saves 55 dollars every week for 9 weeks. How many dollars does she save?", "answer": 495}
+{"id": "savings-7", "problem": "Mina saves 50 dollars every week for 9 weeks. How many dollars does she save?", "answer": 450}
+{"id": "eggs-0", "problem": "A farm's hens lay 34 eggs a day. How many eggs do they lay in 7 days?", "answer": 238}
+{"id": "eggs-1", "problem": "A farm's hens lay 37 eggs a day. How many eggs do they lay in 5 days?", "answer": 185}
+{"id": "eggs-2", "problem": "A farm's hens lay 28 eggs a day. How many eggs do they lay in 7 days?", "answer": 196}
+{"id": "eggs-3", "problem": "A farm's hens lay 34 eggs a day. How many eggs do they lay in 3 days?", "answer": 102}
+{"id": "eggs-4", "problem": "A farm's hens lay 24 eggs a day. How many eggs do they lay in 4 days?", "answer": 96}
+{"id": "eggs-5", "problem": "A farm's hens lay 23 eggs a day. How many eggs do they lay in 6 days?", "answer": 138}
+{"id": "eggs-6", "problem": "A farm's hens lay 13 eggs a day. How many eggs do they lay in 6 days?", "answer": 78}
+{"id": "eggs-7", "problem": "A farm's hens lay 26 eggs a day. How many eggs do they lay in 5 days?", "answer": 130}
+{"id": "train-0", "problem": "A train travels at 70 kilometres an hour for 5 hours. How many kilometres does it travel?", "answer": 350}
+{"id": "train-1", "problem": "A train travels at 75 kilometres an hour for 2 hours. How many kilometres does it travel?", "answer": 150}
+{"id": "train-2", "problem": "A train travels at 85 kilometres an hour for 5 hours. How many kilometres does it travel?", "answer": 425}
+{"id": "train-3", "problem": "A train travels at 90 kilometres an hour for 6 hours. How many kilometres does it travel?", "answer": 540}
+{"id": "train-4", "problem": "A train travels at 60 kilometres an hour for 6 hours. How many kilometres does it travel?", "answer": 360}
+{"id": "train-5", "problem": "A train travels at 85 kilometres an hour for 4 hours. How many kilometres does it travel?", "answer": 340}
+{"id": "train-6", "problem": "A train travels at 75 kilometres an hour for 3 hours. How many kilometres does it travel?", "answer": 225}
+{"id": "train-7", "problem": "A train travels at 80 kilometres an hour for 4 hours. How many kilometres does it travel?", "answer": 320}
+{"id": "garden-0", "problem": "A garden is a rectangle 13 metres long and 10 metres wide. What is its area in square metres?", "answer": 130}
+{"id": "garden-1", "problem": "A garden is a rectangle 12 metres long and 8 metres wide. What is its area in square metres?", "answer": 96}
+{"id": "garden-2", "problem": "A garden is a rectangle 15 metres long and 5 metres wide. What is its area in square metres?", "answer": 75}
+{"id": "garden-3", "problem": "A garden is a rectangle 7 metres long and 7 metres wide. What is its area in square metres?", "answer": 49}
+{"id": "garden-4", "problem": "A garden is a rectangle 9 metres long and 9 metres wide. What is its area in square metres?", "answer": 81}
+{"id": "garden-5", "problem": "A garden is a rectangle 10 metres long and 10 metres wide. What is its area in square metres?", "answer": 100}
+{"id": "garden-6", "problem": "A garden is a rectangle 14 metres long and 11 metres wide. What is its area in square metres?", "answer": 154}
+{"id": "garden-7", "problem": "A garden is a rectangle 10 metres long and 12 metres wide. What is its area in square metres?", "answer": 120}
+{"id": "tickets-0", "problem": "A theatre sells 20 adult tickets at 9 dollars each. How many dollars is that?", "answer": 180}
+{"id": "tickets-1", "problem": "A theatre sells 63 adult tickets at 10 dollars each. How many dollars is that?", "answer": 630}
+{"id": "tickets-2", "problem": "A theatre sells 71 adult tickets at 5 dollars each. How many dollars is that?", "answer": 355}
+{"id": "tickets-3", "problem": "A theatre sells 55 adult tickets at 15 dollars each. How many dollars is that?", "answer": 825}
+{"id": "tickets-4", "problem": "A theatre sells 45 adult tickets at 8 dollars each. How many dollars is that?", "answer": 360}
+{"id": "tickets-5", "problem": "A theatre sells 66 adult tickets at 15 dollars each. How many dollars is that?", "answer": 990}
+{"id": "tickets-6", "problem": "A theatre sells 23 adult tickets at 5 dollars each. How many dollars is that?", "answer": 115}
+{"id": "tickets-7", "problem": "A theatre sells 34 adult tickets at 15 dollars each. How many dollars is that?", "answer": 510}
+{"id": "marbles-0", "problem": "Omar has 20 marbles and Priya has 11 fewer. How many marbles does Priya have?", "answer": 9}
+{"id": "marbles-1", "problem": "Omar has 68 marbles and Priya has 5 fewer. How many marbles does Priya have?", "answer": 63}
+{"id": "marbles-2", "problem": "Omar has 65 marbles and Priya has 6 fewer. How many marbles does Priya have?", "answer": 59}
+{"id": "marbles-3", "problem": "Omar has 59 marbles and Priya has 15 fewer. How many marbles does Priya have?", "answer": 44}
+{"id": "marbles-4", "problem": "Omar has 60 marbles and Priya has 5 fewer. How many marbles does Priya have?", "answer": 55}
+{"id": "marbles-5", "problem": "Omar has 38 marbles and Priya has 15 fewer. How many marbles does Priya have?", "answer": 23}
+{"id": "marbles-6", "problem": "Omar has 52 marbles and Priya has 10 fewer. How many marbles does Priya have?", "answer": 42}
+{"id": "marbles-7", "problem": "Omar has 45 marbles and Priya has 10 fewer. How many marbles does Priya have?", "answer": 35}
+{"id": "factory-0", "problem": "A machine makes 50 toys an hour and runs for 6 hours a day. How many toys does it make in a day?", "answer": 300}
+{"id": "factory-1", "problem": "A machine makes 85 toys an hour and runs for 8 hours a day. How many toys does it make in a day?", "answer": 680}
+{"id": "factory-2", "problem": "A machine makes 55 toys an hour and runs for 9 hours a day. How many toys does it make in a day?", "answer": 495}
+{"id": "factory-3", "problem": "A machine makes 75 toys an hour and runs for 8 hours a day. How many toys does it make in a day?", "answer": 600}
+{"id": "factory-4", "problem": "A machine makes 80 toys an hour and runs for 8 hours a day. How many toys does it make in a day?", "answer": 640}
+{"id": "factory-5", "problem": "A machine makes 85 toys an hour and runs for 6 hours a day. How many toys does it make in a day?", "answer": 510}
+{"id": "factory-6", "problem": "A machine makes 40 toys an hour and runs for 8 hours a day. How many toys does it make in a day?", "answer": 320}
+{"id": "factory-7", "problem": "A machine makes 40 toys an hour and runs for 6 hours a day. How many toys does it make in a day?", "answer": 240}
+{"id": "juice-0", "problem": "A cafe buys 11 crates of juice with 7 bottles in each. How many bottles does it buy?", "answer": 77}
+{"id": "juice-1", "problem": "A cafe buys 14 crates of juice with 12 bottles in each. How many bottles does it buy?", "answer": 168}
+{"id": "juice-2", "problem": "A cafe buys 9 crates of juice with 7 bottles in each. How many bottles does it buy?", "answer": 63}
+{"id": "juice-3", "problem": "A cafe buys 12 crates of juice with 7 bottles in each. How many bottles does it buy?", "answer": 84}
+{"id": "juice-4", "problem": "A cafe buys 4 crates of juice with 10 bottles in each. How many bottles does it buy?", "answer": 40}
+{"id": "juice-5", "problem": "A cafe buys 9 crates of juice with 10 bottles in each. How many bottles does it buy?", "answer": 90}
+{"id": "juice-6", "problem": "A cafe buys 13 crates of juice with 7 bottles in each. How many bottles does it buy?", "answer": 91}
+{"id": "juice-7", "problem": "A cafe buys 5 crates of juice with 10 bottles in each. How many bottles does it buy?", "answer": 50}
+{"id": "reading-0", "problem": "A book has 180 pages. Leo reads 20 pages a day. How many pages has he read after 6 days?", "answer": 120}
+{"id": "reading-1", "problem": "A book has 250 pages. Leo reads 35 pages a day. How many pages has he read after 6 days?", "answer": 210}
+{"id": "reading-2", "problem": "A book has 200 pages. Leo reads 28 pages a day. How many pages has he read after 5 days?", "answer": 140}
+{"id": "reading-3", "problem": "A book has 270 pages. Leo reads 15 pages a day. How many pages has he read after 5 days?", "answer": 75}
+{"id": "reading-4", "problem": "A book has 240 pages. Leo reads 30 pages a day. How many pages has he read after 7 days?", "answer": 210}
+{"id": "reading-5", "problem": "A book has 270 pages. Leo reads 16 pages a day. How many pages has he read after 5 days?", "answer": 80}
+{"id": "reading-6", "problem": "A book has 170 pages. Leo reads 15 pages a day. How many pages has he read after 6 days?", "answer": 90}
+{"id": "reading-7", "problem": "A book has 130 pages. Leo reads 15 pages a day. How many pages has he read after 6 days?", "answer": 90}
+{"id": "water-0", "problem": "A tank holds 300 litres of water. A tap drains 30 litres a minute. How many litres drain in 7 minutes?", "answer": 210}
+{"id": "water-1", "problem": "A tank holds 800 litres of water. A tap drains 15 litres a minute. How many litres drain in 15 minutes?", "answer": 225}
+{"id": "water-2", "problem": "A tank holds 350 litres of water. A tap drains 15 litres a minute. How many litres drain in 15 minutes?", "answer": 225}
+{"id": "water-3", "problem": "A tank holds 300 litres of water. A tap drains 15 litres a minute. How many litres drain in 10 minutes?", "answer": 150}
+{"id": "water-4", "problem": "A tank holds 900 litres of water. A tap drains 25 litres a minute. How many litres drain in 12 minutes?", "answer": 300}
+{"id": "water-5", "problem": "A tank holds 500 litres of water. A tap drains 30 litres a minute. How many litres drain in 5 minutes?", "answer": 150}
+{"id": "water-6", "problem": "A tank holds 700 litres of water. A tap drains 25 litres a minute. How many litres drain in 7 minutes?", "answer": 175}
+{"id": "water-7", "problem": "A tank holds 700 litres of water. A tap drains 40 litres a minute. How many litres drain in 11 minutes?", "answer": 440}
+{"id": "fence-0", "problem": "A rectangular field is 23 metres long and 24 metres wide. How many metres of fence go all the way around it?", "answer": 94}
+{"id": "fence-1", "problem": "A rectangular field is 39 metres long and 10 metres wide. How many metres of fence go all the way around it?", "answer": 98}
+{"id": "fence-2", "problem": "A rectangular field is 27 metres long and 18 metres wide. How many metres of fence go all the way around it?", "answer": 90}
+{"id": "fence-3", "problem": "A rectangular field is 28 metres long and 27 metres wide. How many metres of fence go all the way around it?", "answer": 110}
+{"id": "fence-4", "problem": "A rectangular field is 38 metres long and 19 metres wide. How many metres of fence go all the way around it?", "answer": 114}
+{"id": "fence-5", "problem": "A rectangular field is 17 metres long and 18 metres wide. How many metres of fence go all the way around it?", "answer": 70}
+{"id": "fence-6", "problem": "A rectangular field is 22 metres long and 24 metres wide. How many metres of fence go all the way around it?", "answer": 92}
+{"id": "fence-7", "problem": "A rectangular field is 38 metres long and 22 metres wide. How many metres of fence go all the way around it?", "answer": 120}
+{"id": "stickers-0", "problem": "Each of 8 children gets 19 stickers. How many stickers are given out?", "answer": 152}
+{"id": "stickers-1", "problem": "Each of 11 children gets 19 stickers. How many stickers are given out?", "answer": 209}
+{"id": "stickers-2", "problem": "Each of 12 children gets 18 stickers. How many stickers are given out?", "answer": 216}
+{"id": "stickers-3", "problem": "Each of 14 children gets 9 stickers. How many stickers are given out?", "answer": 126}
+{"id": "stickers-4", "problem": "Each of 7 children gets 24 stickers. How many stickers are given out?", "answer": 168}
+{"id": "stickers-5", "problem": "Each of 7 children gets 22 stickers. How many stickers are given out?", "answer": 154}
+{"id": "stickers-6", "problem": "Each of 12 children gets 8 stickers. How many stickers are given out?", "answer": 96}
+{"id": "stickers-7", "problem": "Each of 10 children gets 22 stickers. How many stickers are given out?", "answer": 220}
+{"id": "taxi-0", "problem": "A taxi charges 7 dollars to start and 3 dollars for each kilometre. How many dollars does a trip of 17 kilometres cost?", "answer": 58}
+{"id": "taxi-1", "problem": "A taxi charges 3 dollars to start and 3 dollars for each kilometre. How many dollars does a trip of 22 kilometres cost?", "answer": 69}
+{"id": "taxi-2", "problem": "A taxi charges 3 dollars to start and 5 dollars for each kilometre. How many dollars does a trip of 14 kilometres cost?", "answer": 73}
+{"id": "taxi-3", "problem": "A taxi charges 6 dollars to start and 4 dollars for each kilometre. How many dollars does a trip of 13 kilometres cost?", "answer": 58}
+{"id": "taxi-4", "problem": "A taxi charges 3 dollars to start and 3 dollars for each kilometre. How many dollars does a trip of 16 kilometres cost?", "answer": 51}
+{"id": "taxi-5", "problem": "A taxi charges 8 dollars to start and 3 dollars for each kilometre. How many dollars does a trip of 10 kilometres cost?", "answer": 38}
+{"id": "taxi-6", "problem": "A taxi charges 3 dollars to start and 3 dollars for each kilometre. How many dollars does a trip of 21 kilometres cost?", "answer": 66}
+{"id": "taxi-7", "problem": "A taxi charges 5 dollars to start and 4 dollars for each kilometre. How many dollars does a trip of 10 kilometres cost?", "answer": 45}
+{"id": "orchard-0", "problem": "An orchard has 15 rows of 16 trees. How many trees are there?", "answer": 240}
+{"id": "orchard-1", "problem": "An orchard has 10 rows of 17 trees. How many trees are there?", "answer": 170}
+{"id": "orchard-2", "problem": "An orchard has 15 rows of 19 trees. How many trees are there?", "answer": 285}
+{"id": "orchard-3", "problem": "An orchard has 10 rows of 19 trees. How many trees are there?", "answer": 190}
+{"id": "orchard-4", "problem": "An orchard has 15 rows of 8 trees. How many trees are there?", "answer": 120}
+{"id": "orchard-5", "problem": "An orchard has 8 rows of 10 trees. How many trees are there?", "answer": 80}
+{"id": "orchard-6", "problem": "An orchard has 9 rows of 20 trees. How many trees are there?", "answer": 180}
+{"id": "orchard-7", "problem": "An orchard has 11 rows of 13 trees. How many trees are there?", "answer": 143}
+{"id": "phone-0", "problem": "A phone plan costs 22 dollars a month and includes 170 minutes. In May, Ana uses 100 minutes more than are included. How many minutes does she use in May?", "answer": 270}
+{"id": "phone-1", "problem": "A phone plan costs 17 dollars a month and includes 110 minutes. In May, Ana uses 80 minutes more than are included. How many minutes does she use in May?", "answer": 190}
+{"id": "phone-2", "problem": "A phone plan costs 26 dollars a month and includes 100 minutes. In May, Ana uses 100 minutes more than are included. How many minutes does she use in May?", "answer": 200}
+{"id": "phone-3", "problem": "A phone plan costs 26 dollars a month and includes 200 minutes. In May, Ana uses 70 minutes more than are included. How many minutes does she use in May?", "answer": 270}
+{"id": "phone-4", "problem": "A phone plan costs 19 dollars a month and includes 190 minutes. In May, Ana uses 120 minutes more than are included. How many minutes does she use in May?", "answer": 310}
+{"id": "phone-5", "problem": "A phone plan costs 18 dollars a month and includes 190 minutes. In May, Ana uses 30 minutes more than are included. How many minutes does she use in May?", "answer": 220}
+{"id": "phone-6", "problem": "A phone plan costs 29 dollars a month and includes 80 minutes. In May, Ana uses 60 minutes more than are included. How many minutes does she use in May?", "answer": 140}
+{"id": "phone-7", "problem": "A phone plan costs 15 dollars a month and includes 100 minutes. In May, Ana uses 120 minutes more than are included. How many minutes does she use in May?", "answer": 220}
+{"id": "cookies-0", "problem": "Sam bakes 8 batches of 20 cookies. How many cookies does he bake?", "answer": 160}
+{"id": "cookies-1", "problem": "Sam bakes 4 batches of 20 cookies. How many cookies does he bake?", "answer": 80}
+{"id": "cookies-2", "problem": "Sam bakes 5 batches of 16 cookies. How many cookies does he bake?", "answer": 80}
+{"id": "cookies-3", "problem": "Sam bakes 9 batches of 22 cookies. How many cookies does he bake?", "answer": 198}
+{"id": "cookies-4", "problem": "Sam bakes 9 batches of 16 cookies. How many cookies does he bake?", "answer": 144}
+{"id": "cookies-5", "problem": "Sam bakes 4 batches of 18 cookies. How many cookies does he bake?", "answer": 72}
+{"id": "cookies-6", "problem": "Sam bakes 7 batches of 16 cookies. How many cookies does he bake?", "answer": 112}
+{"id": "cookies-7", "problem": "Sam bakes 8 batches of 16 cookies. How many cookies does he bake?", "answer": 128}
+{"id": "wages-0", "problem": "Nadia earns 16 dollars an hour and works 40 hours in a week. How many dollars does she earn?", "answer": 640}
+{"id": "wages-1", "problem": "Nadia earns 17 dollars an hour and works 22 hours in a week. How many dollars does she earn?", "answer": 374}
+{"id": "wages-2", "problem": "Nadia earns 20 dollars an hour and works 39 hours in a week. How many dollars does she earn?", "answer": 780}
+{"id": "wages-3", "problem": "Nadia earns 30 dollars an hour and works 33 hours in a week. How many dollars does she earn?", "answer": 990}
+{"id": "wages-4", "problem": "Nadia earns 16 dollars an hour and works 34 hours in a week. How many dollars does she earn?", "answer": 544}
+{"id": "wages-5", "problem": "Nadia earns 20 dollars an hour and works 40 hours in a week. How many dollars does she earn?", "answer": 800}
+{"id": "wages-6", "problem": "Nadia earns 21 dollars an hour and works 40 hours in a week. How many dollars does she earn?", "answer": 840}
+{"id": "wages-7", "problem": "Nadia earns 20 dollars an hour and works 33 hours in a week. How many dollars does she earn?", "answer": 660}
+{"id": "chairs-0", "problem": "A hall has 12 rows of 13 chairs. How many chairs are there?", "answer": 156}
+{"id": "chairs-1", "problem": "A hall has 10 rows of 24 chairs. How many chairs are there?", "answer": 240}
+{"id": "chairs-2", "problem": "A hall has 15 rows of 18 chairs. How many chairs are there?", "answer": 270}
+{"id": "chairs-3", "problem": "A hall has 11 rows of 20 chairs. How many chairs are there?", "answer": 220}
+{"id": "chairs-4", "problem": "A hall has 20 rows of 22 chairs. How many chairs are there?", "answer": 440}
+{"id": "chairs-5", "problem": "A hall has 18 rows of 13 chairs. How many chairs are there?", "answer": 234}
+{"id": "chairs-6", "problem": "A hall has 17 rows of 15 chairs. How many chairs are there?", "answer": 255}
+{"id": "chairs-7", "problem": "A hall has 11 rows of 21 chairs. How many chairs are there?", "answer": 231}
+{"id": "ribbon-0", "problem": "A roll of ribbon is 760 centimetres long. Joy cuts 4 pieces of 30 centimetres from it. How many centimetres does she cut off?", "answer": 120}
+{"id": "ribbon-1", "problem": "A roll of ribbon is 840 centimetres long. Joy cuts 8 pieces of 45 centimetres from it. How many centimetres does she cut off?", "answer": 360}
+{"id": "ribbon-2", "problem": "A roll of ribbon is 880 centimetres long. Joy cuts 8 pieces of 35 centimetres from it. How many centimetres does she cut off?", "answer": 280}
+{"id": "ribbon-3", "problem": "A roll of ribbon is 340 centimetres long. Joy cuts 6 pieces of 40 centimetres from it. How many centimetres does she cut off?", "answer": 240}
+{"id": "ribbon-4", "problem": "A roll of ribbon is 320 centimetres long. Joy cuts 5 pieces of 25 centimetres from it. How many centimetres does she cut off?", "answer": 125}
+{"id": "ribbon-5", "problem": "A roll of ribbon is 520 centimetres long. Joy cuts 10 pieces of 40 centimetres from it. How many centimetres does she cut off?", "answer": 400}
+{"id": "ribbon-6", "problem": "A roll of ribbon is 840 centimetres long. Joy cuts 9 pieces of 35 centimetres from it. How many centimetres does she cut off?", "answer": 315}
+{"id": "ribbon-7", "problem": "A roll of ribbon is 560 centimetres long. Joy cuts 12 pieces of 25 centimetres from it. How many centimetres does she cut off?", "answer": 300}
+{"id": "fish-0", "problem": "A pet shop has 11 tanks with 17 fish in each. How many fish are there?", "answer": 187}
+{"id": "fish-1", "problem": "A pet shop has 6 tanks with 8 fish in each. How many fish are there?", "answer": 48}
+{"id": "fish-2", "problem": "A pet shop has 7 tanks with 6 fish in each. How many fish are there?", "answer": 42}
+{"id": "fish-3", "problem": "A pet shop has 6 tanks with 9 fish in each. How many fish are there?", "answer": 54}
+{"id": "fish-4", "problem": "A pet shop has 9 tanks with 14 fish in each. How many fish are there?", "answer": 126}
+{"id": "fish-5", "problem": "A pet shop has 10 tanks with 13 fish in each. How many fish are there?", "answer": 130}
+{"id": "fish-6", "problem": "A pet shop has 7 tanks with 15 fish in each. How many fish are there?", "answer": 105}
+{"id": "fish-7", "problem": "A pet shop has 6 tanks with 16 fish in each. How many fish are there?", "answer": 96}
+{"id": "candles-0", "problem": "A candle maker pours 17 candles an hour. How many candles are poured in 9 hours?", "answer": 153}
+{"id": "candles-1", "problem": "A candle maker pours 9 candles an hour. How many candles are poured in 4 hours?", "answer": 36}
+{"id": "candles-2", "problem": "A candle maker pours 9 candles an hour. How many candles are poured in 8 hours?", "answer": 72}
+{"id": "candles-3", "problem": "A candle maker pours 7 candles an hour. How many candles are poured in 6 hours?", "answer": 42}
+{"id": "candles-4", "problem": "A candle maker pours 12 candles an hour. How many candles are poured in 10 hours?", "answer": 120}
+{"id": "candles-5", "problem": "A candle maker pours 16 candles an hour. How many candles are poured in 6 hours?", "answer": 96}
+{"id": "candles-6", "problem": "A candle maker pours 16 candles an hour. How many candles are poured in 10 hours?", "answer": 160}
+{"id": "candles-7", "problem": "A candle maker pours 17 candles an hour. How many candles are poured in 8 hours?", "answer": 136}
+{"id": "ages-0", "problem": "Tom is 13 years old. His sister is 7 years older than he is. How old is his sister?", "answer": 20}
+{"id": "ages-1", "problem": "Tom is 18 years old. His sister is 5 years older than he is. How old is his sister?", "answer": 23}
+{"id": "ages-2", "problem": "Tom is 14 years old. His sister is 10 years older than he is. How old is his sister?", "answer": 24}
+{"id": "ages-3", "problem": "Tom is 9 years old. His sister is 6 years older than he is. How old is his sister?", "answer": 15}
+{"id": "ages-4", "problem": "Tom is 14 years old. His sister is 3 years older than he is. How old is his sister?", "answer": 17}
+{"id": "ages-5", "problem": "Tom is 10 years old. His sister is 5 years older than he is. How old is his sister?", "answer": 15}
+{"id": "ages-6", "problem": "Tom is 20 years old. His sister is 4 years older than he is. How old is his sister?", "answer": 24}
+{"id": "ages-7", "problem": "Tom is 8 years old. His sister is 6 years older than he is. How old is his sister?", "answer": 14}
+{"id": "cinema-0", "problem": "A cinema has 190 seats. 47 seats are empty at the evening show. How many seats are taken?", "answer": 143}
+{"id": "cinema-1", "problem": "A cinema has 160 seats. 39 seats are empty at the evening show. How many seats are taken?", "answer": 121}
+{"id": "cinema-2", "problem": "A cinema has 110 seats. 50 seats are empty at the evening show. How many seats are taken?", "answer": 60}
+{"id": "cinema-3", "problem": "A cinema has 100 seats. 50 seats are empty at the evening show. How many seats are taken?", "answer": 50}
+{"id": "cinema-4", "problem": "A cinema has 200 seats. 39 seats are empty at the evening show. How many seats are taken?", "answer": 161}
+{"id": "cinema-5", "problem": "A cinema has 180 seats. 37 seats are empty at the evening show. How many seats are taken?", "answer": 143}
+{"id": "cinema-6", "problem": "A cinema has 100 seats. 23 seats are empty at the evening show. How many seats are taken?", "answer": 77}
+{"id": "cinema-7", "problem": "A cinema has 130 seats. 34 seats are empty at the evening show. How many seats are taken?", "answer": 96}
+{"id": "bricks-0", "problem": "A wall has 8 layers with 25 bricks in each layer. How many bricks are in the wall?", "answer": 200}
+{"id": "bricks-1", "problem": "A wall has 16 layers with 26 bricks in each layer. How many bricks are in the wall?", "answer": 416}
+{"id": "bricks-2", "problem": "A wall has 16 layers with 30 bricks in each layer. How many bricks are in the wall?", "answer": 480}
+{"id": "bricks-3", "problem": "A wall has 20 layers with 24 bricks in each layer. How many bricks are in the wall?", "answer": 480}
+{"id": "bricks-4", "problem": "A wall has 12 layers with 20 bricks in each layer. How many bricks are in the wall?", "answer": 240}
+{"id": "bricks-5", "problem": "A wall has 13 layers with 20 bricks in each layer. How many bricks are in the wall?", "answer": 260}
+{"id": "bricks-6", "problem": "A wall has 11 layers with 20 bricks in each layer. How many bricks are in the wall?", "answer": 220}
+{"id": "bricks-7", "problem": "A wall has 12 layers with 25 bricks in each layer. How many bricks are in the wall?", "answer": 300}
+{"id": "pool-0", "problem": "A pool is 15 metres long, 12 metres wide and 2 metres deep. How many cubic metres of water does it hold when full?", "answer": 360}
+{"id": "pool-1", "problem": "A pool is 22 metres long, 12 metres wide and 3 metres deep. How many cubic metres of water does it hold when full?", "answer": 792}
+{"id": "pool-2", "problem": "A pool is 12 metres long, 10 metres wide and 3 metres deep. How many cubic metres of water does it hold when full?", "answer": 360}
+{"id": "pool-3", "problem": "A pool is 20 metres long, 8 metres wide and 3 metres deep. How many cubic metres of water does it hold when full?", "answer": 480}
+{"id": "pool-4", "problem": "A pool is 13 metres long, 4 metres wide and 3 metres deep. How many cubic metres of water does it hold when full?", "answer": 156}
+{"id": "pool-5", "problem": "A pool is 24 metres long, 7 metres wide and 2 metres deep. How many cubic metres of water does it hold when full?", "answer": 336}
+{"id": "pool-6", "problem": "A pool is 24 metres long, 6 metres wide and 2 metres deep. How many cubic metres of water does it hold when full?", "answer": 288}
+{"id": "pool-7", "problem": "A pool is 10 metres long, 12 metres wide and 2 metres deep. How many cubic metres of water does it hold when full?", "answer": 240}
+{"id": "parking-0", "problem": "A car park charges 8 dollars for the first hour and 3 dollars for each hour after it. How many dollars does it cost to park for 7 hours?", "answer": 26}
+{"id": "parking-1", "problem": "A car park charges 6 dollars for the first hour and 4 dollars for each hour after it. How many dollars does it cost to park for 4 hours?", "answer": 18}
+{"id": "parking-2", "problem": "A car park charges 4 dollars for the first hour and 4 dollars for each hour after it. How many dollars does it cost to park for 3 hours?", "answer": 12}
+{"id": "parking-3", "problem": "A car park charges 9 dollars for the first hour and 2 dollars for each hour after it. How many dollars does it cost to park for 5 hours?", "answer": 17}
+{"id": "parking-4", "problem": "A car park charges 6 dollars for the first hour and 3 dollars for each hour after it. How many dollars does it cost to park for 9 hours?", "answer": 30}
+{"id": "parking-5", "problem": "A car park charges 10 dollars for the first hour and 5 dollars for each hour after it. How many dollars does it cost to park for 6 hours?", "answer": 35}
+{"id": "parking-6", "problem": "A car park charges 5 dollars for the first hour and 2 dollars for each hour after it. How many dollars does it cost to park for 6 hours?", "answer": 15}
+{"id": "parking-7", "problem": "A car park charges 7 dollars for the first hour and 5 dollars for each hour after it. How many dollars does it cost to park for 6 hours?", "answer": 32}
+{"id": "pizza-0", "problem": "A party orders 5 pizzas cut into 6 slices each. How many slices are there?", "answer": 30}
+{"id": "pizza-1", "problem": "A party orders 8 pizzas cut into 6 slices each. How many slices are there?", "answer": 48}
+{"id": "pizza-2", "problem": "A party orders 6 pizzas cut into 8 slices each. How many slices are there?", "answer": 48}
+{"id": "pizza-3", "problem": "A party orders 3 pizzas cut into 12 slices each. How many slices are there?", "answer": 36}
+{"id": "pizza-4", "problem": "A party orders 7 pizzas cut into 10 slices each. How many slices are there?", "answer": 70}
+{"id": "pizza-5", "problem": "A party orders 4 pizzas cut into 8 slices each. How many slices are there?", "answer": 32}
+{"id": "pizza-6", "problem": "A party orders 4 pizzas cut into 6 slices each. How many slices are there?", "answer": 24}
+{"id": "pizza-7", "problem": "A party orders 3 pizzas cut into 8 slices each. How many slices are there?", "answer": 24}
+{"id": "runner-0", "problem": "Ravi runs 5 kilometres a day, 6 days a week. How many kilometres does he run in a week?", "answer": 30}
+{"id": "runner-1", "problem": "Ravi runs 5 kilometres a day, 4 days a week. How many kilometres does he run in a week?", "answer": 20}
+{"id": "runner-2", "problem": "Ravi runs 4 kilometres a day, 7 days a week. How many kilometres does he run in a week?", "answer": 28}
+{"id": "runner-3", "problem": "Ravi runs 8 kilometres a day, 5 days a week. How many kilometres does he run in a week?", "answer": 40}
+{"id": "runner-4", "problem": "Ravi runs 4 kilometres a day, 4 days a week. How many kilometres does he run in a week?", "answer": 16}
+{"id": "runner-5", "problem": "Ravi runs 4 kilometres a day, 6 days a week. How many kilometres does he run in a week?", "answer": 24}
+{"id": "runner-6", "problem": "Ravi runs 4 kilometres a day, 5 days a week. How many kilometres does he run in a week?", "answer": 20}
+{"id": "runner-7", "problem": "Ravi runs 3 kilometres a day, 6 days a week. How many kilometres does he run in a week?", "answer": 18}
+{"id": "coins-0", "problem": "A jar holds 14 ten-cent coins and 19 twenty-cent coins. How many cents are in the jar?", "answer": 520}
+{"id": "coins-1", "problem": "A jar holds 23 ten-cent coins and 17 twenty-cent coins. How many cents are in the jar?", "answer": 570}
+{"id": "coins-2", "problem": "A jar holds 12 ten-cent coins and 20 twenty-cent coins. How many cents are in the jar?", "answer": 520}
+{"id": "coins-3", "problem": "A jar holds 22 ten-cent coins and 17 twenty-cent coins. How many cents are in the jar?", "answer": 560}
+{"id": "coins-4", "problem": "A jar holds 11 ten-cent coins and 8 twenty-cent coins. How many cents are in the jar?", "answer": 270}
+{"id": "coins-5", "problem": "A jar holds 23 ten-cent coins and 11 twenty-cent coins. How many cents are in the jar?", "answer": 450}
+{"id": "coins-6", "problem": "A jar holds 10 ten-cent coins and 6 twenty-cent coins. How many cents are in the jar?", "answer": 220}
+{"id": "coins-7", "problem": "A jar holds 21 ten-cent coins and 14 twenty-cent coins. How many cents are in the jar?", "answer": 490}
+{"id": "cloth-0", "problem": "A tailor has 45 metres of cloth. A shirt takes 3 metres. How many metres do 6 shirts take?", "answer": 18}
+{"id": "cloth-1", "problem": "A tailor has 47 metres of cloth. A shirt takes 4 metres. How many metres do 8 shirts take?", "answer": 32}
+{"id": "cloth-2", "problem": "A tailor has 56 metres of cloth. A shirt takes 2 metres. How many metres do 7 shirts take?", "answer": 14}
+{"id": "cloth-3", "problem": "A tailor has 53 metres of cloth. A shirt takes 4 metres. How many metres do 5 shirts take?", "answer": 20}
+{"id": "cloth-4", "problem": "A tailor has 38 metres of cloth. A shirt takes 4 metres. How many metres do 8 shirts take?", "answer": 32}
+{"id": "cloth-5", "problem": "A tailor has 48 metres of cloth. A shirt takes 3 metres. How many metres do 4 shirts take?", "answer": 12}
+{"id": "cloth-6", "problem": "A tailor has 48 metres of cloth. A shirt takes 2 metres. How many metres do 6 shirts take?", "answer": 12}
+{"id": "cloth-7", "problem": "A tailor has 60 metres of cloth. A shirt takes 3 metres. How many metres do 10 shirts take?", "answer": 30}
+{"id": "lemonade-0", "problem": "Kim makes 5 jugs of lemonade, and each jug fills 19 cups. How many cups does she fill?", "answer": 95}
+{"id": "lemonade-1", "problem": "Kim makes 6 jugs of lemonade, and each jug fills 18 cups. How many cups does she fill?", "answer": 108}
+{"id": "lemonade-2", "problem": "Kim makes 6 jugs of lemonade, and each jug fills 20 cups. How many cups does she fill?", "answer": 120}
+{"id": "lemonade-3", "problem": "Kim makes 3 jugs of lemonade, and each jug fills 13 cups. How many cups does she fill?", "answer": 39}
+{"id": "lemonade-4", "problem": "Kim makes 3 jugs of lemonade, and each jug fills 10 cups. How many cups does she fill?", "answer": 30}
+{"id": "lemonade-5", "problem": "Kim makes 4 jugs of lemonade, and each jug fills 20 cups. How many cups does she fill?", "answer": 80}
+{"id": "lemonade-6", "problem": "Kim makes 7 jugs of lemonade, and each jug fills 9 cups. How many cups does she fill?", "answer": 63}
+{"id": "lemonade-7", "problem": "Kim makes 8 jugs of lemonade, and each jug fills 18 cups. How many cups does she fill?", "answer": 144}
+{"id": "ferry-0", "problem": "A ferry carries 21 cars on each crossing. How many cars does it carry in 3 crossings?", "answer": 63}
+{"id": "ferry-1", "problem": "A ferry carries 60 cars on each crossing. How many cars does it carry in 6 crossings?", "answer": 360}
+{"id": "ferry-2", "problem": "A ferry carries 48 cars on each crossing. How many cars does it carry in 3 crossings?", "answer": 144}
+{"id": "ferry-3", "problem": "A ferry carries 20 cars on each crossing. How many cars does it carry in 4 crossings?", "answer": 80}
+{"id": "ferry-4", "problem": "A ferry carries 43 cars on each crossing. How many cars does it carry in 9 crossings?", "answer": 387}
+{"id": "ferry-5", "problem": "A ferry carries 34 cars on each crossing. How many cars does it carry in 9 crossings?", "answer": 306}
+{"id": "ferry-6", "problem": "A ferry carries 36 cars on each crossing. How many cars does it carry in 5 crossings?", "answer": 180}
+{"id": "ferry-7", "problem": "A ferry carries 54 cars on each crossing. How many cars does it carry in 5 crossings?", "answer": 270}
+{"id": "school-0", "problem": "A school has 6 classes of 27 pupils. How many pupils are there?", "answer": 162}
+{"id": "school-1", "problem": "A school has 11 classes of 19 pupils. How many pupils are there?", "answer": 209}
+{"id": "school-2", "problem": "A school has 10 classes of 28 pupils. How many pupils are there?", "answer": 280}
+{"id": "school-3", "problem": "A school has 6 classes of 23 pupils. How many pupils are there?", "answer": 138}
+{"id": "school-4", "problem": "A school has 4 classes of 25 pupils. How many pupils are there?", "answer": 100}
+{"id": "school-5", "problem": "A school has 8 classes of 19 pupils. How many pupils are there?", "answer": 152}
+{"id": "school-6", "problem": "A school has 8 classes of 24 pupils. How many pupils are there?", "answer": 192}
+{"id": "school-7", "problem": "A school has 9 classes of 22 pupils. How many pupils are there?", "answer": 198}
+{"id": "beads-0", "problem": "A necklace uses 10 beads. How many beads do 33 necklaces use?", "answer": 330}
+{"id": "beads-1", "problem": "A necklace uses 20 beads. How many beads do 16 necklaces use?", "answer": 320}
+{"id": "beads-2", "problem": "A necklace uses 28 beads. How many beads do 20 necklaces use?", "answer": 560}
+{"id": "beads-3", "problem": "A necklace uses 16 beads. How many beads do 25 necklaces use?", "answer": 400}
+{"id": "beads-4", "problem": "A necklace uses 10 beads. How many beads do 26 necklaces use?", "answer": 260}
+{"id": "beads-5", "problem": "A necklace uses 15 beads. How many beads do 23 necklaces use?", "answer": 345}
+{"id": "beads-6", "problem": "A necklace uses 15 beads. How many beads do 13 necklaces use?", "answer": 195}
+{"id": "beads-7", "problem": "A necklace uses 12 beads. How many beads do 30 necklaces use?", "answer": 360}
+{"id": "postcards-0", "problem": "Eva buys 12 postcards at 2 dollars each. How many dollars does she spend on postcards?", "answer": 24}
+{"id": "postcards-1", "problem": "Eva buys 19 postcards at 2 dollars each. How many dollars does she spend on postcards?", "answer": 38}
+{"id": "postcards-2", "problem": "Eva buys 26 postcards at 5 dollars each. How many dollars does she spend on postcards?", "answer": 130}
+{"id": "postcards-3", "problem": "Eva buys 11 postcards at 3 dollars each. How many dollars does she spend on postcards?", "answer": 33}
+{"id": "postcards-4", "problem": "Eva buys 20 postcards at 3 dollars each. How many dollars does she spend on postcards?", "answer": 60}
+{"id": "postcards-5", "problem": "Eva buys 28 postcards at 4 dollars each. How many dollars does she spend on postcards?", "answer": 112}
+{"id": "postcards-6", "problem": "Eva buys 30 postcards at 2 dollars each. How many dollars does she spend on postcards?", "answer": 60}
+{"id": "postcards-7", "problem": "Eva buys 10 postcards at 2 dollars each. How many dollars does she spend on postcards?", "answer": 20}
+{"id": "trucks-0", "problem": "Each of 8 trucks carries 13 crates. How many crates do the trucks carry?", "answer": 104}
+{"id": "trucks-1", "problem": "Each of 8 trucks carries 14 crates. How many crates do the trucks carry?", "answer": 112}
+{"id": "trucks-2", "problem": "Each of 15 trucks carries 18 crates. How many crates do the trucks carry?", "answer": 270}
+{"id": "trucks-3", "problem": "Each of 12 trucks carries 14 crates. How many crates do the trucks carry?", "answer": 168}
+{"id": "trucks-4", "problem": "Each of 9 trucks carries 21 crates. How many crates do the trucks carry?", "answer": 189}
+{"id": "trucks-5", "problem": "Each of 10 trucks carries 18 crates. How many crates do the trucks carry?", "answer": 180}
+{"id": "trucks-6", "problem": "Each of 8 trucks carries 17 crates. How many crates do the trucks carry?", "answer": 136}
+{"id": "trucks-7", "problem": "Each of 11 trucks carries 23 crates. How many crates do the trucks carry?", "answer": 253}
+{"id": "flowers-0", "problem": "A florist has 140 roses. She makes 5 bunches with 8 roses in each. How many roses does she use?", "answer": 40}
+{"id": "flowers-1", "problem": "A florist has 190 roses. She makes 6 bunches with 12 roses in each. How many roses does she use?", "answer": 72}
+{"id": "flowers-2", "problem": "A florist has 150 roses. She makes 8 bunches with 6 roses in each. How many roses does she use?", "answer": 48}
+{"id": "flowers-3", "problem": "A florist has 160 roses. She makes 6 bunches with 12 roses in each. How many roses does she use?", "answer": 72}
+{"id": "flowers-4", "problem": "A florist has 150 roses. She makes 8 bunches with 11 roses in each. How many roses does she use?", "answer": 88}
+{"id": "flowers-5", "problem": "A florist has 180 roses. She makes 5 bunches with 7 roses in each. How many roses does she use?", "answer": 35}
+{"id": "flowers-6", "problem": "A florist has 135 roses. She makes 8 bunches with 8 roses in each. How many roses does she use?", "answer": 64}
+{"id": "flowers-7", "problem": "A florist has 155 roses. She makes 8 bunches with 9 roses in each. How many roses does she use?", "answer": 72}
+{"id": "mountain-0", "problem": "A mountain hut is 800 metres above a village. Climbers go up 100 metres an hour. How many metres do they climb in 2 hours?", "answer": 200}
+{"id": "mountain-1", "problem": "A mountain hut is 1700 metres above a village. Climbers go up 250 metres an hour. How many metres do they climb in 4 hours?", "answer": 1000}
+{"id": "mountain-2", "problem": "A mountain hut is 2100 metres above a village. Climbers go up 200 metres an hour. How many metres do they climb in 2 hours?", "answer": 400}
+{"id": "mountain-3", "problem": "A mountain hut is 900 metres above a village. Climbers go up 100 metres an hour. How many metres do they climb in 4 hours?", "answer": 400}
+{"id": "mountain-4", "problem": "A mountain hut is 1100 metres above a village. Climbers go up 300 metres an hour. How many metres do they climb in 2 hours?", "answer": 600}
+{"id": "mountain-5", "problem": "A mountain hut is 1600 metres above a village. Climbers go up 250 metres an hour. How many metres do they climb in 3 hours?", "answer": 750}
+{"id": "mountain-6", "problem": "A mountain hut is 2400 metres above a village. Climbers go up 300 metres an hour. How many metres do they climb in 5 hours?", "answer": 1500}
+{"id": "mountain-7", "problem": "A mountain hut is 2200 metres above a village. Climbers go up 100 metres an hour. How many metres do they climb in 3 hours?", "answer": 300}
+{"id": "soup-0", "problem": "A cook makes 9 pots of soup, and each pot serves 10 people. How many people can be served?", "answer": 90}
+{"id": "soup-1", "problem": "A cook makes 8 pots of soup, and each pot serves 7 people. How many people can be served?", "answer": 56}
+{"id": "soup-2", "problem": "A cook makes 7 pots of soup, and each pot serves 6 people. How many people can be served?", "answer": 42}
+{"id": "soup-3", "problem": "A cook makes 3 pots of soup, and each pot serves 5 people. How many people can be served?", "answer": 15}
+{"id": "soup-4", "problem": "A cook makes 9 pots of soup, and each pot serves 6 people. How many people can be served?", "answer": 54}
+{"id": "soup-5", "problem": "A cook makes 6 pots of soup, and each pot serves 6 people. How many people can be served?", "answer": 36}
+{"id": "soup-6", "problem": "A cook makes 7 pots of soup, and each pot serves 8 people. How many people can be served?", "answer": 56}
+{"id": "soup-7", "problem": "A cook makes 4 pots of soup, and each pot serves 9 people. How many people can be served?", "answer": 36}
+{"id": "printer-0", "problem": "A printer prints 16 pages a minute. How many pages does it print in 11 minutes?", "answer": 176}
+{"id": "printer-1", "problem": "A printer prints 40 pages a minute. How many pages does it print in 5 minutes?", "answer": 200}
+{"id": "printer-2", "problem": "A printer prints 28 pages a minute. How many pages does it print in 17 minutes?", "answer": 476}
+{"id": "printer-3", "problem": "A printer prints 26 pages a minute. How many pages does it print in 10 minutes?", "answer": 260}
+{"id": "printer-4", "problem": "A printer prints 40 pages a minute. How many pages does it print in 17 minutes?", "answer": 680}
+{"id": "printer-5", "problem": "A printer prints 40 pages a minute. How many pages does it print in 7 minutes?", "answer": 280}
+{"id": "printer-6", "problem": "A printer prints 30 pages a minute. How many pages does it print in 16 minutes?", "answer": 480}
+{"id": "printer-7", "problem": "A printer prints 36 pages a minute. How many pages does it print in 14 minutes?", "answer": 504}
+{"id": "horses-0", "problem": "A stable has 10 horses, and each eats 8 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 80}
+{"id": "horses-1", "problem": "A stable has 6 horses, and each eats 5 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 30}
+{"id": "horses-2", "problem": "A stable has 15 horses, and each eats 5 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 75}
+{"id": "horses-3", "problem": "A stable has 6 horses, and each eats 10 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 60}
+{"id": "horses-4", "problem": "A stable has 12 horses, and each eats 7 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 84}
+{"id": "horses-5", "problem": "A stable has 7 horses, and each eats 10 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 70}
+{"id": "horses-6", "problem": "A stable has 11 horses, and each eats 10 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 110}
+{"id": "horses-7", "problem": "A stable has 11 horses, and each eats 5 kilograms of hay a day. How many kilograms of hay do they eat in a day?", "answer": 55}
+{"id": "concert-0", "problem": "A concert hall has 850 seats, and 6 concerts are planned. How many tickets can be sold in all?", "answer": 5100}
+{"id": "concert-1", "problem": "A concert hall has 650 seats, and 6 concerts are planned. How many tickets can be sold in all?", "answer": 3900}
+{"id": "concert-2", "problem": "A concert hall has 300 seats, and 5 concerts are planned. How many tickets can be sold in all?", "answer": 1500}
+{"id": "concert-3", "problem": "A concert hall has 350 seats, and 8 concerts are planned. How many tickets can be sold in all?", "answer": 2800}
+{"id": "concert-4", "problem": "A concert hall has 400 seats, and 8 concerts are planned. How many tickets can be sold in all?", "answer": 3200}
+{"id": "concert-5", "problem": "A concert hall has 800 seats, and 8 concerts are planned. How many tickets can be sold in all?", "answer": 6400}
+{"id": "concert-6", "problem": "A concert hall has 300 seats, and 4 concerts are planned. How many tickets can be sold in all?", "answer": 1200}
+{"id": "concert-7", "problem": "A concert hall has 350 seats, and 6 concerts are planned. How many tickets can be sold in all?", "answer": 2100}
+{"id": "honey-0", "problem": "A beekeeper has 14 hives, and each gives 20 kilograms of honey. How many kilograms of honey is that?", "answer": 280}
+{"id": "honey-1", "problem": "A beekeeper has 13 hives, and each gives 9 kilograms of honey. How many kilograms of honey is that?", "answer": 117}
+{"id": "honey-2", "problem": "A beekeeper has 12 hives, and each gives 23 kilograms of honey. How many kilograms of honey is that?", "answer": 276}
+{"id": "honey-3", "problem": "A beekeeper has 8 hives, and each gives 9 kilograms of honey. How many kilograms of honey is that?", "answer": 72}
+{"id": "honey-4", "problem": "A beekeeper has 12 hives, and each gives 15 kilograms of honey. How many kilograms of honey is that?", "answer": 180}
+{"id": "honey-5", "problem": "A beekeeper has 13 hives, and each gives 14 kilograms of honey. How many kilograms of honey is that?", "answer": 182}
+{"id": "honey-6", "problem": "A beekeeper has 16 hives, and each gives 16 kilograms of honey. How many kilograms of honey is that?", "answer": 256}
+{"id": "honey-7", "problem": "A beekeeper has 14 hives, and each gives 19 kilograms of honey. How many kilograms of honey is that?", "answer": 266}
+{"id": "tiles-0", "problem": "A floor is 9 metres long and 6 metres wide, and a square metre needs 7 tiles. How many tiles does the floor need?", "answer": 378}
+{"id": "tiles-1", "problem": "A floor is 6 metres long and 4 metres wide, and a square metre needs 6 tiles. How many tiles does the floor need?", "answer": 144}
+{"id": "tiles-2", "problem": "A floor is 9 metres long and 8 metres wide, and a square metre needs 7 tiles. How many tiles does the floor need?", "answer": 504}
+{"id": "tiles-3", "problem": "A floor is 4 metres long and 5 metres wide, and a square metre needs 6 tiles. How many tiles does the floor need?", "answer": 120}
+{"id": "tiles-4", "problem": "A floor is 5 metres long and 2 metres wide, and a square metre needs 7 tiles. How many tiles does the floor need?", "answer": 70}
+{"id": "tiles-5", "problem": "A floor is 7 metres long and 5 metres wide, and a square metre needs 5 tiles. How many tiles does the floor need?", "answer": 175}
+{"id": "tiles-6", "problem": "A floor is 5 metres long and 2 metres wide, and a square metre needs 4 tiles. How many tiles does the floor need?", "answer": 40}
+{"id": "tiles-7", "problem": "A floor is 3 metres long and 3 metres wide, and a square metre needs 6 tiles. How many tiles does the floor need?", "answer": 54}
+{"id": "tournament-0", "problem": "A tournament has 10 teams of 12 players. How many players are there?", "answer": 120}
+{"id": "tournament-1", "problem": "A tournament has 11 teams of 15 players. How many players are there?", "answer": 165}
+{"id": "tournament-2", "problem": "A tournament has 10 teams of 13 players. How many players are there?", "answer": 130}
+{"id": "tournament-3", "problem": "A tournament has 9 teams of 5 players. How many players are there?", "answer": 45}
+{"id": "tournament-4", "problem": "A tournament has 5 teams of 13 players. How many players are there?", "answer": 65}
+{"id": "tournament-5", "problem": "A tournament has 5 teams of 6 players. How many players are there?", "answer": 30}
+{"id": "tournament-6", "problem": "A tournament has 6 teams of 12 players. How many players are there?", "answer": 72}
+{"id": "tournament-7", "problem": "A tournament has 11 teams of 14 players. How many players are there?", "answer": 154}
+{"id": "bikes-0", "problem": "A shop rents out 19 bikes a day at 19 dollars each. How many dollars does it take in a day?", "answer": 361}
+{"id": "bikes-1", "problem": "A shop rents out 20 bikes a day at 13 dollars each. How many dollars does it take in a day?", "answer": 260}
+{"id": "bikes-2", "problem": "A shop rents out 14 bikes a day at 13 dollars each. How many dollars does it take in a day?", "answer": 182}
+{"id": "bikes-3", "problem": "A shop rents out 10 bikes a day at 19 dollars each. How many dollars does it take in a day?", "answer": 190}
+{"id": "bikes-4", "problem": "A shop rents out 20 bikes a day at 17 dollars each. How many dollars does it take in a day?", "answer": 340}
+{"id": "bikes-5", "problem": "A shop rents out 11 bikes a day at 24 dollars each. How many dollars does it take in a day?", "answer": 264}
+{"id": "bikes-6", "problem": "A shop rents out 15 bikes a day at 23 dollars each. How many dollars does it take in a day?", "answer": 345}
+{"id": "bikes-7", "problem": "A shop rents out 10 bikes a day at 25 dollars each. How many dollars does it take in a day?", "answer": 250}
+{"id": "snow-0", "problem": "Snow falls at 8 centimetres an hour for 9 hours. How many centimetres of snow fall?", "answer": 72}
+{"id": "snow-1", "problem": "Snow falls at 15 centimetres an hour for 7 hours. How many centimetres of snow fall?", "answer": 105}
+{"id": "snow-2", "problem": "Snow falls at 4 centimetres an hour for 7 hours. How many centimetres of snow fall?", "answer": 28}
+{"id": "snow-3", "problem": "Snow falls at 4 centimetres an hour for 9 hours. How many centimetres of snow fall?", "answer": 36}
+{"id": "snow-4", "problem": "Snow falls at 12 centimetres an hour for 5 hours. How many centimetres of snow fall?", "answer": 60}
+{"id": "snow-5", "problem": "Snow falls at 10 centimetres an hour for 5 hours. How many centimetres of snow fall?", "answer": 50}
+{"id": "snow-6", "problem": "Snow falls at 12 centimetres an hour for 4 hours. How many centimetres of snow fall?", "answer": 48}
+{"id": "snow-7", "problem": "Snow falls at 7 centimetres an hour for 6 hours. How many centimetres of snow fall?", "answer": 42}
+{"id": "stairs-0", "problem": "A tower has 4 flights of stairs with 22 steps in each. How many steps are there from the bottom to the top?", "answer": 88}
+{"id": "stairs-1", "problem": "A tower has 10 flights of stairs with 15 steps in each. How many steps are there from the bottom to the top?", "answer": 150}
+{"id": "stairs-2", "problem": "A tower has 6 flights of stairs with 12 steps in each. How many steps are there from the bottom to the top?", "answer": 72}
+{"id": "stairs-3", "problem": "A tower has 10 flights of stairs with 22 steps in each. How many steps are there from the bottom to the top?", "answer": 220}
+{"id": "stairs-4", "problem": "A tower has 12 flights of stairs with 17 steps in each. How many steps are there from the bottom to the top?", "answer": 204}
+{"id": "stairs-5", "problem": "A tower has 11 flights of stairs with 20 steps in each. How many steps are there from the bottom to the top?", "answer": 220}
+{"id": "stairs-6", "problem": "A tower has 8 flights of stairs with 19 steps in each. How many steps are there from the bottom to the top?", "answer": 152}
+{"id": "stairs-7", "problem": "A tower has 8 flights of stairs with 12 steps in each. How many steps are there from the bottom to the top?", "answer": 96}
+{"id": "milk-0", "problem": "A farm has 27 cows, and each gives 30 litres of milk a day. How many litres is that a day?", "answer": 810}
+{"id": "milk-1", "problem": "A farm has 22 cows, and each gives 22 litres of milk a day. How many litres is that a day?", "answer": 484}
+{"id": "milk-2", "problem": "A farm has 17 cows, and each gives 18 litres of milk a day. How many litres is that a day?", "answer": 306}
+{"id": "milk-3", "problem": "A farm has 19 cows, and each gives 19 litres of milk a day. How many litres is that a day?", "answer": 361}
+{"id": "milk-4", "problem": "A farm has 12 cows, and each gives 28 litres of milk a day. How many litres is that a day?", "answer": 336}
+{"id": "milk-5", "problem": "A farm has 19 cows, and each gives 29 litres of milk a day. How many litres is that a day?", "answer": 551}
+{"id": "milk-6", "problem": "A farm has 29 cows, and each gives 25 litres of milk a day. How many litres is that a day?", "answer": 725}
+{"id": "milk-7", "problem": "A farm has 9 cows, and each gives 21 litres of milk a day. How many litres is that a day?", "answer": 189}
+{"id": "photos-0", "problem": "A camera has 130 photos on it. Zoe deletes 40 of them. How many photos are left?", "answer": 90}
+{"id": "photos-1", "problem": "A camera has 180 photos on it. Zoe deletes 45 of them. How many photos are left?", "answer": 135}
+{"id": "photos-2", "problem": "A camera has 170 photos on it. Zoe deletes 50 of them. How many photos are left?", "answer": 120}
+{"id": "photos-3", "problem": "A camera has 160 photos on it. Zoe deletes 55 of them. How many photos are left?", "answer": 105}
+{"id": "photos-4", "problem": "A camera has 120 photos on it. Zoe deletes 60 of them. How many photos are left?", "answer": 60}
+{"id": "photos-5", "problem": "A camera has 150 photos on it. Zoe deletes 45 of them. How many photos are left?", "answer": 105}
+{"id": "photos-6", "problem": "A camera has 280 photos on it. Zoe deletes 25 of them. How many photos are left?", "answer": 255}
+{"id": "photos-7", "problem": "A camera has 60 photos on it. Zoe deletes 30 of them. How many photos are left?", "answer": 30}
+{"id": "cakes-0", "problem": "A cake needs 3 eggs and 3 cups of flour. How many eggs do 14 cakes need?", "answer": 42}
+{"id": "cakes-1", "problem": "A cake needs 5 eggs and 5 cups of flour. How many eggs do 7 cakes need?", "answer": 35}
+{"id": "cakes-2", "problem": "A cake needs 5 eggs and 2 cups of flour. How many eggs do 5 cakes need?", "answer": 25}
+{"id": "cakes-3", "problem": "A cake needs 3 eggs and 4 cups of flour. How many eggs do 10 cakes need?", "answer": 30}
+{"id": "cakes-4", "problem": "A cake needs 5 eggs and 4 cups of flour. How many eggs do 5 cakes need?", "answer": 25}
+{"id": "cakes-5", "problem": "A cake needs 6 eggs and 3 cups of flour. How many eggs do 11 cakes need?", "answer": 66}
+{"id": "cakes-6", "problem": "A cake needs 6 eggs and 3 cups of flour. How many eggs do 5 cakes need?", "answer": 30}
+{"id": "cakes-7", "problem": "A cake needs 3 eggs and 2 cups of flour. How many eggs do 13 cakes need?", "answer": 39}
+{"id": "elevator-0", "problem": "A lift can carry 500 kilograms. 3 people of 90 kilograms each get in. How many kilograms do they weigh together?", "answer": 270}
+{"id": "elevator-1", "problem": "A lift can carry 600 kilograms. 5 people of 60 kilograms each get in. How many kilograms do they weigh together?", "answer": 300}
+{"id": "elevator-2", "problem": "A lift can carry 850 kilograms. 4 people of 70 kilograms each get in. How many kilograms do they weigh together?", "answer": 280}
+{"id": "elevator-3", "problem": "A lift can carry 550 kilograms. 4 people of 75 kilograms each get in. How many kilograms do they weigh together?", "answer": 300}
+{"id": "elevator-4", "problem": "A lift can carry 650 kilograms. 3 people of 85 kilograms each get in. How many kilograms do they weigh together?", "answer": 255}
+{"id": "elevator-5", "problem": "A lift can carry 800 kilograms. 3 people of 80 kilograms each get in. How many kilograms do they weigh together?", "answer": 240}
+{"id": "elevator-6", "problem": "A lift can carry 700 kilograms. 5 people of 70 kilograms each get in. How many kilograms do they weigh together?", "answer": 350}
+{"id": "elevator-7", "problem": "A lift can carry 850 kilograms. 5 people of 75 kilograms each get in. How many kilograms do they weigh together?", "answer": 375}
+{"id": "shells-0", "problem": "Ben collects 23 shells and Cara collects 3 times as many. How many shells does Cara collect?", "answer": 69}
+{"id": "shells-1", "problem": "Ben collects 38 shells and Cara collects 3 times as many. How many shells does Cara collect?", "answer": 114}
+{"id": "shells-2", "problem": "Ben collects 39 shells and Cara collects 2 times as many. How many shells does Cara collect?", "answer": 78}
+{"id": "shells-3", "problem": "Ben collects 21 shells and Cara collects 4 times as many. How many shells does Cara collect?", "answer": 84}
+{"id": "shells-4", "problem": "Ben collects 22 shells and Cara collects 2 times as many. How many shells does Cara collect?", "answer": 44}
+{"id": "shells-5", "problem": "Ben collects 24 shells and Cara collects 4 times as many. How many shells does Cara collect?", "answer": 96}
+{"id": "shells-6", "problem": "Ben collects 28 shells and Cara collects 3 times as many. How many shells does Cara collect?", "answer": 84}
+{"id": "shells-7", "problem": "Ben collects 30 shells and Cara collects 2 times as many. How many shells does Cara collect?", "answer": 60}
+{"id": "rope-0", "problem": "A sailor has a rope 90 metres long. She cuts off 4 pieces of 5 metres. How many metres does she cut off?", "answer": 20}
+{"id": "rope-1", "problem": "A sailor has a rope 65 metres long. She cuts off 5 pieces of 5 metres. How many metres does she cut off?", "answer": 25}
+{"id": "rope-2", "problem": "A sailor has a rope 50 metres long. She cuts off 2 pieces of 5 metres. How many metres does she cut off?", "answer": 10}
+{"id": "rope-3", "problem": "A sailor has a rope 45 metres long. She cuts off 3 pieces of 7 metres. How many metres does she cut off?", "answer": 21}
+{"id": "rope-4", "problem": "A sailor has a rope 80 metres long. She cuts off 8 pieces of 4 metres. How many metres does she cut off?", "answer": 32}
+{"id": "rope-5", "problem": "A sailor has a rope 95 metres long. She cuts off 8 pieces of 4 metres. How many metres does she cut off?", "answer": 32}
+{"id": "rope-6", "problem": "A sailor has a rope 65 metres long. She cuts off 5 pieces of 8 metres. How many metres does she cut off?", "answer": 40}
+{"id": "rope-7", "problem": "A sailor has a rope 120 metres long. She cuts off 6 pieces of 6 metres. How many metres does she cut off?", "answer": 36}
+{"id": "museum-0", "problem": "On Saturday 90 adults visit a museum and pay 11 dollars each. How many dollars do they pay?", "answer": 990}
+{"id": "museum-1", "problem": "On Saturday 150 adults visit a museum and pay 10 dollars each. How many dollars do they pay?", "answer": 1500}
+{"id": "museum-2", "problem": "On Saturday 75 adults visit a museum and pay 7 dollars each. How many dollars do they pay?", "answer": 525}
+{"id": "museum-3", "problem": "On Saturday 45 adults visit a museum and pay 10 dollars each. How many dollars do they pay?", "answer": 450}
+{"id": "museum-4", "problem": "On Saturday 120 adults visit a museum and pay 6 dollars each. How many dollars do they pay?", "answer": 720}
+{"id": "museum-5", "problem": "On Saturday 150 adults visit a museum and pay 11 dollars each. How many dollars do they pay?", "answer": 1650}
+{"id": "museum-6", "problem": "On Saturday 115 adults visit a museum and pay 7 dollars each. How many dollars do they pay?", "answer": 805}
+{"id": "museum-7", "problem": "On Saturday 120 adults visit a museum and pay 13 dollars each. How many dollars do they pay?", "answer": 1560}
+{"id": "batteries-0", "problem": "A toy needs 4 batteries. How many batteries do 21 toys need?", "answer": 84}
+{"id": "batteries-1", "problem": "A toy needs 2 batteries. How many batteries do 24 toys need?", "answer": 48}
+{"id": "batteries-2", "problem": "A toy needs 2 batteries. How many batteries do 6 toys need?", "answer": 12}
+{"id": "batteries-3", "problem": "A toy needs 4 batteries. How many batteries do 10 toys need?", "answer": 40}
+{"id": "batteries-4", "problem": "A toy needs 4 batteries. How many batteries do 13 toys need?", "answer": 52}
+{"id": "batteries-5", "problem": "A toy needs 4 batteries. How many batteries do 16 toys need?", "answer": 64}
+{"id": "batteries-6", "problem": "A toy needs 4 batteries. How many batteries do 11 toys need?", "answer": 44}
+{"id": "batteries-7", "problem": "A toy needs 4 batteries. How many batteries do 6 toys need?", "answer": 24}
+{"id": "trees-0", "problem": "A forest has 60 oak trees and 40 fewer pine trees than oaks. How many pine trees are there?", "answer": 20}
+{"id": "trees-1", "problem": "A forest has 200 oak trees and 10 fewer pine trees than oaks. How many pine trees are there?", "answer": 190}
+{"id": "trees-2", "problem": "A forest has 190 oak trees and 10 fewer pine trees than oaks. How many pine trees are there?", "answer": 180}
+{"id": "trees-3", "problem": "A forest has 200 oak trees and 15 fewer pine trees than oaks. How many pine trees are there?", "answer": 185}
+{"id": "trees-4", "problem": "A forest has 160 oak trees and 25 fewer pine trees than oaks. How many pine trees are there?", "answer": 135}
+{"id": "trees-5", "problem": "A forest has 110 oak trees and 30 fewer pine trees than oaks. How many pine trees are there?", "answer": 80}
+{"id": "trees-6", "problem": "A forest has 180 oak trees and 40 fewer pine trees than oaks. How many pine trees are there?", "answer": 140}
+{"id": "trees-7", "problem": "A forest has 150 oak trees and 15 fewer pine trees than oaks. How many pine trees are there?", "answer": 135}
+{"id": "laundry-0", "problem": "A laundry washes 6 loads an hour. How many loads does it wash in 18 hours?", "answer": 108}
+{"id": "laundry-1", "problem": "A laundry washes 3 loads an hour. How many loads does it wash in 17 hours?", "answer": 51}
+{"id": "laundry-2", "problem": "A laundry washes 4 loads an hour. How many loads does it wash in 10 hours?", "answer": 40}
+{"id": "laundry-3", "problem": "A laundry washes 7 loads an hour. How many loads does it wash in 18 hours?", "answer": 126}
+{"id": "laundry-4", "problem": "A laundry washes 7 loads an hour. How many loads does it wash in 16 hours?", "answer": 112}
+{"id": "laundry-5", "problem": "A laundry washes 7 loads an hour. How many loads does it wash in 11 hours?", "answer": 77}
+{"id": "laundry-6", "problem": "A laundry washes 5 loads an hour. How many loads does it wash in 14 hours?", "answer": 70}
+{"id": "laundry-7", "problem": "A laundry washes 7 loads an hour. How many loads does it wash in 20 hours?", "answer": 140}
+{"id": "zoo-0", "problem": "A zoo has 9 lions, and each eats 4 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 36}
+{"id": "zoo-1", "problem": "A zoo has 10 lions, and each eats 5 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 50}
+{"id": "zoo-2", "problem": "A zoo has 10 lions, and each eats 9 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 90}
+{"id": "zoo-3", "problem": "A zoo has 11 lions, and each eats 7 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 77}
+{"id": "zoo-4", "problem": "A zoo has 4 lions, and each eats 5 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 20}
+{"id": "zoo-5", "problem": "A zoo has 5 lions, and each eats 4 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 20}
+{"id": "zoo-6", "problem": "A zoo has 7 lions, and each eats 5 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 35}
+{"id": "zoo-7", "problem": "A zoo has 6 lions, and each eats 6 kilograms of meat a day. How many kilograms of meat do the lions eat a day?", "answer": 36}
+{"id": "letters-0", "problem": "A postman delivers letters to 25 streets with 8 houses on each. How many houses is that?", "answer": 200}
+{"id": "letters-1", "problem": "A postman delivers letters to 15 streets with 8 houses on each. How many houses is that?", "answer": 120}
+{"id": "letters-2", "problem": "A postman delivers letters to 25 streets with 7 houses on each. How many houses is that?", "answer": 175}
+{"id": "letters-3", "problem": "A postman delivers letters to 22 streets with 5 houses on each. How many houses is that?", "answer": 110}
+{"id": "letters-4", "problem": "A postman delivers letters to 24 streets with 5 houses on each. How many houses is that?", "answer": 120}
+{"id": "letters-5", "problem": "A postman delivers letters to 30 streets with 8 houses on each. How many houses is that?", "answer": 240}
+{"id": "letters-6", "problem": "A postman delivers letters to 20 streets with 4 houses on each. How many houses is that?", "answer": 80}
+{"id": "letters-7", "problem": "A postman delivers letters to 15 streets with 6 houses on each. How many houses is that?", "answer": 90}
+{"id": "plants-0", "problem": "A plant is 16 centimetres tall and grows 6 centimetres a week. How tall is it after 3 weeks, in centimetres?", "answer": 34}
+{"id": "plants-1", "problem": "A plant is 11 centimetres tall and grows 5 centimetres a week. How tall is it after 10 weeks, in centimetres?", "answer": 61}
+{"id": "plants-2", "problem": "A plant is 19 centimetres tall and grows 6 centimetres a week. How tall is it after 9 weeks, in centimetres?", "answer": 73}
+{"id": "plants-3", "problem": "A plant is 11 centimetres tall and grows 5 centimetres a week. How tall is it after 3 weeks, in centimetres?", "answer": 26}
+{"id": "plants-4", "problem": "A plant is 14 centimetres tall and grows 3 centimetres a week. How tall is it after 9 weeks, in centimetres?", "answer": 41}
+{"id": "plants-5", "problem": "A plant is 8 centimetres tall and grows 5 centimetres a week. How tall is it after 4 weeks, in centimetres?", "answer": 28}
+{"id": "plants-6", "problem": "A plant is 20 centimetres tall and grows 4 centimetres a week. How tall is it after 9 weeks, in centimetres?", "answer": 56}
+{"id": "plants-7", "problem": "A plant is 20 centimetres tall and grows 4 centimetres a week. How tall is it after 10 weeks, in centimetres?", "answer": 60}
+{"id": "shoes-0", "problem": "A pair of shoes costs 20 dollars. How many dollars do 3 pairs cost?", "answer": 60}
+{"id": "shoes-1", "problem": "A pair of shoes costs 40 dollars. How many dollars do 5 pairs cost?", "answer": 200}
+{"id": "shoes-2", "problem": "A pair of shoes costs 35 dollars. How many dollars do 6 pairs cost?", "answer": 210}
+{"id": "shoes-3", "problem": "A pair of shoes costs 90 dollars. How many dollars do 2 pairs cost?", "answer": 180}
+{"id": "shoes-4", "problem": "A pair of shoes costs 70 dollars. How many dollars do 6 pairs cost?", "answer": 420}
+{"id": "shoes-5", "problem": "A pair of shoes costs 60 dollars. How many dollars do 3 pairs cost?", "answer": 180}
+{"id": "shoes-6", "problem": "A pair of shoes costs 40 dollars. How many dollars do 6 pairs cost?", "answer": 240}
+{"id": "shoes-7", "problem": "A pair of shoes costs 60 dollars. How many dollars do 2 pairs cost?", "answer": 120}
+{"id": "village-0", "problem": "A village has 600 people, and 30 percent of them are children. How many children are there?", "answer": 180}
+{"id": "village-1", "problem": "A village has 900 people, and 30 percent of them are children. How many children are there?", "answer": 270}
+{"id": "village-2", "problem": "A village has 400 people, and 30 percent of them are children. How many children are there?", "answer": 120}
+{"id": "village-3", "problem": "A village has 200 people, and 10 percent of them are children. How many children are there?", "answer": 20}
+{"id": "village-4", "problem": "A village has 550 people, and 30 percent of them are children. How many children are there?", "answer": 165}
+{"id": "village-5", "problem": "A village has 300 people, and 20 percent of them are children. How many children are there?", "answer": 60}
+{"id": "village-6", "problem": "A village has 650 people, and 20 percent of them are children. How many children are there?", "answer": 130}
+{"id": "village-7", "problem": "A village has 800 people, and 20 percent of them are children. How many children are there?", "answer": 160}
+{"id": "sale-0", "problem": "A coat normally costs 100 dollars. It is reduced by 30 percent. How many dollars is the reduction?", "answer": 30}
+{"id": "sale-1", "problem": "A coat normally costs 120 dollars. It is reduced by 20 percent. How many dollars is the reduction?", "answer": 24}
+{"id": "sale-2", "problem": "A coat normally costs 80 dollars. It is reduced by 20 percent. How many dollars is the reduction?", "answer": 16}
+{"id": "sale-3", "problem": "A coat normally costs 100 dollars. It is reduced by 40 percent. How many dollars is the reduction?", "answer": 40}
+{"id": "sale-4", "problem": "A coat normally costs 50 dollars. It is reduced by 40 percent. How many dollars is the reduction?", "answer": 20}
+{"id": "sale-5", "problem": "A coat normally costs 140 dollars. It is reduced by 10 percent. How many dollars is the reduction?", "answer": 14}
+{"id": "sale-6", "problem": "A coat normally costs 200 dollars. It is reduced by 40 percent. How many dollars is the reduction?", "answer": 80}
+{"id": "sale-7", "problem": "A coat normally costs 50 dollars. It is reduced by 20 percent. How many dollars is the reduction?", "answer": 10}
+{"id": "exam-0", "problem": "An exam has 80 questions, and Ivan gets 50 percent of them right. How many questions does he get right?", "answer": 40}
+{"id": "exam-1", "problem": "An exam has 60 questions, and Ivan gets 50 percent of them right. How many questions does he get right?", "answer": 30}
+{"id": "exam-2", "problem": "An exam has 35 questions, and Ivan gets 80 percent of them right. How many questions does he get right?", "answer": 28}
+{"id": "exam-3", "problem": "An exam has 65 questions, and Ivan gets 60 percent of them right. How many questions does he get right?", "answer": 39}
+{"id": "exam-4", "problem": "An exam has 20 questions, and Ivan gets 60 percent of them right. How many questions does he get right?", "answer": 12}
+{"id": "exam-5", "problem": "An exam has 30 questions, and Ivan gets 60 percent of them right. How many questions does he get right?", "answer": 18}
+{"id": "exam-6", "problem": "An exam has 20 questions, and Ivan gets 50 percent of them right. How many questions does he get right?", "answer": 10}
+{"id": "exam-7", "problem": "An exam has 60 questions, and Ivan gets 80 percent of them right. How many questions does he get right?", "answer": 48}
+{"id": "bank-0", "problem": "Lucy puts 200 dollars into an account that pays 4 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 8}
+{"id": "bank-1", "problem": "Lucy puts 500 dollars into an account that pays 2 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 10}
+{"id": "bank-2", "problem": "Lucy puts 400 dollars into an account that pays 2 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 8}
+{"id": "bank-3", "problem": "Lucy puts 900 dollars into an account that pays 3 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 27}
+{"id": "bank-4", "problem": "Lucy puts 900 dollars into an account that pays 5 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 45}
+{"id": "bank-5", "problem": "Lucy puts 800 dollars into an account that pays 9 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 72}
+{"id": "bank-6", "problem": "Lucy puts 600 dollars into an account that pays 6 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 36}
+{"id": "bank-7", "problem": "Lucy puts 500 dollars into an account that pays 5 percent of that amount in interest each year. How many dollars of interest does she get in one year?", "answer": 25}
+{"id": "mixture-0", "problem": "A drink is mixed from 5 parts syrup and 5 parts water. One part is 5 millilitres. How many millilitres of water are used?", "answer": 25}
+{"id": "mixture-1", "problem": "A drink is mixed from 4 parts syrup and 6 parts water. One part is 11 millilitres. How many millilitres of water are used?", "answer": 66}
+{"id": "mixture-2", "problem": "A drink is mixed from 6 parts syrup and 8 parts water. One part is 8 millilitres. How many millilitres of water are used?", "answer": 64}
+{"id": "mixture-3", "problem": "A drink is mixed from 6 parts syrup and 7 parts water. One part is 8 millilitres. How many millilitres of water are used?", "answer": 56}
+{"id": "mixture-4", "problem": "A drink is mixed from 2 parts syrup and 3 parts water. One part is 10 millilitres. How many millilitres of water are used?", "answer": 30}
+{"id": "mixture-5", "problem": "A drink is mixed from 2 parts syrup and 5 parts water. One part is 8 millilitres. How many millilitres of water are used?", "answer": 40}
+{"id": "mixture-6", "problem": "A drink is mixed from 5 parts syrup and 6 parts water. One part is 10 millilitres. How many millilitres of water are used?", "answer": 60}
+{"id": "mixture-7", "problem": "A drink is mixed from 6 parts syrup and 7 parts water. One part is 12 millilitres. How many millilitres of water are used?", "answer": 84}
+{"id": "ratio_boys-0", "problem": "In a club there are 2 boys for every 4 girls. There are 6 groups like that. How many girls are in the club?", "answer": 24}
+{"id": "ratio_boys-1", "problem": "In a club there are 2 boys for every 4 girls. There are 4 groups like that. How many girls are in the club?", "answer": 16}
+{"id": "ratio_boys-2", "problem": "In a club there are 3 boys for every 4 girls. There are 7 groups like that. How many girls are in the club?", "answer": 28}
+{"id": "ratio_boys-3", "problem": "In a club there are 5 boys for every 2 girls. There are 11 groups like that. How many girls are in the club?", "answer": 22}
+{"id": "ratio_boys-4", "problem": "In a club there are 5 boys for every 6 girls. There are 11 groups like that. How many girls are in the club?", "answer": 66}
+{"id": "ratio_boys-5", "problem": "In a club there are 4 boys for every 5 girls. There are 8 groups like that. How many girls are in the club?", "answer": 40}
+{"id": "ratio_boys-6", "problem": "In a club there are 2 boys for every 2 girls. There are 4 groups like that. How many girls are in the club?", "answer": 8}
+{"id": "ratio_boys-7", "problem": "In a club there are 5 boys for every 3 girls. There are 4 groups like that. How many girls are in the club?", "answer": 12}
+{"id": "clock-0", "problem": "A cinema showing starts at 7:00. The film lasts 2 hours and 50 minutes. How many minutes does the film last?", "answer": 170}
+{"id": "clock-1", "problem": "A cinema showing starts at 7:00. The film lasts 2 hours and 15 minutes. How many minutes does the film last?", "answer": 135}
+{"id": "clock-2", "problem": "A cinema showing starts at 9:00. The film lasts 2 hours and 45 minutes. How many minutes does the film last?", "answer": 165}
+{"id": "clock-3", "problem": "A cinema showing starts at 6:00. The film lasts 2 hours and 20 minutes. How many minutes does the film last?", "answer": 140}
+{"id": "clock-4", "problem": "A cinema showing starts at 3:00. The film lasts 2 hours and 20 minutes. How many minutes does the film last?", "answer": 140}
+{"id": "clock-5", "problem": "A cinema showing starts at 7:00. The film lasts 2 hours and 30 minutes. How many minutes does the film last?", "answer": 150}
+{"id": "clock-6", "problem": "A cinema showing starts at 3:00. The film lasts 2 hours and 40 minutes. How many minutes does the film last?", "answer": 160}
+{"id": "clock-7", "problem": "A cinema showing starts at 3:00. The film lasts 2 hours and 25 minutes. How many minutes does the film last?", "answer": 145}
+{"id": "average-0", "problem": "On three days a shop sells 13, 22 and 25 lamps. How many lamps does it sell in all?", "answer": 60}
+{"id": "average-1", "problem": "On three days a shop sells 10, 22 and 13 lamps. How many lamps does it sell in all?", "answer": 45}
+{"id": "average-2", "problem": "On three days a shop sells 20, 19 and 30 lamps. How many lamps does it sell in all?", "answer": 69}
+{"id": "average-3", "problem": "On three days a shop sells 13, 10 and 13 lamps. How many lamps does it sell in all?", "answer": 36}
+{"id": "average-4", "problem": "On three days a shop sells 14, 25 and 18 lamps. How many lamps does it sell in all?", "answer": 57}
+{"id": "average-5", "problem": "On three days a shop sells 12, 14 and 28 lamps. How many lamps does it sell in all?", "answer": 54}
+{"id": "average-6", "problem": "On three days a shop sells 28, 25 and 13 lamps. How many lamps does it sell in all?", "answer": 66}
+{"id": "average-7", "problem": "On three days a shop sells 28, 10 and 19 lamps. How many lamps does it sell in all?", "answer": 57}
+{"id": "queue-0", "problem": "52 people are waiting in a queue. The only counter serves 4 people every minute. How many people are served in 4 minutes?", "answer": 16}
+{"id": "queue-1", "problem": "45 people are waiting in a queue. The only counter serves 4 people every minute. How many people are served in 6 minutes?", "answer": 24}
+{"id": "queue-2", "problem": "68 people are waiting in a queue. The only counter serves 2 people every minute. How many people are served in 3 minutes?", "answer": 6}
+{"id": "queue-3", "problem": "80 people are waiting in a queue. The only counter serves 2 people every minute. How many people are served in 10 minutes?", "answer": 20}
+{"id": "queue-4", "problem": "67 people are waiting in a queue. The only counter serves 4 people every minute. How many people are served in 6 minutes?", "answer": 24}
+{"id": "queue-5", "problem": "76 people are waiting in a queue. The only counter serves 4 people every minute. How many people are served in 4 minutes?", "answer": 16}
+{"id": "queue-6", "problem": "62 people are waiting in a queue. The only counter serves 2 people every minute. How many people are served in 4 minutes?", "answer": 8}
+{"id": "queue-7", "problem": "41 people are waiting in a queue. The only counter serves 3 people every minute. How many people are served in 4 minutes?", "answer": 12}
+{"id": "carpet-0", "problem": "A room is 6 metres by 7 metres. Carpet costs 15 dollars a square metre. How many square metres of carpet does the room need?", "answer": 42}
+{"id": "carpet-1", "problem": "A room is 4 metres by 4 metres. Carpet costs 24 dollars a square metre. How many square metres of carpet does the room need?", "answer": 16}
+{"id": "carpet-2", "problem": "A room is 5 metres by 6 metres. Carpet costs 13 dollars a square metre. How many square metres of carpet does the room need?", "answer": 30}
+{"id": "carpet-3", "problem": "A room is 4 metres by 5 metres. Carpet costs 22 dollars a square metre. How many square metres of carpet does the room need?", "answer": 20}
+{"id": "carpet-4", "problem": "A room is 6 metres by 8 metres. Carpet costs 20 dollars a square metre. How many square metres of carpet does the room need?", "answer": 48}
+{"id": "carpet-5", "problem": "A room is 5 metres by 2 metres. Carpet costs 23 dollars a square metre. How many square metres of carpet does the room need?", "answer": 10}
+{"id": "carpet-6", "problem": "A room is 9 metres by 7 metres. Carpet costs 30 dollars a square metre. How many square metres of carpet does the room need?", "answer": 63}
+{"id": "carpet-7", "problem": "A room is 5 metres by 8 metres. Carpet costs 12 dollars a square metre. How many square metres of carpet does the room need?", "answer": 40}
+{"id": "boxes_in_boxes-0", "problem": "A crate holds 9 boxes, and each box holds 10 packets. How many packets are in a crate?", "answer": 90}
+{"id": "boxes_in_boxes-1", "problem": "A crate holds 3 boxes, and each box holds 9 packets. How many packets are in a crate?", "answer": 27}
+{"id": "boxes_in_boxes-2", "problem": "A crate holds 5 boxes, and each box holds 4 packets. How many packets are in a crate?", "answer": 20}
+{"id": "boxes_in_boxes-3", "problem": "A crate holds 7 boxes, and each box holds 8 packets. How many packets are in a crate?", "answer": 56}
+{"id": "boxes_in_boxes-4", "problem": "A crate holds 5 boxes, and each box holds 10 packets. How many packets are in a crate?", "answer": 50}
+{"id": "boxes_in_boxes-5", "problem": "A crate holds 6 boxes, and each box holds 9 packets. How many packets are in a crate?", "answer": 54}
+{"id": "boxes_in_boxes-6", "problem": "A crate holds 4 boxes, and each box holds 8 packets. How many packets are in a crate?", "answer": 32}
+{"id": "boxes_in_boxes-7", "problem": "A crate holds 8 boxes, and each box holds 10 packets. How many packets are in a crate?", "answer": 80}
+{"id": "driver-0", "problem": "A driver has to travel 480 kilometres. The car goes 15 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 32}
+{"id": "driver-1", "problem": "A driver has to travel 240 kilometres. The car goes 8 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 30}
+{"id": "driver-2", "problem": "A driver has to travel 340 kilometres. The car goes 17 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 20}
+{"id": "driver-3", "problem": "A driver has to travel 280 kilometres. The car goes 10 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 28}
+{"id": "driver-4", "problem": "A driver has to travel 220 kilometres. The car goes 10 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 22}
+{"id": "driver-5", "problem": "A driver has to travel 240 kilometres. The car goes 16 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 15}
+{"id": "driver-6", "problem": "A driver has to travel 540 kilometres. The car goes 9 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 60}
+{"id": "driver-7", "problem": "A driver has to travel 560 kilometres. The car goes 20 kilometres on a litre of fuel. How many litres of fuel does the trip take?", "answer": 28}
+{"id": "medals-0", "problem": "A team wins 6 gold medals and 2 more silver medals than gold. How many silver medals does it win?", "answer": 8}
+{"id": "medals-1", "problem": "A team wins 18 gold medals and 9 more silver medals than gold. How many silver medals does it win?", "answer": 27}
+{"id": "medals-2", "problem": "A team wins 15 gold medals and 2 more silver medals than gold. How many silver medals does it win?", "answer": 17}
+{"id": "medals-3", "problem": "A team wins 20 gold medals and 3 more silver medals than gold. How many silver medals does it win?", "answer": 23}
+{"id": "medals-4", "problem": "A team wins 13 gold medals and 8 more silver medals than gold. How many silver medals does it win?", "answer": 21}
+{"id": "medals-5", "problem": "A team wins 11 gold medals and 2 more silver medals than gold. How many silver medals does it win?", "answer": 13}
+{"id": "medals-6", "problem": "A team wins 12 gold medals and 7 more silver medals than gold. How many silver medals does it win?", "answer": 19}
+{"id": "medals-7", "problem": "A team wins 17 gold medals and 9 more silver medals than gold. How many silver medals does it win?", "answer": 26}
+{"id": "workshop-0", "problem": "A carpenter makes 9 tables and 11 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 80}
+{"id": "workshop-1", "problem": "A carpenter makes 8 tables and 7 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 60}
+{"id": "workshop-2", "problem": "A carpenter makes 4 tables and 6 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 40}
+{"id": "workshop-3", "problem": "A carpenter makes 10 tables and 5 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 60}
+{"id": "workshop-4", "problem": "A carpenter makes 10 tables and 8 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 72}
+{"id": "workshop-5", "problem": "A carpenter makes 7 tables and 5 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 48}
+{"id": "workshop-6", "problem": "A carpenter makes 6 tables and 7 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 52}
+{"id": "workshop-7", "problem": "A carpenter makes 7 tables and 8 chairs. A table has 4 legs and so does a chair. How many legs does the carpenter need?", "answer": 60}
+{"id": "icecream-0", "problem": "On a hot day a stall sells 89 ice creams at 4 dollars each. How many dollars does it take in?", "answer": 356}
+{"id": "icecream-1", "problem": "On a hot day a stall sells 90 ice creams at 5 dollars each. How many dollars does it take in?", "answer": 450}
+{"id": "icecream-2", "problem": "On a hot day a stall sells 57 ice creams at 3 dollars each. How many dollars does it take in?", "answer": 171}
+{"id": "icecream-3", "problem": "On a hot day a stall sells 34 ice creams at 3 dollars each. How many dollars does it take in?", "answer": 102}
+{"id": "icecream-4", "problem": "On a hot day a stall sells 76 ice creams at 3 dollars each. How many dollars does it take in?", "answer": 228}
+{"id": "icecream-5", "problem": "On a hot day a stall sells 67 ice creams at 6 dollars each. How many dollars does it take in?", "answer": 402}
+{"id": "icecream-6", "problem": "On a hot day a stall sells 64 ice creams at 5 dollars each. How many dollars does it take in?", "answer": 320}
+{"id": "icecream-7", "problem": "On a hot day a stall sells 48 ice creams at 4 dollars each. How many dollars does it take in?", "answer": 192}
+{"id": "fields-0", "problem": "A farmer has 10 fields, and each gives 25 sacks of wheat. How many sacks is that?", "answer": 250}
+{"id": "fields-1", "problem": "A farmer has 8 fields, and each gives 60 sacks of wheat. How many sacks is that?", "answer": 480}
+{"id": "fields-2", "problem": "A farmer has 9 fields, and each gives 45 sacks of wheat. How many sacks is that?", "answer": 405}
+{"id": "fields-3", "problem": "A farmer has 5 fields, and each gives 45 sacks of wheat. How many sacks is that?", "answer": 225}
+{"id": "fields-4", "problem": "A farmer has 11 fields, and each gives 50 sacks of wheat. How many sacks is that?", "answer": 550}
+{"id": "fields-5", "problem": "A farmer has 5 fields, and each gives 40 sacks of wheat. How many sacks is that?", "answer": 200}
+{"id": "fields-6", "problem": "A farmer has 5 fields, and each gives 60 sacks of wheat. How many sacks is that?", "answer": 300}
+{"id": "fields-7", "problem": "A farmer has 6 fields, and each gives 45 sacks of wheat. How many sacks is that?", "answer": 270}
+{"id": "magazines-0", "problem": "A magazine costs 3 dollars a copy. How many dollars do 17 copies cost?", "answer": 51}
+{"id": "magazines-1", "problem": "A magazine costs 7 dollars a copy. How many dollars do 30 copies cost?", "answer": 210}
+{"id": "magazines-2", "problem": "A magazine costs 9 dollars a copy. How many dollars do 27 copies cost?", "answer": 243}
+{"id": "magazines-3", "problem": "A magazine costs 7 dollars a copy. How many dollars do 20 copies cost?", "answer": 140}
+{"id": "magazines-4", "problem": "A magazine costs 8 dollars a copy. How many dollars do 18 copies cost?", "answer": 144}
+{"id": "magazines-5", "problem": "A magazine costs 7 dollars a copy. How many dollars do 37 copies cost?", "answer": 259}
+{"id": "magazines-6", "problem": "A magazine costs 4 dollars a copy. How many dollars do 26 copies cost?", "answer": 104}
+{"id": "magazines-7", "problem": "A magazine costs 6 dollars a copy. How many dollars do 26 copies cost?", "answer": 156}
+{"id": "kites-0", "problem": "A kite needs 3 metres of string and 7 sheets of paper. How many metres of string do 14 kites need?", "answer": 42}
+{"id": "kites-1", "problem": "A kite needs 6 metres of string and 8 sheets of paper. How many metres of string do 15 kites need?", "answer": 90}
+{"id": "kites-2", "problem": "A kite needs 3 metres of string and 6 sheets of paper. How many metres of string do 5 kites need?", "answer": 15}
+{"id": "kites-3", "problem": "A kite needs 3 metres of string and 11 sheets of paper. How many metres of string do 10 kites need?", "answer": 30}
+{"id": "kites-4", "problem": "A kite needs 3 metres of string and 6 sheets of paper. How many metres of string do 14 kites need?", "answer": 42}
+{"id": "kites-5", "problem": "A kite needs 6 metres of string and 6 sheets of paper. How many metres of string do 7 kites need?", "answer": 42}
+{"id": "kites-6", "problem": "A kite needs 4 metres of string and 15 sheets of paper. How many metres of string do 13 kites need?", "answer": 52}
+{"id": "kites-7", "problem": "A kite needs 8 metres of string and 17 sheets of paper. How many metres of string do 7 kites need?", "answer": 56}
+{"id": "tank_fill-0", "problem": "A tank can hold 450 litres and already has 200 litres in it. How many more litres fit in the tank?", "answer": 250}
+{"id": "tank_fill-1", "problem": "A tank can hold 450 litres and already has 140 litres in it. How many more litres fit in the tank?", "answer": 310}
+{"id": "tank_fill-2", "problem": "A tank can hold 650 litres and already has 80 litres in it. How many more litres fit in the tank?", "answer": 570}
+{"id": "tank_fill-3", "problem": "A tank can hold 550 litres and already has 100 litres in it. How many more litres fit in the tank?", "answer": 450}
+{"id": "tank_fill-4", "problem": "A tank can hold 550 litres and already has 40 litres in it. How many more litres fit in the tank?", "answer": 510}
+{"id": "tank_fill-5", "problem": "A tank can hold 500 litres and already has 160 litres in it. How many more litres fit in the tank?", "answer": 340}
+{"id": "tank_fill-6", "problem": "A tank can hold 450 litres and already has 40 litres in it. How many more litres fit in the tank?", "answer": 410}
+{"id": "tank_fill-7", "problem": "A tank can hold 800 litres and already has 140 litres in it. How many more litres fit in the tank?", "answer": 660}
+{"id": "two_trains-0", "problem": "Two trains leave the same station in opposite directions, one at 90 and the other at 35 kilometres an hour. They travel for 4 hours. How many kilometres does the first train travel?", "answer": 360}
+{"id": "two_trains-1", "problem": "Two trains leave the same station in opposite directions, one at 55 and the other at 70 kilometres an hour. They travel for 5 hours. How many kilometres does the first train travel?", "answer": 275}
+{"id": "two_trains-2", "problem": "Two trains leave the same station in opposite directions, one at 85 and the other at 80 kilometres an hour. They travel for 2 hours. How many kilometres does the first train travel?", "answer": 170}
+{"id": "two_trains-3", "problem": "Two trains leave the same station in opposite directions, one at 45 and the other at 75 kilometres an hour. They travel for 4 hours. How many kilometres does the first train travel?", "answer": 180}
+{"id": "two_trains-4", "problem": "Two trains leave the same station in opposite directions, one at 70 and the other at 30 kilometres an hour. They travel for 5 hours. How many kilometres does the first train travel?", "answer": 350}
+{"id": "two_trains-5", "problem": "Two trains leave the same station in opposite directions, one at 45 and the other at 55 kilometres an hour. They travel for 3 hours. How many kilometres does the first train travel?", "answer": 135}
+{"id": "two_trains-6", "problem": "Two trains leave the same station in opposite directions, one at 75 and the other at 40 kilometres an hour. They travel for 2 hours. How many kilometres does the first train travel?", "answer": 150}
+{"id": "two_trains-7", "problem": "Two trains leave the same station in opposite directions, one at 55 and the other at 70 kilometres an hour. They travel for 3 hours. How many kilometres does the first train travel?", "answer": 165}
+{"id": "allowance-0", "problem": "Finn gets 13 dollars a week. How many dollars does he get in 11 weeks?", "answer": 143}
+{"id": "allowance-1", "problem": "Finn gets 20 dollars a week. How many dollars does he get in 5 weeks?", "answer": 100}
+{"id": "allowance-2", "problem": "Finn gets 7 dollars a week. How many dollars does he get in 12 weeks?", "answer": 84}
+{"id": "allowance-3", "problem": "Finn gets 16 dollars a week. How many dollars does he get in 5 weeks?", "answer": 80}
+{"id": "allowance-4", "problem": "Finn gets 12 dollars a week. How many dollars does he get in 11 weeks?", "answer": 132}
+{"id": "allowance-5", "problem": "Finn gets 11 dollars a week. How many dollars does he get in 11 weeks?", "answer": 121}
+{"id": "allowance-6", "problem": "Finn gets 11 dollars a week. How many dollars does he get in 8 weeks?", "answer": 88}
+{"id": "allowance-7", "problem": "Finn gets 12 dollars a week. How many dollars does he get in 8 weeks?", "answer": 96}
+{"id": "candy-0", "problem": "A bag has 145 sweets. 9 children take 4 sweets each. How many sweets do they take?", "answer": 36}
+{"id": "candy-1", "problem": "A bag has 120 sweets. 8 children take 6 sweets each. How many sweets do they take?", "answer": 48}
+{"id": "candy-2", "problem": "A bag has 115 sweets. 9 children take 2 sweets each. How many sweets do they take?", "answer": 18}
+{"id": "candy-3", "problem": "A bag has 115 sweets. 6 children take 2 sweets each. How many sweets do they take?", "answer": 12}
+{"id": "candy-4", "problem": "A bag has 125 sweets. 7 children take 5 sweets each. How many sweets do they take?", "answer": 35}
+{"id": "candy-5", "problem": "A bag has 90 sweets. 10 children take 5 sweets each. How many sweets do they take?", "answer": 50}
+{"id": "candy-6", "problem": "A bag has 135 sweets. 9 children take 4 sweets each. How many sweets do they take?", "answer": 36}
+{"id": "candy-7", "problem": "A bag has 145 sweets. 7 children take 4 sweets each. How many sweets do they take?", "answer": 28}
+{"id": "theatre_costumes-0", "problem": "A play has 8 actors, and each needs 4 costumes. How many costumes are needed?", "answer": 32}
+{"id": "theatre_costumes-1", "problem": "A play has 10 actors, and each needs 2 costumes. How many costumes are needed?", "answer": 20}
+{"id": "theatre_costumes-2", "problem": "A play has 18 actors, and each needs 3 costumes. How many costumes are needed?", "answer": 54}
+{"id": "theatre_costumes-3", "problem": "A play has 16 actors, and each needs 3 costumes. How many costumes are needed?", "answer": 48}
+{"id": "theatre_costumes-4", "problem": "A play has 10 actors, and each needs 3 costumes. How many costumes are needed?", "answer": 30}
+{"id": "theatre_costumes-5", "problem": "A play has 15 actors, and each needs 3 costumes. How many costumes are needed?", "answer": 45}
+{"id": "theatre_costumes-6", "problem": "A play has 13 actors, and each needs 2 costumes. How many costumes are needed?", "answer": 26}
+{"id": "theatre_costumes-7", "problem": "A play has 9 actors, and each needs 4 costumes. How many costumes are needed?", "answer": 36}
+{"id": "sandwiches-0", "problem": "Each of 40 guests gets one sandwich made with 3 slices of bread. How many slices are used?", "answer": 120}
+{"id": "sandwiches-1", "problem": "Each of 24 guests gets one sandwich made with 3 slices of bread. How many slices are used?", "answer": 72}
+{"id": "sandwiches-2", "problem": "Each of 24 guests gets one sandwich made with 2 slices of bread. How many slices are used?", "answer": 48}
+{"id": "sandwiches-3", "problem": "Each of 16 guests gets one sandwich made with 3 slices of bread. How many slices are used?", "answer": 48}
+{"id": "sandwiches-4", "problem": "Each of 36 guests gets one sandwich made with 2 slices of bread. How many slices are used?", "answer": 72}
+{"id": "sandwiches-5", "problem": "Each of 40 guests gets one sandwich made with 2 slices of bread. How many slices are used?", "answer": 80}
+{"id": "sandwiches-6", "problem": "Each of 20 guests gets one sandwich made with 3 slices of bread. How many slices are used?", "answer": 60}
+{"id": "sandwiches-7", "problem": "Each of 16 guests gets one sandwich made with 2 slices of bread. How many slices are used?", "answer": 32}
+{"id": "swimming-0", "problem": "A pool is 25 metres long, and Hana swims 38 lengths a day. How many metres does she swim in a day?", "answer": 950}
+{"id": "swimming-1", "problem": "A pool is 50 metres long, and Hana swims 28 lengths a day. How many metres does she swim in a day?", "answer": 1400}
+{"id": "swimming-2", "problem": "A pool is 50 metres long, and Hana swims 20 lengths a day. How many metres does she swim in a day?", "answer": 1000}
+{"id": "swimming-3", "problem": "A pool is 45 metres long, and Hana swims 28 lengths a day. How many metres does she swim in a day?", "answer": 1260}
+{"id": "swimming-4", "problem": "A pool is 25 metres long, and Hana swims 20 lengths a day. How many metres does she swim in a day?", "answer": 500}
+{"id": "swimming-5", "problem": "A pool is 25 metres long, and Hana swims 40 lengths a day. How many metres does she swim in a day?", "answer": 1000}
+{"id": "swimming-6", "problem": "A pool is 30 metres long, and Hana swims 36 lengths a day. How many metres does she swim in a day?", "answer": 1080}
+{"id": "swimming-7", "problem": "A pool is 40 metres long, and Hana swims 38 lengths a day. How many metres does she swim in a day?", "answer": 1520}
+{"id": "rabbits-0", "problem": "Each of 8 rabbits has 4 babies. How many babies are born?", "answer": 32}
+{"id": "rabbits-1", "problem": "Each of 4 rabbits has 5 babies. How many babies are born?", "answer": 20}
+{"id": "rabbits-2", "problem": "Each of 10 rabbits has 4 babies. How many babies are born?", "answer": 40}
+{"id": "rabbits-3", "problem": "Each of 9 rabbits has 6 babies. How many babies are born?", "answer": 54}
+{"id": "rabbits-4", "problem": "Each of 10 rabbits has 7 babies. How many babies are born?", "answer": 70}
+{"id": "rabbits-5", "problem": "Each of 5 rabbits has 5 babies. How many babies are born?", "answer": 25}
+{"id": "rabbits-6", "problem": "Each of 8 rabbits has 5 babies. How many babies are born?", "answer": 40}
+{"id": "rabbits-7", "problem": "Each of 10 rabbits has 5 babies. How many babies are born?", "answer": 50}
+{"id": "computers-0", "problem": "A school buys 15 computers at 500 dollars each. How many dollars do the computers cost?", "answer": 7500}
+{"id": "computers-1", "problem": "A school buys 14 computers at 400 dollars each. How many dollars do the computers cost?", "answer": 5600}
+{"id": "computers-2", "problem": "A school buys 12 computers at 400 dollars each. How many dollars do the computers cost?", "answer": 4800}
+{"id": "computers-3", "problem": "A school buys 5 computers at 800 dollars each. How many dollars do the computers cost?", "answer": 4000}
+{"id": "computers-4", "problem": "A school buys 14 computers at 550 dollars each. How many dollars do the computers cost?", "answer": 7700}
+{"id": "computers-5", "problem": "A school buys 12 computers at 700 dollars each. How many dollars do the computers cost?", "answer": 8400}
+{"id": "computers-6", "problem": "A school buys 6 computers at 500 dollars each. How many dollars do the computers cost?", "answer": 3000}
+{"id": "computers-7", "problem": "A school buys 20 computers at 850 dollars each. How many dollars do the computers cost?", "answer": 17000}
+{"id": "tea-0", "problem": "A box holds 150 grams of tea, and one cup uses 3 grams. How many cups does the box make?", "answer": 50}
+{"id": "tea-1", "problem": "A box holds 250 grams of tea, and one cup uses 5 grams. How many cups does the box make?", "answer": 50}
+{"id": "tea-2", "problem": "A box holds 300 grams of tea, and one cup uses 3 grams. How many cups does the box make?", "answer": 100}
+{"id": "tea-3", "problem": "A box holds 200 grams of tea, and one cup uses 2 grams. How many cups does the box make?", "answer": 100}
+{"id": "tea-4", "problem": "A box holds 100 grams of tea, and one cup uses 5 grams. How many cups does the box make?", "answer": 20}
+{"id": "tea-5", "problem": "A box holds 200 grams of tea, and one cup uses 5 grams. How many cups does the box make?", "answer": 40}
+{"id": "tea-6", "problem": "A box holds 150 grams of tea, and one cup uses 5 grams. How many cups does the box make?", "answer": 30}
+{"id": "tea-7", "problem": "A box holds 200 grams of tea, and one cup uses 4 grams. How many cups does the box make?", "answer": 50}
+{"id": "gym-0", "problem": "A gym charges 30 dollars to join and 50 dollars a month. How many dollars does it cost to join and stay for 6 months?", "answer": 330}
+{"id": "gym-1", "problem": "A gym charges 60 dollars to join and 45 dollars a month. How many dollars does it cost to join and stay for 3 months?", "answer": 195}
+{"id": "gym-2", "problem": "A gym charges 60 dollars to join and 50 dollars a month. How many dollars does it cost to join and stay for 5 months?", "answer": 310}
+{"id": "gym-3", "problem": "A gym charges 80 dollars to join and 40 dollars a month. How many dollars does it cost to join and stay for 5 months?", "answer": 280}
+{"id": "gym-4", "problem": "A gym charges 90 dollars to join and 60 dollars a month. How many dollars does it cost to join and stay for 6 months?", "answer": 450}
+{"id": "gym-5", "problem": "A gym charges 60 dollars to join and 30 dollars a month. How many dollars does it cost to join and stay for 4 months?", "answer": 180}
+{"id": "gym-6", "problem": "A gym charges 40 dollars to join and 50 dollars a month. How many dollars does it cost to join and stay for 5 months?", "answer": 290}
+{"id": "gym-7", "problem": "A gym charges 50 dollars to join and 25 dollars a month. How many dollars does it cost to join and stay for 7 months?", "answer": 225}
+{"id": "tokens-0", "problem": "A game gives 4 points for a coin and 13 points for a star. Lee collects 12 coins. How many points are the coins worth?", "answer": 48}
+{"id": "tokens-1", "problem": "A game gives 6 points for a coin and 11 points for a star. Lee collects 38 coins. How many points are the coins worth?", "answer": 228}
+{"id": "tokens-2", "problem": "A game gives 7 points for a coin and 13 points for a star. Lee collects 29 coins. How many points are the coins worth?", "answer": 203}
+{"id": "tokens-3", "problem": "A game gives 4 points for a coin and 8 points for a star. Lee collects 25 coins. How many points are the coins worth?", "answer": 100}
+{"id": "tokens-4", "problem": "A game gives 3 points for a coin and 9 points for a star. Lee collects 15 coins. How many points are the coins worth?", "answer": 45}
+{"id": "tokens-5", "problem": "A game gives 9 points for a coin and 7 points for a star. Lee collects 13 coins. How many points are the coins worth?", "answer": 117}
+{"id": "tokens-6", "problem": "A game gives 6 points for a coin and 13 points for a star. Lee collects 23 coins. How many points are the coins worth?", "answer": 138}
+{"id": "tokens-7", "problem": "A game gives 5 points for a coin and 13 points for a star. Lee collects 22 coins. How many points are the coins worth?", "answer": 110}
+{"id": "harvest-0", "problem": "15 workers each pick 30 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 450}
+{"id": "harvest-1", "problem": "9 workers each pick 45 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 405}
+{"id": "harvest-2", "problem": "8 workers each pick 35 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 280}
+{"id": "harvest-3", "problem": "13 workers each pick 40 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 520}
+{"id": "harvest-4", "problem": "5 workers each pick 45 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 225}
+{"id": "harvest-5", "problem": "15 workers each pick 40 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 600}
+{"id": "harvest-6", "problem": "13 workers each pick 30 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 390}
+{"id": "harvest-7", "problem": "9 workers each pick 30 kilograms of grapes a day. How many kilograms do they pick in a day?", "answer": 270}
+{"id": "shipping-0", "problem": "A shop sends 8 parcels that weigh 3 kilograms each. How many kilograms is that?", "answer": 24}
+{"id": "shipping-1", "problem": "A shop sends 18 parcels that weigh 2 kilograms each. How many kilograms is that?", "answer": 36}
+{"id": "shipping-2", "problem": "A shop sends 14 parcels that weigh 3 kilograms each. How many kilograms is that?", "answer": 42}
+{"id": "shipping-3", "problem": "A shop sends 9 parcels that weigh 5 kilograms each. How many kilograms is that?", "answer": 45}
+{"id": "shipping-4", "problem": "A shop sends 8 parcels that weigh 6 kilograms each. How many kilograms is that?", "answer": 48}
+{"id": "shipping-5", "problem": "A shop sends 17 parcels that weigh 5 kilograms each. How many kilograms is that?", "answer": 85}
+{"id": "shipping-6", "problem": "A shop sends 10 parcels that weigh 4 kilograms each. How many kilograms is that?", "answer": 40}
+{"id": "shipping-7", "problem": "A shop sends 20 parcels that weigh 4 kilograms each. How many kilograms is that?", "answer": 80}
+{"id": "choir-0", "problem": "A choir has 32 women and 13 men. How many singers does it have?", "answer": 45}
+{"id": "choir-1", "problem": "A choir has 40 women and 11 men. How many singers does it have?", "answer": 51}
+{"id": "choir-2", "problem": "A choir has 22 women and 21 men. How many singers does it have?", "answer": 43}
+{"id": "choir-3", "problem": "A choir has 23 women and 9 men. How many singers does it have?", "answer": 32}
+{"id": "choir-4", "problem": "A choir has 38 women and 12 men. How many singers does it have?", "answer": 50}
+{"id": "choir-5", "problem": "A choir has 16 women and 14 men. How many singers does it have?", "answer": 30}
+{"id": "choir-6", "problem": "A choir has 32 women and 29 men. How many singers does it have?", "answer": 61}
+{"id": "choir-7", "problem": "A choir has 19 women and 20 men. How many singers does it have?", "answer": 39}
+{"id": "bakers-0", "problem": "3 bakers each make 20 loaves an hour. How many loaves do they make in an hour?", "answer": 60}
+{"id": "bakers-1", "problem": "4 bakers each make 25 loaves an hour. How many loaves do they make in an hour?", "answer": 100}
+{"id": "bakers-2", "problem": "3 bakers each make 40 loaves an hour. How many loaves do they make in an hour?", "answer": 120}
+{"id": "bakers-3", "problem": "6 bakers each make 40 loaves an hour. How many loaves do they make in an hour?", "answer": 240}
+{"id": "bakers-4", "problem": "6 bakers each make 35 loaves an hour. How many loaves do they make in an hour?", "answer": 210}
+{"id": "bakers-5", "problem": "2 bakers each make 20 loaves an hour. How many loaves do they make in an hour?", "answer": 40}
+{"id": "bakers-6", "problem": "6 bakers each make 25 loaves an hour. How many loaves do they make in an hour?", "answer": 150}
+{"id": "bakers-7", "problem": "2 bakers each make 15 loaves an hour. How many loaves do they make in an hour?", "answer": 30}
+{"id": "puzzle-0", "problem": "A puzzle has 300 pieces. Noor places 10 pieces an hour. How many pieces does she place in 5 hours?", "answer": 50}
+{"id": "puzzle-1", "problem": "A puzzle has 350 pieces. Noor places 15 pieces an hour. How many pieces does she place in 4 hours?", "answer": 60}
+{"id": "puzzle-2", "problem": "A puzzle has 800 pieces. Noor places 20 pieces an hour. How many pieces does she place in 3 hours?", "answer": 60}
+{"id": "puzzle-3", "problem": "A puzzle has 600 pieces. Noor places 30 pieces an hour. How many pieces does she place in 4 hours?", "answer": 120}
+{"id": "puzzle-4", "problem": "A puzzle has 150 pieces. Noor places 10 pieces an hour. How many pieces does she place in 8 hours?", "answer": 80}
+{"id": "puzzle-5", "problem": "A puzzle has 300 pieces. Noor places 20 pieces an hour. How many pieces does she place in 7 hours?", "answer": 140}
+{"id": "puzzle-6", "problem": "A puzzle has 600 pieces. Noor places 10 pieces an hour. How many pieces does she place in 3 hours?", "answer": 30}
+{"id": "puzzle-7", "problem": "A puzzle has 1000 pieces. Noor places 50 pieces an hour. How many pieces does she place in 6 hours?", "answer": 300}
+{"id": "orders-0", "problem": "A shop gets 35 orders on Monday and 19 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 16}
+{"id": "orders-1", "problem": "A shop gets 59 orders on Monday and 10 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 49}
+{"id": "orders-2", "problem": "A shop gets 45 orders on Monday and 18 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 27}
+{"id": "orders-3", "problem": "A shop gets 42 orders on Monday and 12 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 30}
+{"id": "orders-4", "problem": "A shop gets 36 orders on Monday and 12 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 24}
+{"id": "orders-5", "problem": "A shop gets 59 orders on Monday and 24 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 35}
+{"id": "orders-6", "problem": "A shop gets 54 orders on Monday and 27 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 27}
+{"id": "orders-7", "problem": "A shop gets 56 orders on Monday and 17 fewer on Tuesday. How many orders does it get on Tuesday?", "answer": 39}
+{"id": "solar-0", "problem": "A roof has 15 solar panels, and each makes 5 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 75}
+{"id": "solar-1", "problem": "A roof has 15 solar panels, and each makes 4 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 60}
+{"id": "solar-2", "problem": "A roof has 12 solar panels, and each makes 3 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 36}
+{"id": "solar-3", "problem": "A roof has 13 solar panels, and each makes 2 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 26}
+{"id": "solar-4", "problem": "A roof has 8 solar panels, and each makes 2 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 16}
+{"id": "solar-5", "problem": "A roof has 14 solar panels, and each makes 2 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 28}
+{"id": "solar-6", "problem": "A roof has 19 solar panels, and each makes 3 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 57}
+{"id": "solar-7", "problem": "A roof has 12 solar panels, and each makes 2 units of power an hour in sunshine. How many units do they make in an hour of sunshine?", "answer": 24}
+{"id": "meeting-0", "problem": "7 people attend a meeting that lasts 60 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 420}
+{"id": "meeting-1", "problem": "5 people attend a meeting that lasts 20 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 100}
+{"id": "meeting-2", "problem": "10 people attend a meeting that lasts 60 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 600}
+{"id": "meeting-3", "problem": "9 people attend a meeting that lasts 50 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 450}
+{"id": "meeting-4", "problem": "8 people attend a meeting that lasts 45 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 360}
+{"id": "meeting-5", "problem": "12 people attend a meeting that lasts 35 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 420}
+{"id": "meeting-6", "problem": "12 people attend a meeting that lasts 50 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 600}
+{"id": "meeting-7", "problem": "4 people attend a meeting that lasts 30 minutes. If you add up everyone's time, how many minutes do they spend in it?", "answer": 120}
+{"id": "bottles-0", "problem": "8 classes each collect 27 empty bottles. How many bottles do they collect?", "answer": 216}
+{"id": "bottles-1", "problem": "9 classes each collect 36 empty bottles. How many bottles do they collect?", "answer": 324}
+{"id": "bottles-2", "problem": "3 classes each collect 67 empty bottles. How many bottles do they collect?", "answer": 201}
+{"id": "bottles-3", "problem": "7 classes each collect 78 empty bottles. How many bottles do they collect?", "answer": 546}
+{"id": "bottles-4", "problem": "3 classes each collect 77 empty bottles. How many bottles do they collect?", "answer": 231}
+{"id": "bottles-5", "problem": "7 classes each collect 23 empty bottles. How many bottles do they collect?", "answer": 161}
+{"id": "bottles-6", "problem": "3 classes each collect 38 empty bottles. How many bottles do they collect?", "answer": 114}
+{"id": "bottles-7", "problem": "5 classes each collect 56 empty bottles. How many bottles do they collect?", "answer": 280}
+{"id": "ladder-0", "problem": "A ladder has 26 rungs that are 25 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 625}
+{"id": "ladder-1", "problem": "A ladder has 24 rungs that are 35 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 805}
+{"id": "ladder-2", "problem": "A ladder has 13 rungs that are 35 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 420}
+{"id": "ladder-3", "problem": "A ladder has 12 rungs that are 25 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 275}
+{"id": "ladder-4", "problem": "A ladder has 18 rungs that are 24 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 408}
+{"id": "ladder-5", "problem": "A ladder has 25 rungs that are 21 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 504}
+{"id": "ladder-6", "problem": "A ladder has 12 rungs that are 28 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 308}
+{"id": "ladder-7", "problem": "A ladder has 28 rungs that are 25 centimetres apart. How many centimetres is it from the first rung to the last?", "answer": 675}
+{"id": "vote-0", "problem": "900 people vote, and 60 percent of them vote for the red party. How many people vote for the red party?", "answer": 540}
+{"id": "vote-1", "problem": "840 people vote, and 50 percent of them vote for the red party. How many people vote for the red party?", "answer": 420}
+{"id": "vote-2", "problem": "700 people vote, and 35 percent of them vote for the red party. How many people vote for the red party?", "answer": 245}
+{"id": "vote-3", "problem": "580 people vote, and 25 percent of them vote for the red party. How many people vote for the red party?", "answer": 145}
+{"id": "vote-4", "problem": "540 people vote, and 25 percent of them vote for the red party. How many people vote for the red party?", "answer": 135}
+{"id": "vote-5", "problem": "200 people vote, and 20 percent of them vote for the red party. How many people vote for the red party?", "answer": 40}
+{"id": "vote-6", "problem": "780 people vote, and 45 percent of them vote for the red party. How many people vote for the red party?", "answer": 351}
+{"id": "vote-7", "problem": "320 people vote, and 45 percent of them vote for the red party. How many people vote for the red party?", "answer": 144}
+{"id": "wood-0", "problem": "A pile has 60 logs, and a fire burns 5 logs a day. How many logs burn in 3 days?", "answer": 15}
+{"id": "wood-1", "problem": "A pile has 70 logs, and a fire burns 8 logs a day. How many logs burn in 6 days?", "answer": 48}
+{"id": "wood-2", "problem": "A pile has 145 logs, and a fire burns 7 logs a day. How many logs burn in 5 days?", "answer": 35}
+{"id": "wood-3", "problem": "A pile has 85 logs, and a fire burns 8 logs a day. How many logs burn in 4 days?", "answer": 32}
+{"id": "wood-4", "problem": "A pile has 60 logs, and a fire burns 9 logs a day. How many logs burn in 6 days?", "answer": 54}
+{"id": "wood-5", "problem": "A pile has 140 logs, and a fire burns 5 logs a day. How many logs burn in 4 days?", "answer": 20}
+{"id": "wood-6", "problem": "A pile has 120 logs, and a fire burns 7 logs a day. How many logs burn in 6 days?", "answer": 42}
+{"id": "wood-7", "problem": "A pile has 125 logs, and a fire burns 9 logs a day. How many logs burn in 5 days?", "answer": 45}
+{"id": "hotel-0", "problem": "A hotel has 45 rooms at 150 dollars a night. On Friday 18 rooms are empty. How many rooms are taken?", "answer": 27}
+{"id": "hotel-1", "problem": "A hotel has 65 rooms at 150 dollars a night. On Friday 12 rooms are empty. How many rooms are taken?", "answer": 53}
+{"id": "hotel-2", "problem": "A hotel has 60 rooms at 130 dollars a night. On Friday 5 rooms are empty. How many rooms are taken?", "answer": 55}
+{"id": "hotel-3", "problem": "A hotel has 75 rooms at 110 dollars a night. On Friday 7 rooms are empty. How many rooms are taken?", "answer": 68}
+{"id": "hotel-4", "problem": "A hotel has 35 rooms at 150 dollars a night. On Friday 14 rooms are empty. How many rooms are taken?", "answer": 21}
+{"id": "hotel-5", "problem": "A hotel has 65 rooms at 100 dollars a night. On Friday 16 rooms are empty. How many rooms are taken?", "answer": 49}
+{"id": "hotel-6", "problem": "A hotel has 60 rooms at 70 dollars a night. On Friday 6 rooms are empty. How many rooms are taken?", "answer": 54}
+{"id": "hotel-7", "problem": "A hotel has 40 rooms at 120 dollars a night. On Friday 19 rooms are empty. How many rooms are taken?", "answer": 21}
+{"id": "wrapping-0", "problem": "Wrapping one gift takes 70 centimetres of paper. How many centimetres do 20 gifts take?", "answer": 1400}
+{"id": "wrapping-1", "problem": "Wrapping one gift takes 50 centimetres of paper. How many centimetres do 18 gifts take?", "answer": 900}
+{"id": "wrapping-2", "problem": "Wrapping one gift takes 40 centimetres of paper. How many centimetres do 10 gifts take?", "answer": 400}
+{"id": "wrapping-3", "problem": "Wrapping one gift takes 80 centimetres of paper. How many centimetres do 20 gifts take?", "answer": 1600}
+{"id": "wrapping-4", "problem": "Wrapping one gift takes 80 centimetres of paper. How many centimetres do 15 gifts take?", "answer": 1200}
+{"id": "wrapping-5", "problem": "Wrapping one gift takes 30 centimetres of paper. How many centimetres do 20 gifts take?", "answer": 600}
+{"id": "wrapping-6", "problem": "Wrapping one gift takes 60 centimetres of paper. How many centimetres do 10 gifts take?", "answer": 600}
+{"id": "wrapping-7", "problem": "Wrapping one gift takes 50 centimetres of paper. How many centimetres do 12 gifts take?", "answer": 600}
+{"id": "weights-0", "problem": "A red box weighs 10 kilograms, and a blue box weighs 8 kilograms more. How many kilograms does the blue box weigh?", "answer": 18}
+{"id": "weights-1", "problem": "A red box weighs 35 kilograms, and a blue box weighs 16 kilograms more. How many kilograms does the blue box weigh?", "answer": 51}
+{"id": "weights-2", "problem": "A red box weighs 25 kilograms, and a blue box weighs 7 kilograms more. How many kilograms does the blue box weigh?", "answer": 32}
+{"id": "weights-3", "problem": "A red box weighs 18 kilograms, and a blue box weighs 8 kilograms more. How many kilograms does the blue box weigh?", "answer": 26}
+{"id": "weights-4", "problem": "A red box weighs 31 kilograms, and a blue box weighs 10 kilograms more. How many kilograms does the blue box weigh?", "answer": 41}
+{"id": "weights-5", "problem": "A red box weighs 17 kilograms, and a blue box weighs 20 kilograms more. How many kilograms does the blue box weigh?", "answer": 37}
+{"id": "weights-6", "problem": "A red box weighs 23 kilograms, and a blue box weighs 19 kilograms more. How many kilograms does the blue box weigh?", "answer": 42}
+{"id": "weights-7", "problem": "A red box weighs 12 kilograms, and a blue box weighs 14 kilograms more. How many kilograms does the blue box weigh?", "answer": 26}
+{"id": "beach-0", "problem": "A beach has 22 umbrellas, rented at 8 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 176}
+{"id": "beach-1", "problem": "A beach has 10 umbrellas, rented at 4 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 40}
+{"id": "beach-2", "problem": "A beach has 24 umbrellas, rented at 3 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 72}
+{"id": "beach-3", "problem": "A beach has 8 umbrellas, rented at 5 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 40}
+{"id": "beach-4", "problem": "A beach has 20 umbrellas, rented at 8 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 160}
+{"id": "beach-5", "problem": "A beach has 8 umbrellas, rented at 6 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 48}
+{"id": "beach-6", "problem": "A beach has 28 umbrellas, rented at 7 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 196}
+{"id": "beach-7", "problem": "A beach has 18 umbrellas, rented at 5 dollars an hour. How many dollars does it bring in when all are rented for an hour?", "answer": 90}
+{"id": "notebooks-0", "problem": "Ali buys 8 notebooks at 5 dollars and 4 pens at 3 dollars. How many dollars do the notebooks cost?", "answer": 40}
+{"id": "notebooks-1", "problem": "Ali buys 8 notebooks at 4 dollars and 6 pens at 4 dollars. How many dollars do the notebooks cost?", "answer": 32}
+{"id": "notebooks-2", "problem": "Ali buys 4 notebooks at 6 dollars and 10 pens at 2 dollars. How many dollars do the notebooks cost?", "answer": 24}
+{"id": "notebooks-3", "problem": "Ali buys 7 notebooks at 5 dollars and 9 pens at 3 dollars. How many dollars do the notebooks cost?", "answer": 35}
+{"id": "notebooks-4", "problem": "Ali buys 3 notebooks at 5 dollars and 9 pens at 3 dollars. How many dollars do the notebooks cost?", "answer": 15}
+{"id": "notebooks-5", "problem": "Ali buys 6 notebooks at 2 dollars and 12 pens at 2 dollars. How many dollars do the notebooks cost?", "answer": 12}
+{"id": "notebooks-6", "problem": "Ali buys 4 notebooks at 3 dollars and 10 pens at 3 dollars. How many dollars do the notebooks cost?", "answer": 12}
+{"id": "notebooks-7", "problem": "Ali buys 6 notebooks at 5 dollars and 4 pens at 2 dollars. How many dollars do the notebooks cost?", "answer": 30}
+{"id": "street_lights-0", "problem": "Lights stand every 25 metres along a road that is 1500 metres long, from one end to the other. How many gaps are there between lights?", "answer": 60}
+{"id": "street_lights-1", "problem": "Lights stand every 40 metres along a road that is 1200 metres long, from one end to the other. How many gaps are there between lights?", "answer": 30}
+{"id": "street_lights-2", "problem": "Lights stand every 30 metres along a road that is 1350 metres long, from one end to the other. How many gaps are there between lights?", "answer": 45}
+{"id": "street_lights-3", "problem": "Lights stand every 50 metres along a road that is 600 metres long, from one end to the other. How many gaps are there between lights?", "answer": 12}
+{"id": "street_lights-4", "problem": "Lights stand every 20 metres along a road that is 600 metres long, from one end to the other. How many gaps are there between lights?", "answer": 30}
+{"id": "street_lights-5", "problem": "Lights stand every 25 metres along a road that is 850 metres long, from one end to the other. How many gaps are there between lights?", "answer": 34}
+{"id": "street_lights-6", "problem": "Lights stand every 30 metres along a road that is 600 metres long, from one end to the other. How many gaps are there between lights?", "answer": 20}
+{"id": "street_lights-7", "problem": "Lights stand every 25 metres along a road that is 400 metres long, from one end to the other. How many gaps are there between lights?", "answer": 16}
+{"id": "cards-0", "problem": "Yuki has 40 cards and gives 17 of them to her brother. How many cards does she have left?", "answer": 23}
+{"id": "cards-1", "problem": "Yuki has 110 cards and gives 18 of them to her brother. How many cards does she have left?", "answer": 92}
+{"id": "cards-2", "problem": "Yuki has 135 cards and gives 25 of them to her brother. How many cards does she have left?", "answer": 110}
+{"id": "cards-3", "problem": "Yuki has 150 cards and gives 23 of them to her brother. How many cards does she have left?", "answer": 127}
+{"id": "cards-4", "problem": "Yuki has 70 cards and gives 27 of them to her brother. How many cards does she have left?", "answer": 43}
+{"id": "cards-5", "problem": "Yuki has 45 cards and gives 15 of them to her brother. How many cards does she have left?", "answer": 30}
+{"id": "cards-6", "problem": "Yuki has 105 cards and gives 34 of them to her brother. How many cards does she have left?", "answer": 71}
+{"id": "cards-7", "problem": "Yuki has 60 cards and gives 29 of them to her brother. How many cards does she have left?", "answer": 31}
+{"id": "noodles-0", "problem": "One portion of noodles is 140 grams. How many grams do 11 portions weigh?", "answer": 1540}
+{"id": "noodles-1", "problem": "One portion of noodles is 110 grams. How many grams do 6 portions weigh?", "answer": 660}
+{"id": "noodles-2", "problem": "One portion of noodles is 130 grams. How many grams do 5 portions weigh?", "answer": 650}
+{"id": "noodles-3", "problem": "One portion of noodles is 140 grams. How many grams do 3 portions weigh?", "answer": 420}
+{"id": "noodles-4", "problem": "One portion of noodles is 130 grams. How many grams do 7 portions weigh?", "answer": 910}
+{"id": "noodles-5", "problem": "One portion of noodles is 140 grams. How many grams do 12 portions weigh?", "answer": 1680}
+{"id": "noodles-6", "problem": "One portion of noodles is 110 grams. How many grams do 7 portions weigh?", "answer": 770}
+{"id": "noodles-7", "problem": "One portion of noodles is 120 grams. How many grams do 8 portions weigh?", "answer": 960}
+{"id": "stamps-0", "problem": "Ada has 21 stamps. Ravi has 4 times as many. How many stamps does Ravi have?", "answer": 84}
+{"id": "stamps-1", "problem": "Ada has 42 stamps. Ravi has 3 times as many. How many stamps does Ravi have?", "answer": 126}
+{"id": "stamps-2", "problem": "Ada has 25 stamps. Ravi has 3 times as many. How many stamps does Ravi have?", "answer": 75}
+{"id": "stamps-3", "problem": "Ada has 56 stamps. Ravi has 4 times as many. How many stamps does Ravi have?", "answer": 224}
+{"id": "stamps-4", "problem": "Ada has 28 stamps. Ravi has 4 times as many. How many stamps does Ravi have?", "answer": 112}
+{"id": "stamps-5", "problem": "Ada has 43 stamps. Ravi has 3 times as many. How many stamps does Ravi have?", "answer": 129}
+{"id": "stamps-6", "problem": "Ada has 46 stamps. Ravi has 3 times as many. How many stamps does Ravi have?", "answer": 138}
+{"id": "stamps-7", "problem": "Ada has 60 stamps. Ravi has 3 times as many. How many stamps does Ravi have?", "answer": 180}
+{"id": "tractor-0", "problem": "A tractor ploughs 8 rows an hour. How many rows does it plough in 4 hours?", "answer": 32}
+{"id": "tractor-1", "problem": "A tractor ploughs 10 rows an hour. How many rows does it plough in 2 hours?", "answer": 20}
+{"id": "tractor-2", "problem": "A tractor ploughs 4 rows an hour. How many rows does it plough in 4 hours?", "answer": 16}
+{"id": "tractor-3", "problem": "A tractor ploughs 5 rows an hour. How many rows does it plough in 3 hours?", "answer": 15}
+{"id": "tractor-4", "problem": "A tractor ploughs 5 rows an hour. How many rows does it plough in 2 hours?", "answer": 10}
+{"id": "tractor-5", "problem": "A tractor ploughs 10 rows an hour. How many rows does it plough in 4 hours?", "answer": 40}
+{"id": "tractor-6", "problem": "A tractor ploughs 4 rows an hour. How many rows does it plough in 3 hours?", "answer": 12}
+{"id": "tractor-7", "problem": "A tractor ploughs 10 rows an hour. How many rows does it plough in 5 hours?", "answer": 50}
+{"id": "donations-0", "problem": "33 people each give 10 dollars to a charity. How many dollars do they give?", "answer": 330}
+{"id": "donations-1", "problem": "19 people each give 20 dollars to a charity. How many dollars do they give?", "answer": 380}
+{"id": "donations-2", "problem": "18 people each give 5 dollars to a charity. How many dollars do they give?", "answer": 90}
+{"id": "donations-3", "problem": "33 people each give 20 dollars to a charity. How many dollars do they give?", "answer": 660}
+{"id": "donations-4", "problem": "29 people each give 20 dollars to a charity. How many dollars do they give?", "answer": 580}
+{"id": "donations-5", "problem": "37 people each give 20 dollars to a charity. How many dollars do they give?", "answer": 740}
+{"id": "donations-6", "problem": "48 people each give 15 dollars to a charity. How many dollars do they give?", "answer": 720}
+{"id": "donations-7", "problem": "25 people each give 10 dollars to a charity. How many dollars do they give?", "answer": 250}
+{"id": "planks-0", "problem": "A builder has 9 planks that are 450 centimetres long. Each plank is cut into pieces of 50 centimetres. How many pieces come from one plank?", "answer": 9}
+{"id": "planks-1", "problem": "A builder has 3 planks that are 450 centimetres long. Each plank is cut into pieces of 30 centimetres. How many pieces come from one plank?", "answer": 15}
+{"id": "planks-2", "problem": "A builder has 8 planks that are 300 centimetres long. Each plank is cut into pieces of 30 centimetres. How many pieces come from one plank?", "answer": 10}
+{"id": "planks-3", "problem": "A builder has 9 planks that are 450 centimetres long. Each plank is cut into pieces of 30 centimetres. How many pieces come from one plank?", "answer": 15}
+{"id": "planks-4", "problem": "A builder has 5 planks that are 200 centimetres long. Each plank is cut into pieces of 20 centimetres. How many pieces come from one plank?", "answer": 10}
+{"id": "planks-5", "problem": "A builder has 7 planks that are 400 centimetres long. Each plank is cut into pieces of 50 centimetres. How many pieces come from one plank?", "answer": 8}
+{"id": "planks-6", "problem": "A builder has 7 planks that are 300 centimetres long. Each plank is cut into pieces of 30 centimetres. How many pieces come from one plank?", "answer": 10}
+{"id": "planks-7", "problem": "A builder has 6 planks that are 200 centimetres long. Each plank is cut into pieces of 20 centimetres. How many pieces come from one plank?", "answer": 10}
+{"id": "sheep-0", "problem": "A farmer has 60 sheep and buys 35 more. How many sheep does the farmer have?", "answer": 95}
+{"id": "sheep-1", "problem": "A farmer has 100 sheep and buys 35 more. How many sheep does the farmer have?", "answer": 135}
+{"id": "sheep-2", "problem": "A farmer has 80 sheep and buys 35 more. How many sheep does the farmer have?", "answer": 115}
+{"id": "sheep-3", "problem": "A farmer has 70 sheep and buys 40 more. How many sheep does the farmer have?", "answer": 110}
+{"id": "sheep-4", "problem": "A farmer has 90 sheep and buys 30 more. How many sheep does the farmer have?", "answer": 120}
+{"id": "sheep-5", "problem": "A farmer has 120 sheep and buys 15 more. How many sheep does the farmer have?", "answer": 135}
+{"id": "sheep-6", "problem": "A farmer has 45 sheep and buys 35 more. How many sheep does the farmer have?", "answer": 80}
+{"id": "sheep-7", "problem": "A farmer has 95 sheep and buys 30 more. How many sheep does the farmer have?", "answer": 125}
+{"id": "lunch-0", "problem": "A class of 15 pupils goes on a trip. Lunch costs 7 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 105}
+{"id": "lunch-1", "problem": "A class of 24 pupils goes on a trip. Lunch costs 6 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 144}
+{"id": "lunch-2", "problem": "A class of 26 pupils goes on a trip. Lunch costs 5 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 130}
+{"id": "lunch-3", "problem": "A class of 17 pupils goes on a trip. Lunch costs 8 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 136}
+{"id": "lunch-4", "problem": "A class of 34 pupils goes on a trip. Lunch costs 7 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 238}
+{"id": "lunch-5", "problem": "A class of 32 pupils goes on a trip. Lunch costs 9 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 288}
+{"id": "lunch-6", "problem": "A class of 32 pupils goes on a trip. Lunch costs 7 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 224}
+{"id": "lunch-7", "problem": "A class of 19 pupils goes on a trip. Lunch costs 8 dollars a pupil. How many dollars does lunch cost for the class?", "answer": 152}
+{"id": "grapes-0", "problem": "10 bunches have 55 grapes each. How many grapes is that?", "answer": 550}
+{"id": "grapes-1", "problem": "5 bunches have 20 grapes each. How many grapes is that?", "answer": 100}
+{"id": "grapes-2", "problem": "8 bunches have 35 grapes each. How many grapes is that?", "answer": 280}
+{"id": "grapes-3", "problem": "6 bunches have 35 grapes each. How many grapes is that?", "answer": 210}
+{"id": "grapes-4", "problem": "11 bunches have 45 grapes each. How many grapes is that?", "answer": 495}
+{"id": "grapes-5", "problem": "11 bunches have 60 grapes each. How many grapes is that?", "answer": 660}
+{"id": "grapes-6", "problem": "8 bunches have 60 grapes each. How many grapes is that?", "answer": 480}
+{"id": "grapes-7", "problem": "7 bunches have 25 grapes each. How many grapes is that?", "answer": 175}
+{"id": "bridge-0", "problem": "To cross a bridge a car pays 5 dollars and a truck pays 13 dollars more than a car. How many dollars does a truck pay?", "answer": 18}
+{"id": "bridge-1", "problem": "To cross a bridge a car pays 6 dollars and a truck pays 6 dollars more than a car. How many dollars does a truck pay?", "answer": 12}
+{"id": "bridge-2", "problem": "To cross a bridge a car pays 4 dollars and a truck pays 11 dollars more than a car. How many dollars does a truck pay?", "answer": 15}
+{"id": "bridge-3", "problem": "To cross a bridge a car pays 7 dollars and a truck pays 10 dollars more than a car. How many dollars does a truck pay?", "answer": 17}
+{"id": "bridge-4", "problem": "To cross a bridge a car pays 6 dollars and a truck pays 5 dollars more than a car. How many dollars does a truck pay?", "answer": 11}
+{"id": "bridge-5", "problem": "To cross a bridge a car pays 8 dollars and a truck pays 8 dollars more than a car. How many dollars does a truck pay?", "answer": 16}
+{"id": "bridge-6", "problem": "To cross a bridge a car pays 8 dollars and a truck pays 4 dollars more than a car. How many dollars does a truck pay?", "answer": 12}
+{"id": "bridge-7", "problem": "To cross a bridge a car pays 4 dollars and a truck pays 9 dollars more than a car. How many dollars does a truck pay?", "answer": 13}
+{"id": "robots-0", "problem": "A robot is made from 14 screws and 12 plates. How many parts does one robot need?", "answer": 26}
+{"id": "robots-1", "problem": "A robot is made from 11 screws and 12 plates. How many parts does one robot need?", "answer": 23}
+{"id": "robots-2", "problem": "A robot is made from 12 screws and 7 plates. How many parts does one robot need?", "answer": 19}
+{"id": "robots-3", "problem": "A robot is made from 8 screws and 6 plates. How many parts does one robot need?", "answer": 14}
+{"id": "robots-4", "problem": "A robot is made from 10 screws and 6 plates. How many parts does one robot need?", "answer": 16}
+{"id": "robots-5", "problem": "A robot is made from 10 screws and 5 plates. How many parts does one robot need?", "answer": 15}
+{"id": "robots-6", "problem": "A robot is made from 12 screws and 10 plates. How many parts does one robot need?", "answer": 22}
+{"id": "robots-7", "problem": "A robot is made from 13 screws and 10 plates. How many parts does one robot need?", "answer": 23}

@@ -8,12 +8,14 @@ hardware.
 import json
 import sys
 import types
+from dataclasses import replace
 
 import pytest
 from fakes import FakeNvml
 
 from llm_energy_per_task import TASK_DATA, calibrate, run
 from llm_energy_per_task.energy import GpuMeter
+from llm_energy_per_task.files import answers_file, read_jsonl
 from llm_energy_per_task.models import Model
 
 pytestmark = pytest.mark.skipif(
@@ -36,15 +38,29 @@ class FakeLLM:
 
     engine_args: dict = {}
     calls: list = []
+    params: list = []
+    # What the prompt ends with, which some templates use to open the reasoning.
+    prompt_end = "assistant\n"
+    text = "<think>hm</think>card_arrival"
 
     def __init__(self, **engine_args):
         FakeLLM.engine_args = engine_args
         FakeLLM.calls = []
+        FakeLLM.params = []
+
+    def get_metrics(self):
+        # One answer pushed out of memory every batch, among counters that are not that.
+        count = types.SimpleNamespace(name="vllm:num_preemptions", value=len(FakeLLM.calls))
+        return [types.SimpleNamespace(name="vllm:prompt_tokens", value=999), count]
+
+    def get_tokenizer(self):
+        return types.SimpleNamespace(decode=lambda ids, skip_special_tokens: self.prompt_end)
 
     def chat(self, conversations, params, use_tqdm, chat_template_kwargs):
+        FakeLLM.params.append(params)
         FakeLLM.calls.append((len(conversations), params.max_tokens, chat_template_kwargs))
         completion = types.SimpleNamespace(
-            text="<think>hm</think>card_arrival", token_ids=[1, 2, 3], finish_reason="stop"
+            text=self.text, token_ids=[1, 2, 3], finish_reason="stop"
         )
         return [
             types.SimpleNamespace(
@@ -72,19 +88,20 @@ def fake_gpu(monkeypatch):
 
 
 def test_measure_builds_a_complete_record(fake_gpu):
-    record, outputs = run.measure(MODEL, list(run.TASKS), limit=8, min_window_s=0.05)
+    record, outputs = run.measure(MODEL, list(run.DEFAULT), limit=8, min_window_s=0.05)
 
     assert FakeLLM.engine_args["enable_prefix_caching"] is False
     assert FakeLLM.engine_args["revision"] == "abc123"
     # The batch limits are set, not left to the engine, and the record says what they were.
-    for limit in ("max_num_seqs", "max_num_batched_tokens"):
+    for limit in ("max_num_seqs", "max_num_batched_tokens", "gpu_memory_utilization"):
         assert FakeLLM.engine_args[limit] == record["environment"][limit] > 0
     assert all(kwargs == {"enable_thinking": False} for _, _, kwargs in FakeLLM.calls)
 
     json.dumps(record)  # everything in it must be writable
     assert record["idle_watts"] == pytest.approx(200, rel=0.05)
     assert record["environment"]["gpu"] == "Fake L40S"
-    assert set(record["tasks"]) == set(run.TASKS) == set(outputs)
+    assert record["thinking"] is False
+    assert set(record["tasks"]) == set(run.DEFAULT) == set(outputs)
 
     for name, task in record["tasks"].items():
         assert task["items"] == len(outputs[name]) == 8
@@ -95,7 +112,12 @@ def test_measure_builds_a_complete_record(fake_gpu):
         assert task["energy_source"] == "counter"
         assert task["output_tokens_per_item"] == 3
         assert task["cached_prompt_tokens"] == 0
-        assert 0.0 <= task["score"] <= 1.0
+        assert task["preemptions_per_item"] == pytest.approx(1 / 8)
+        if name == "code":  # programs are not run where they are measured
+            assert task["score"] is None
+            assert all(row["score"] is None for row in outputs[name])
+        else:
+            assert 0.0 <= task["score"] <= 1.0
 
     # The reasoning block is stripped before scoring but kept in the raw output.
     labelled = {row["id"]: row for row in outputs["intent"]}
@@ -106,8 +128,47 @@ def test_measure_builds_a_complete_record(fake_gpu):
     # The fake's answer is a bare label, which both of intent's scores read the same way.
     intent = record["tasks"]["intent"]
     assert intent["metric"] == "names_intent"
-    assert intent["also"] == {"first_line": intent["score"]}
+    assert intent["also"] == {"first_line": intent["score"], "original_label": intent["score"]}
     assert record["tasks"]["toolcall"]["score"] == 0.0
+
+
+def test_reasoning_has_its_own_limits_and_keeps_the_marks_it_is_known_by(fake_gpu, monkeypatch):
+    # A template that opens the block itself, and a reply cut off inside it that
+    # happens to have a number in it. Unmarked, it would pass for an answer.
+    monkeypatch.setattr(FakeLLM, "prompt_end", "assistant\n<think>\n")
+    monkeypatch.setattr(FakeLLM, "text", "so far that makes 12")
+    record, outputs = run.measure(
+        MODEL, list(run.THINKING), limit=4, min_window_s=0.05, thinking=True
+    )
+
+    assert record["thinking"] is True
+    assert set(outputs) == {"maths", "code"}
+    assert FakeLLM.engine_args["max_model_len"] == run.THINKING_MODEL_LEN
+    assert record["environment"]["max_model_len"] == run.THINKING_MODEL_LEN
+    assert all(kwargs == {"enable_thinking": True} for _, _, kwargs in FakeLLM.calls)
+    assert all(cap == run.THINKING_MAX_TOKENS for _, cap, _ in FakeLLM.calls)
+    assert all(params.skip_special_tokens is False for params in FakeLLM.params)
+    assert all(row["output"] == "<think>so far that makes 12" for row in outputs["maths"])
+    assert record["tasks"]["maths"]["score"] == 0.0
+
+
+def test_a_model_is_only_measured_in_a_mode_it_has(fake_gpu, monkeypatch, tmp_path):
+    monkeypatch.setattr(run, "RESULTS", tmp_path)
+    argv = ["run", "--model", MODEL.id, "--limit", "2", "--min-window", "0.01", "--tasks", "maths"]
+    written = tmp_path / "smoke" / "runs"
+    for how, off, on in ((None, True, False), ("switch", True, True), ("always", False, True)):
+        monkeypatch.setattr(run, "load_models", lambda how=how: [replace(MODEL, thinking=how)])
+        for flags, allowed in (([], off), (["--thinking"], on)):
+            monkeypatch.setattr(sys, "argv", [*argv, *flags])
+            if allowed:
+                run.main()
+            else:
+                with pytest.raises(SystemExit):
+                    run.main()
+    assert {path.stem for path in written.glob("*.json")} == {
+        MODEL.slug,
+        f"{MODEL.slug}__thinking",
+    }
 
 
 def test_a_smoke_run_writes_outside_the_real_results(fake_gpu, monkeypatch, tmp_path):
@@ -120,9 +181,8 @@ def test_a_smoke_run_writes_outside_the_real_results(fake_gpu, monkeypatch, tmp_
 
     written = json.loads((tmp_path / "smoke" / "runs" / f"{MODEL.slug}.json").read_text())
     assert written["model"] == MODEL.id
-    for name in run.TASKS:
-        lines = (tmp_path / "smoke" / "outputs" / MODEL.slug / f"{name}.jsonl").read_text()
-        assert len(lines.splitlines()) == 4
+    for name in run.DEFAULT:
+        assert len(read_jsonl(answers_file(tmp_path / "smoke", MODEL.slug, name))) == 4
     assert not (tmp_path / "runs").exists()
 
 
@@ -135,7 +195,7 @@ def test_calibration_traces_the_card_empty_then_quiet_after_the_usual_warm_up(
     json.dumps(record)
     # The engine is the one every measurement uses, and so is the warm-up before the quiet.
     assert FakeLLM.engine_args["max_num_seqs"] == run.MAX_NUM_SEQS
-    warm_ups = [(run.WARMUP_ITEMS, task.max_tokens) for task in run.TASKS.values()]
+    warm_ups = [(run.WARMUP_ITEMS, run.TASKS[name].max_tokens) for name in run.DEFAULT]
     assert [(asked, cap) for asked, cap, _ in FakeLLM.calls] == warm_ups
     for key in ("empty_watts", "loaded_watts", "idle_watts_as_recorded"):
         assert record[key] == pytest.approx(200, rel=0.05), key

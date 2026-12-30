@@ -12,6 +12,10 @@ well as a given 2023 model, on the same items:
   are named below and do not change when more models are measured.
 - A step whose score interval, paired by item against the reference, reaches
   below it is marked as straddling. Near misses are recorded and left off.
+- A model that can reason before it answers has two entries, one with that on and
+  one with it off. Either can be a step, and all its reasoning is paid for.
+- Where items come in groups, as the maths problems do, intervals are worked out
+  over the groups: eight draws of one problem are not eight independent answers.
 - falls.csv has how far each line falls, so that the headline reference's fall
   can always be given with the range across all five.
 
@@ -30,6 +34,7 @@ could not choose them:
   repeats to within 1%.
 
     uv run python -m llm_energy_per_task.frontier
+    uv run python -m llm_energy_per_task.frontier --results results/2026-10
 """
 
 from __future__ import annotations
@@ -39,10 +44,13 @@ import csv
 import io
 import json
 import math
+from collections import defaultdict
+from pathlib import Path
 
 from . import RESULTS
-from .files import read_jsonl, write_atomic
-from .models import load_models
+from .files import answers_file, read_jsonl, write_atomic
+from .models import THINKING_SUFFIX, load_models
+from .tasks import TASKS
 
 GRID = [n / 20 for n in range(1, 20)]
 # The first year with models in the dataset, and so where a line can start.
@@ -67,9 +75,19 @@ REFERENCES = (
 # Matching a reference that gets fewer than this right would mean little.
 FLOOR = 0.20
 
+# Columns since the second run, left out of a file in which no row fills them, so
+# that the first run's files stay as they were published.
+SECOND_RUN = {
+    "thinking",
+    "original_label",
+    "right_function",
+    "answer_line",
+    "preemptions_per_item",
+}
 COLUMNS = [
     "task",
     "model",
+    "thinking",
     "released",
     "params",
     "metric",
@@ -79,10 +97,14 @@ COLUMNS = [
     "score_high",
     "token_f1",
     "first_line",
+    "original_label",
+    "right_function",
+    "answer_line",
     "joules_per_item",
     "wh_per_1000_items",
     "prompt_tokens_per_item",
     "output_tokens_per_item",
+    "preemptions_per_item",
     "mean_watts",
     "joules_per_billion_params_per_1000_tokens",
     "energy_source",
@@ -132,25 +154,72 @@ def interval(score: float, items: int, z: float = 1.96) -> tuple[float, float]:
     return middle - half, middle + half
 
 
-def summary() -> list[dict]:
-    """One row per model and task, from every run file of a model in the dataset."""
+def spread(values: list[float], groups: list[str] | None = None) -> float:
+    """The standard error of a mean, over the groups where the values come in groups."""
+    n, mean = len(values), sum(values) / len(values)
+    if groups is None:
+        return math.sqrt(sum((value - mean) ** 2 for value in values) / (n - 1) / n)
+    totals: dict[str, float] = defaultdict(float)
+    for value, group in zip(values, groups, strict=True):
+        totals[group] += value - mean
+    k = len(totals)
+    return math.sqrt(sum(total**2 for total in totals.values()) * k / (k - 1)) / n
+
+
+def effective_items(scores: list[float], groups: list[str]) -> float:
+    """How many independent items would have pinned the score down as well as these.
+
+    Never more than there are items, and never fewer than there are groups.
+    """
+    mean = sum(scores) / len(scores)
+    if mean in (0, 1):  # nothing varies, so nothing shows that items are independent
+        return len(set(groups))
+    error = spread(scores, groups)
+    worth = mean * (1 - mean) / error**2 if error else len(scores)
+    return min(max(worth, len(set(groups))), len(scores))
+
+
+def groups_of(task: str, ids: list[str]) -> list[str] | None:
+    group = TASKS[task].group
+    return [group(item_id) for item_id in ids] if group else None
+
+
+def key(row: dict) -> str:
+    """What tells entries apart: the model, and whether its reasoning was on."""
+    return f"{row['model']}{THINKING_SUFFIX if row.get('thinking') else ''}"
+
+
+def summary(root: Path) -> list[dict]:
+    """One row per entry and task, from every run file of a model in the dataset."""
     # The registry's date wins over the one stamped at measurement, so a release
     # date corrected in models.toml takes effect without measuring again.
     models = load_models()
     released = {m.id: m.released for m in models}
-    excluded = {m.id for m in models if m.excluded}
+    always = {m.id for m in models if m.thinking == "always"}
     rows = []
-    for path in sorted((RESULTS / "runs").glob("*.json")):
+    for path in sorted((root / "runs").glob("*.json")):
         run = json.loads(path.read_text())
-        if run["model"] in excluded:
+        thinking = run.get("thinking", False)
+        if run["model"] in always and not thinking:
+            # Its reasoning was on all the same, and cut off by caps meant for answers.
+            print(f"left out: {run['model']} (always reasons, and was measured as if it did not)")
             continue
         for name, task in run["tasks"].items():
+            if task["score"] is None:
+                raise SystemExit(f"{path.stem}: {name} is not scored; run score_code.py first")
+            also = task.get("also", {})
             tokens = task["prompt_tokens_per_item"] + task["output_tokens_per_item"]
-            low, high = interval(task["score"], task["items"])
+            items = task["items"]
+            if TASKS[name].group:
+                stored = read_jsonl(answers_file(root, path.stem, name))
+                groups = groups_of(name, [answer["id"] for answer in stored])
+                items = effective_items([answer["score"] for answer in stored], groups)
+            low, high = interval(task["score"], items)
             rows.append(
                 {
                     "task": name,
                     "model": run["model"],
+                    "thinking": "yes" if thinking else "",
                     "released": released.get(run["model"], run["released"]),
                     "params": run["params"],
                     "metric": task["metric"],
@@ -158,14 +227,17 @@ def summary() -> list[dict]:
                     "score": task["score"],
                     "score_low": low,
                     "score_high": high,
-                    # Each kept beside one task's score, and blank for the others:
-                    # SQuAD's metric for extraction, the stricter match for intent.
-                    "token_f1": task.get("also", {}).get("token_f1"),
-                    "first_line": task.get("also", {}).get("first_line"),
+                    # Each kept beside one task's score, and blank for the others.
+                    "token_f1": also.get("token_f1"),  # SQuAD's metric, for extraction
+                    "first_line": also.get("first_line"),  # a stricter match, for intent
+                    "original_label": also.get("original_label"),  # intent, no second label
+                    "right_function": also.get("right_function"),  # for toolchoice
+                    "answer_line": also.get("answer_line"),  # answered as asked, for maths
                     "joules_per_item": task["joules_per_item"],
                     "wh_per_1000_items": task["joules_per_item"] / 3.6,
                     "prompt_tokens_per_item": task["prompt_tokens_per_item"],
                     "output_tokens_per_item": task["output_tokens_per_item"],
+                    "preemptions_per_item": task.get("preemptions_per_item"),
                     "mean_watts": task["mean_watts"],
                     "joules_per_billion_params_per_1000_tokens": per_unit_of_work(
                         task["joules_per_item"], run["params"], tokens
@@ -214,23 +286,29 @@ def chart_bars(rows: list[dict]) -> dict[float, str]:
     return bars
 
 
-def difference(scores: list[float], reference: list[float]) -> tuple[float, float, float]:
+def difference(
+    scores: list[float], reference: list[float], groups: list[str] | None = None
+) -> tuple[float, float, float]:
     """How much better than the reference, with its 95% interval, paired by item.
 
     Both answered the same items, so what they get right or wrong together
     cancels, and the interval is about the items on which they differ.
     """
     gaps = [ours - theirs for ours, theirs in zip(scores, reference, strict=True)]
-    n = len(gaps)
-    mean = sum(gaps) / n
-    half = 1.96 * math.sqrt(sum((gap - mean) ** 2 for gap in gaps) / (n - 1) / n)
+    mean = sum(gaps) / len(gaps)
+    half = 1.96 * spread(gaps, groups)
     return mean, mean - half, mean + half
 
 
-def matched_line(rows: list[dict], answers: dict[str, list[float]], reference: str) -> list[dict]:
+def matched_line(
+    rows: list[dict],
+    answers: dict[str, list[float]],
+    reference: str,
+    groups: list[str] | None = None,
+) -> list[dict]:
     """One task's line for doing at least as well as `reference`, in order of date.
 
-    `answers` has each model's score on every item. The line starts on the
+    `answers` has each entry's score on every item. The line starts on the
     reference's release date, at the least energy among the models out by then
     that match it, so a row's `date` is when it counts from and can be later
     than its model's release. Kinds are as in `line`; the reference matches
@@ -239,9 +317,9 @@ def matched_line(rows: list[dict], answers: dict[str, list[float]], reference: s
     start = next(row["released"] for row in rows if row["model"] == reference)
     marked = []
     for row in rows:
-        mean, low, high = difference(answers[row["model"]], answers[reference])
+        mean, low, high = difference(answers[key(row)], answers[reference], groups)
         if mean >= 0:
-            kind = "step" if low >= 0 or row["model"] == reference else "step_straddling"
+            kind = "step" if low >= 0 or key(row) == reference else "step_straddling"
         elif high >= 0:
             kind = "near_miss"
         else:
@@ -277,7 +355,7 @@ def fall(rows: list[dict], answers: dict[str, list[float]], reference: str) -> d
         row["joules_per_item"]
         for row in rows
         if row["released"][:4] <= BASE_YEAR
-        and difference(answers[row["model"]], answers[reference])[0] >= 0
+        and difference(answers[key(row)], answers[reference])[0] >= 0
     )
     return {
         "reference_score": sum(answers[reference]) / len(answers[reference]),
@@ -290,12 +368,12 @@ def fall(rows: list[dict], answers: dict[str, list[float]], reference: str) -> d
     }
 
 
-def load_answers(rows: list[dict]) -> dict[str, list[float]]:
-    """Each model's score on every item of one task, from the stored answers."""
+def load_answers(root: Path, rows: list[dict]) -> tuple[dict[str, list[float]], list[str]]:
+    """Each entry's score on every item of one task, and the items' ids."""
     answers, ids = {}, None
     for row in rows:
-        name = f"{row['model'].replace('/', '__')}/{row['task']}.jsonl"
-        stored = read_jsonl(RESULTS / "outputs" / name)
+        name = answers_file(root, key(row).replace("/", "__"), row["task"])
+        stored = read_jsonl(name)
         if ids is None:
             ids = [answer["id"] for answer in stored]
         elif ids != [answer["id"] for answer in stored]:
@@ -303,38 +381,40 @@ def load_answers(rows: list[dict]) -> dict[str, list[float]]:
         scores = [answer["score"] for answer in stored]
         if not math.isclose(sum(scores) / len(scores), row["score"], abs_tol=1e-9):
             raise ValueError(f"{name}: the answers do not average to the score in the run file")
-        answers[row["model"]] = scores
-    return answers
+        answers[key(row)] = scores
+    return answers, ids or []
 
 
 def _csv(rows: list[dict], columns: list[str]) -> str:
     buffer = io.StringIO()
-    writer = csv.DictWriter(buffer, fieldnames=columns, lineterminator="\n")
+    filled = [
+        c for c in columns if c not in SECOND_RUN or any(row[c] not in (None, "") for row in rows)
+    ]
+    writer = csv.DictWriter(buffer, fieldnames=filled, lineterminator="\n", extrasaction="ignore")
     writer.writeheader()
     writer.writerows(rows)
     return buffer.getvalue()
 
 
 def main() -> None:
-    argparse.ArgumentParser(description=__doc__.splitlines()[0]).parse_args()
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--results", type=Path, default=RESULTS, help="which results to read")
+    root = parser.parse_args().results
 
-    rows = summary()
+    rows = summary(root)
     if not rows:
-        raise SystemExit("no run files in results/runs yet")
-    for model in load_models():
-        if model.excluded:
-            print(f"left out: {model.id} ({model.excluded})")
+        raise SystemExit(f"no run files in {root / 'runs'} yet")
     gpus = sorted({row["gpu"] for row in rows})
     if len(gpus) > 1:
         print(f"WARNING: runs span {gpus}; energy is only comparable on one card\n")
 
-    print(f"{'task':11s} {'released':10s} {'model':42s} {'score':>6s} {'J/item':>9s}")
+    print(f"{'task':11s} {'released':10s} {'model':50s} {'score':>6s} {'J/item':>9s}")
     for row in rows:
         print(
-            f"{row['task']:11s} {row['released']:10s} {row['model']:42s} "
+            f"{row['task']:11s} {row['released']:10s} {key(row):50s} "
             f"{row['score']:6.3f} {row['joules_per_item']:9.3f}"
         )
-    write_atomic(RESULTS / "summary.csv", _csv(rows, COLUMNS))
+    write_atomic(root / "summary.csv", _csv(rows, COLUMNS))
 
     marked = []
     for task in sorted({row["task"] for row in rows}):
@@ -349,18 +429,19 @@ def main() -> None:
                 print(f"\n{task}, at least {bar:.2f} ({shown[bar]})")
                 for kind, row in at_bar:
                     print(
-                        f"  {row['released']:10s} {row['model']:42s} {row['score']:.3f} "
+                        f"  {row['released']:10s} {key(row):50s} {row['score']:.3f} "
                         f"[{row['score_low']:.3f}, {row['score_high']:.3f}] "
                         f"{row['joules_per_item']:8.3f} J  {kind}"
                     )
-    write_atomic(RESULTS / "frontier.csv", _csv(marked, ["bar", "chart", "kind", *COLUMNS]))
+    write_atomic(root / "frontier.csv", _csv(marked, ["bar", "chart", "kind", *COLUMNS]))
 
     matched, falls = [], []
     for task in sorted({row["task"] for row in rows}):
         of_task = [row for row in rows if row["task"] == task]
         # With no reference measured there is nothing to match, and no need of the answers.
-        measured = {row["model"] for row in of_task}
-        answers = load_answers(of_task) if measured.intersection(REFERENCES) else {}
+        measured = {key(row) for row in of_task}
+        answers, ids = load_answers(root, of_task) if measured & set(REFERENCES) else ({}, [])
+        groups = groups_of(task, ids)
         usable = [
             r for r in REFERENCES if r in answers and sum(answers[r]) >= FLOOR * len(answers[r])
         ]
@@ -368,7 +449,8 @@ def main() -> None:
             print(f"\nWARNING: {task} has no headline line; it needs a rule of its own")
         for reference in usable:
             head = {"reference": reference, "headline": "yes" if reference == HEADLINE else ""}
-            matched += [{**head, **row} for row in matched_line(of_task, answers, reference)]
+            at_reference = matched_line(of_task, answers, reference, groups)
+            matched += [{**head, **row} for row in at_reference]
             falls.append({"task": task, **head, **fall(of_task, answers, reference)})
         print(f"\n{task}, at least as good as a 2023 model")
         for row in (row for row in falls if row["task"] == task):
@@ -377,8 +459,8 @@ def main() -> None:
                 f"{row['start_joules']:8.3f} -> {row['latest_joules']:7.3f} J  "
                 f"{row['fall']:5.1f}x  {row['fall_since_2023']:5.1f}x since 2023  {row['headline']}"
             )
-    write_atomic(RESULTS / "matched.csv", _csv(matched, MATCHED_COLUMNS))
-    write_atomic(RESULTS / "falls.csv", _csv(falls, FALLS_COLUMNS))
+    write_atomic(root / "matched.csv", _csv(matched, MATCHED_COLUMNS))
+    write_atomic(root / "falls.csv", _csv(falls, FALLS_COLUMNS))
 
 
 if __name__ == "__main__":

@@ -5,6 +5,7 @@ from llm_energy_per_task.frontier import (
     REFERENCES,
     chart_bars,
     difference,
+    effective_items,
     fall,
     interval,
     line,
@@ -193,4 +194,46 @@ def test_the_paired_interval_is_about_the_items_that_differ():
 
 def test_the_references_are_in_the_registry():
     assert HEADLINE in REFERENCES
-    assert set(REFERENCES) <= {m.id for m in load_models() if not m.excluded}
+    # In every run, and never with a second entry that could be taken for the first.
+    assert set(REFERENCES) <= {m.id for m in load_models() if not m.retired and not m.thinking}
+
+
+def test_reasoning_is_an_entry_of_its_own_and_either_can_be_a_step():
+    rows = [
+        row(HEADLINE, "2023-09-27", 0.5, 10.0),
+        row("both", "2025-01-01", 0.5, 4.0),
+        {**row("both", "2025-01-01", 1.0, 6.0), "thinking": "yes"},
+        {**row("only-reasoning", "2026-01-01", 1.0, 2.0), "thinking": "yes"},
+        row("only-reasoning", "2026-01-01", 0.0, 1.0),  # cheaper, and wrong without it
+    ]
+    half = [1.0, 0.0] * 50
+    answers = {
+        HEADLINE: half,
+        "both": half,
+        "both__thinking": [1.0] * 100,
+        "only-reasoning__thinking": [1.0] * 100,
+        "only-reasoning": [0.0] * 100,
+    }
+    line = matched_line(rows, answers, HEADLINE)
+    assert [(m["model"], m.get("thinking", "")) for m in line] == [
+        (HEADLINE, ""),
+        ("both", ""),
+        ("only-reasoning", "yes"),
+    ]
+
+
+def test_grouped_items_count_for_as_much_as_they_tell():
+    groups = [f"g{n // 8}" for n in range(800)]
+    # Every draw of a problem goes the same way: 100 independent answers, not 800.
+    together = [float(n // 8 % 2) for n in range(800)]
+    assert effective_items(together, groups) == pytest.approx(100, rel=0.02)
+    # Half of every problem's draws are right: no worse than independent, and capped.
+    apart = [float(n % 2) for n in range(800)]
+    assert effective_items(apart, groups) == 800
+    # All right is no evidence of independence, so only the problems count.
+    assert effective_items([1.0] * 800, groups) == 100
+
+    nothing = [0.0] * 800
+    _, low, high = difference(together, nothing, groups)
+    _, low_each, high_each = difference(together, nothing)
+    assert high - low == pytest.approx((high_each - low_each) * 8**0.5, rel=0.01)

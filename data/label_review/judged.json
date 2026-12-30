@@ -1,0 +1,9374 @@
+[
+ {
+  "id": "banking77-test-2110",
+  "text": "What happens if a merchant doesn't accept a payment?",
+  "options": [
+   "reverted_card_payment",
+   "declined_card_payment",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance",
+   "declined_card_payment"
+  ],
+  "fits": [
+   "card_acceptance",
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1452",
+  "text": "How can I withdraw money?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "atm_support"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "atm_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1237",
+  "text": "for some reason I am having a problem with verifying my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-254",
+  "text": "Do you offer additional currency options?",
+  "options": [
+   "supported_cards_and_currencies",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2938",
+  "text": "When my card expires, will I get a new one mailed to me?",
+  "options": [
+   "card_arrival",
+   "card_about_to_expire"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_about_to_expire"
+  ]
+ },
+ {
+  "id": "banking77-test-1991",
+  "text": "I recently got charged twice from a restaurant that I was at this week and I would like for one of those payments to be removed from my account.",
+  "options": [
+   "request_refund",
+   "transaction_charged_twice"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund",
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-2480",
+  "text": "price of physical card",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-400",
+  "text": "May I exchange currencies with this?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-415",
+  "text": "How do I exchange my GBP to AUD?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1489",
+  "text": "Even though it's late, I wanted to see about disputing a charge. I was just looking through my transactions over the past couple of months and noticed a pretty large amount that was not completed by me. Is this possibly something I can still do.",
+  "options": [
+   "direct_debit_payment_not_recognised",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "direct_debit_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-2175",
+  "text": "The money would not transfer to a beneficiary.",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1872",
+  "text": "I am still waiting for a money transfer to show",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-704",
+  "text": "I submitted a transaction to the incorrect account.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2349",
+  "text": "I want to use bank transfer for topping up my account. How is it handled?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-977",
+  "text": "I am traveling to Germany, Will I be able to use my card there?",
+  "options": [
+   "card_acceptance",
+   "country_support"
+  ],
+  "alternatives": [
+   "country_support"
+  ],
+  "fits": [
+   "card_acceptance",
+   "country_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1249",
+  "text": "I just got my new card but am not sure how to check its PIN.",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1232",
+  "text": "Why am I having trouble verifying my id?",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2560",
+  "text": "Exchange rate for my cash withdrawal is wrong",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1521",
+  "text": "I lost my password",
+  "options": [
+   "passcode_forgotten",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-2336",
+  "text": "How can I fund my top-up account using my bank account?",
+  "options": [
+   "transfer_into_account",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1583",
+  "text": "Why could I not get cash?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-858",
+  "text": "Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-2676",
+  "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "pending_transfer",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-860",
+  "text": "I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1566",
+  "text": "I need your help to check my account, please! My card keeps being declined at the ATM, and I've already tried two different ones!",
+  "options": [
+   "declined_card_payment",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-313",
+  "text": "I need my card as soon as possible.",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1252",
+  "text": "what is my card PIN",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1345",
+  "text": "Cannot access my top up.",
+  "options": [
+   "topping_up_by_card",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-165",
+  "text": "I would like a refund on the extra pound I was charged.",
+  "options": [
+   "refund_not_showing_up",
+   "extra_charge_on_statement",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "fits": [
+   "extra_charge_on_statement",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2593",
+  "text": "I used the ATM machine to get money out for Holiday shopping and saw the outrageous charges. Why is that? I would not have used the ATM if I had known!",
+  "options": [
+   "cash_withdrawal_charge",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "cash_withdrawal_charge"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2165",
+  "text": "I tried to transfer money but it said it wasn't possible? I've done this before and it worked why isn't it working now?",
+  "options": [
+   "declined_transfer",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "declined_transfer"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1844",
+  "text": "So the transfer finally worked but now it's been pending for quite a long time. How long do you expect me to wait for it? It's quite urgent",
+  "options": [
+   "pending_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_transfer",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1713",
+  "text": "I want a refund for my purchase",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2903",
+  "text": "I was charged extra for a withdrawal",
+  "options": [
+   "extra_charge_on_statement",
+   "cash_withdrawal_charge"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1821",
+  "text": "I have no idea why my card payment did not work.",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1233",
+  "text": "I am having issues with identity verification",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1168",
+  "text": "I would like to not have to do the identity verification.",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1210",
+  "text": "I can't prove my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-682",
+  "text": "I made a transaction but did it to the wrong account.",
+  "options": [
+   "cancel_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-419",
+  "text": "I need AUD not GBP, how do I change it?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1258",
+  "text": "Does my PIN come with my card?",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2112",
+  "text": "My transaction to pay for an item was returned to my account.",
+  "options": [
+   "reverted_card_payment",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-62",
+  "text": "I found my card, I would like to reactivate it.",
+  "options": [
+   "activate_my_card",
+   "card_linking"
+  ],
+  "alternatives": [
+   "activate_my_card"
+  ],
+  "fits": [
+   "activate_my_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1018",
+  "text": "What happened to my top-up?",
+  "options": [
+   "top_up_failed",
+   "top_up_reverted",
+   "pending_top_up"
+  ],
+  "alternatives": [
+   "pending_top_up",
+   "top_up_failed"
+  ],
+  "fits": [
+   "pending_top_up",
+   "top_up_failed",
+   "top_up_reverted"
+  ]
+ },
+ {
+  "id": "banking77-test-873",
+  "text": "How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",
+  "options": [
+   "transfer_timing",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1240",
+  "text": "I do not have my pin",
+  "options": [
+   "pin_blocked",
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2514",
+  "text": "How do I get an actual card?",
+  "options": [
+   "order_physical_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1169",
+  "text": "Can I still use my account, even though the identity verification has not passed yet?",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-121",
+  "text": "I made a currency exchange and think I was charged more than I should of been.",
+  "options": [
+   "exchange_charge",
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1732",
+  "text": "You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.",
+  "options": [
+   "declined_card_payment",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1680",
+  "text": "Would I be able to get a refund for something I bought?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1771",
+  "text": "Hi, As suggested by you, i have asked the seller to initiate the refund, it has been a week and i haven't received my money. Please advise.",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-693",
+  "text": "This is URGENT, I typed the wrong payment information for a payment I needed to make and have clicked send, I need to reverse the transaction immediately.",
+  "options": [
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1795",
+  "text": "How long will it take to get my refund",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-2546",
+  "text": "How do I get my disposable virtual card to work?",
+  "options": [
+   "virtual_card_not_working",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-1560",
+  "text": "The ATM did not allow me to withdraw",
+  "options": [
+   "declined_cash_withdrawal",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2678",
+  "text": "How long will it take for my transferred money to show up?",
+  "options": [
+   "transfer_timing",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-848",
+  "text": "how long do money transfers take?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-155",
+  "text": "Why is my exchange rate wrong for an item I bought?",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-637",
+  "text": "Can you tell me the total cost of a transfer?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-1349",
+  "text": "Why is my money gone right when I attempted to top up",
+  "options": [
+   "top_up_failed",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1354",
+  "text": "I topped up my card but the money disappeared.",
+  "options": [
+   "top_up_failed",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-2940",
+  "text": "Since my card is about to expire, I need a new one.",
+  "options": [
+   "card_arrival",
+   "card_about_to_expire"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_about_to_expire"
+  ]
+ },
+ {
+  "id": "banking77-test-1508",
+  "text": "I don't recognize a debit payment that was made and would like to find out about the payment.",
+  "options": [
+   "card_payment_not_recognised",
+   "direct_debit_payment_not_recognised"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "direct_debit_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-11",
+  "text": "How long does a card delivery take?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-607",
+  "text": "Are there any sort of fees involved for top of transfers?",
+  "options": [
+   "transfer_fee_charged",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "top_up_by_bank_transfer_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2277",
+  "text": "Please help me make a transfer. I keep receiving an error and I'm trying to make the initial mortgage payment for a flat I'm buying. What is the deal here?",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-889",
+  "text": "Will you accept my other card from the U.S.?",
+  "options": [
+   "supported_cards_and_currencies",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-1185",
+  "text": "I won't verify my identity.",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-125",
+  "text": "This rate is too low. Are you sure your using the right exchange rate.",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2360",
+  "text": "Can you give me information about verification code?",
+  "options": [
+   "verify_my_identity",
+   "verify_top_up"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "verify_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1301",
+  "text": "I would like to apply for a visa card.",
+  "options": [
+   "visa_or_mastercard",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "visa_or_mastercard"
+  ]
+ },
+ {
+  "id": "banking77-test-1763",
+  "text": "I am awaiting my refund",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1321",
+  "text": "What is the process for using my credit card to transfer money?",
+  "options": [
+   "topping_up_by_card",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "topping_up_by_card"
+  ]
+ },
+ {
+  "id": "banking77-test-39",
+  "text": "Where is the tracking number for the card you sent me?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1678",
+  "text": "Can I receive a refund for my item?",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2783",
+  "text": "When I travel, what will it cost to switch for my currency?",
+  "options": [
+   "exchange_rate",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1767",
+  "text": "I asked for a refund last week but nothing has happened yet, can you help me please?",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-2684",
+  "text": "I didn't get the money I transferred",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-823",
+  "text": "So what items  actually come  with  extra  fees",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2581",
+  "text": "why is the exchange rate for a Foreign ATM different",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1875",
+  "text": "How long does it take for a money transfer to show?",
+  "options": [
+   "pending_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-336",
+  "text": "Do you have any limit on the auto top-up?",
+  "options": [
+   "top_up_limits",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up",
+   "top_up_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-1251",
+  "text": "If I need a PIN for my card, where is it located?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-912",
+  "text": "Is my currency okay to add money with?",
+  "options": [
+   "supported_cards_and_currencies",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2094",
+  "text": "I have a payment listed as cancelled.",
+  "options": [
+   "cancel_transfer",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2279",
+  "text": "Fix your system. I can't make transfers, I've tried like 5 times already.",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-935",
+  "text": "help me obtain a virtual card",
+  "options": [
+   "getting_virtual_card",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-123",
+  "text": "The exchange rate was wrong when I bought something outside the country.",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1727",
+  "text": "The card got declined twice when I tried to use it to buy something online yesterday.",
+  "options": [
+   "declined_card_payment",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2726",
+  "text": "How do I freeze my bank card, as there has been a strange withdrawal?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-191",
+  "text": "There is a transaction for $1 and I don't know why it was charged.",
+  "options": [
+   "extra_charge_on_statement",
+   "transaction_charged_twice"
+  ],
+  "alternatives": [
+   "transaction_charged_twice"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-12",
+  "text": "I still don't have my card after 2 weeks.  What should I do?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1218",
+  "text": "I can't verify my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-413",
+  "text": "Can I get some money exchanged?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1682",
+  "text": "I need a refund on an item I have not received.  Am I able to simply cancel the payment?  I don't know how to do this.",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2497",
+  "text": "How can I get a physical card",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2502",
+  "text": "Where can my card be delivered?",
+  "options": [
+   "card_delivery_estimate",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2595",
+  "text": "Is there a local ATM that will provide British pounds, I have no money for my homeward journey and do not feel comfortable waiting until  I arrive in Britain. Will a withdrawal involve extra charges?",
+  "options": [
+   "atm_support",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support"
+  ]
+ },
+ {
+  "id": "banking77-test-339",
+  "text": "How do I make sure I don't run out of money on my card while traveling?",
+  "options": [
+   "top_up_limits",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-3044",
+  "text": "Now that I live in the US how can I get a card?",
+  "options": [
+   "country_support",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "country_support",
+   "get_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2522",
+  "text": "Are there restrictions for my disposable card since it does not seem to be working?",
+  "options": [
+   "disposable_card_limits",
+   "virtual_card_not_working"
+  ],
+  "alternatives": [
+   "disposable_card_limits"
+  ],
+  "fits": [
+   "disposable_card_limits",
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-2158",
+  "text": "I am not able to do a transfer to an account",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2186",
+  "text": "The account transfer I was trying to do failed.",
+  "options": [
+   "beneficiary_not_allowed",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "failed_transfer"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-57",
+  "text": "How do I view the card I received in the app?",
+  "options": [
+   "card_linking",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_linking"
+  ]
+ },
+ {
+  "id": "banking77-test-2984",
+  "text": "I got my American Express in Apple Bay but top up is not working",
+  "options": [
+   "card_not_working",
+   "apple_pay_or_google_pay"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "apple_pay_or_google_pay"
+  ]
+ },
+ {
+  "id": "banking77-test-22",
+  "text": "How long should my new card take to arrive?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-2689",
+  "text": "I made a transfer and am still waiting.",
+  "options": [
+   "pending_transfer",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1552",
+  "text": "Tell me how to reset the passcode.",
+  "options": [
+   "change_pin",
+   "passcode_forgotten"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-1832",
+  "text": "My card didn't work in one of the shops.",
+  "options": [
+   "declined_card_payment",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_not_working",
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2312",
+  "text": "Why didn't my transfer go through?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2696",
+  "text": "I made a transfer and it doesnt' show up in my account.",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1719",
+  "text": "I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.",
+  "options": [
+   "failed_transfer",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "failed_transfer"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1259",
+  "text": "Where can I find the card PIN?",
+  "options": [
+   "pin_blocked",
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2564",
+  "text": "Why is the exchange rate wrong for my international withdrawal?",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1676",
+  "text": "My things were stolen yesterday and I can't use any apps or anything, so I am going to need some help.",
+  "options": [
+   "lost_or_stolen_card",
+   "lost_or_stolen_phone"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "lost_or_stolen_phone"
+  ]
+ },
+ {
+  "id": "banking77-test-636",
+  "text": "Do I get charged if i am getting money?",
+  "options": [
+   "receiving_money",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-892",
+  "text": "I would like to add money to my account through my American Express.",
+  "options": [
+   "top_up_by_card_charge",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": [
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-32",
+  "text": "How do I know when my card will arrive?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1298",
+  "text": "are both visa and mastercard available to me?",
+  "options": [
+   "supported_cards_and_currencies",
+   "visa_or_mastercard"
+  ],
+  "alternatives": [
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "visa_or_mastercard"
+  ]
+ },
+ {
+  "id": "banking77-test-2532",
+  "text": "I cannot make transactions with my virtual card.",
+  "options": [
+   "virtual_card_not_working",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-834",
+  "text": "There is a fee on my account. Why?",
+  "options": [
+   "extra_charge_on_statement",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-1481",
+  "text": "what is this charge on my account",
+  "options": [
+   "direct_debit_payment_not_recognised",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2795",
+  "text": "does it cost to exchange currencies?",
+  "options": [
+   "exchange_rate",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-146",
+  "text": "The exchange rate given to me wasn't correct, after i purchased an item",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-679",
+  "text": "I made a transaction this morning and would like to revert it.",
+  "options": [
+   "reverted_card_payment",
+   "cancel_transfer",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund",
+   "reverted_card_payment"
+  ],
+  "fits": [
+   "cancel_transfer",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2145",
+  "text": "Which cash machines will allow me to change my PIN?",
+  "options": [
+   "atm_support",
+   "change_pin"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support",
+   "change_pin"
+  ]
+ },
+ {
+  "id": "banking77-test-2190",
+  "text": "I want to transfer money to a beneficiery. Why can't I?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1165",
+  "text": "Can I use my account without verifying my identity?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2720",
+  "text": "My app shows some cash I didn't get.",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "wrong_amount_of_cash_received"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised",
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-0",
+  "text": "How do I locate my card?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "card_delivery_estimate",
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_arrival",
+   "lost_or_stolen_card"
+  ]
+ },
+ {
+  "id": "banking77-test-281",
+  "text": "my card was not in the mail again can you advise?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-2287",
+  "text": "how come my transfer didn't work",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2310",
+  "text": "Says my transfer can't be completed?",
+  "options": [
+   "declined_transfer",
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "declined_transfer",
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-333",
+  "text": "where is theft-top option?",
+  "options": [
+   "lost_or_stolen_card",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2007",
+  "text": "What is the source of my available funds?",
+  "options": [
+   "verify_source_of_funds",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "verify_source_of_funds"
+  ]
+ },
+ {
+  "id": "banking77-test-1509",
+  "text": "I am concerned about the security in my account and would like to make a dispute.",
+  "options": [
+   "compromised_card",
+   "direct_debit_payment_not_recognised"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-803",
+  "text": "Why do I get charged additional fees on some payments, but not others?",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_charge",
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2589",
+  "text": "The rate of exchange isn't right for my cash withdrawal.",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-943",
+  "text": "Can I get a copy of the card by email?",
+  "options": [
+   "getting_virtual_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1584",
+  "text": "why couldn't I get cash in the ATM?",
+  "options": [
+   "declined_cash_withdrawal",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1688",
+  "text": "Please stop my purchase.",
+  "options": [
+   "cancel_transfer",
+   "request_refund"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "cancel_transfer",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-3049",
+  "text": "how do i get a card if i am in the usa",
+  "options": [
+   "country_support",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "country_support",
+   "get_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1158",
+  "text": "Why do you require so many details about my identity?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-559",
+  "text": "Are contactless payments enabled on my new card?",
+  "options": [
+   "card_acceptance",
+   "contactless_not_working"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1163",
+  "text": "What is the need to verify my identity?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2083",
+  "text": "Hello, My money went through for my purchase but now I got contacted from the seller noting that they didn't receive it. Then the money was returned to my account and I'm not sure why this occurred. So if you can resolve this issue please.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1",
+  "text": "I still have not received my new card, I ordered over a week ago.",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1718",
+  "text": "Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?",
+  "options": [
+   "declined_transfer",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1172",
+  "text": "What is the purpose for the identity check",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2544",
+  "text": "My transaction was just declined when I was using my disposable virtual card. What can I do?",
+  "options": [
+   "declined_card_payment",
+   "virtual_card_not_working"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-1197",
+  "text": "Why did I need to verfiy my identity?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1017",
+  "text": "I went to top up and it is no longer there.  Was it sent back?",
+  "options": [
+   "top_up_reverted",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_reverted"
+  ]
+ },
+ {
+  "id": "banking77-test-1078",
+  "text": "I have a strange payment in my statement",
+  "options": [
+   "extra_charge_on_statement",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2317",
+  "text": "I'm out of money, can I add money with my bank?",
+  "options": [
+   "transfer_into_account",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1193",
+  "text": "Can I use my account if the identity verification is not complete?",
+  "options": [
+   "why_verify_identity",
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1229",
+  "text": "Why am I not able to verify my id?",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2923",
+  "text": "how long and how much does it cost for new card",
+  "options": [
+   "card_delivery_estimate",
+   "card_about_to_expire"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1716",
+  "text": "I need to cancel a purchase I made.",
+  "options": [
+   "cancel_transfer",
+   "request_refund"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1705",
+  "text": "I am not Happy with this product can i get a refund?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2587",
+  "text": "I expected a higher exchange rate when I withdrew money. Can you tell me current exchange rates?",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2425",
+  "text": "Can i have a card to my daughter?",
+  "options": [
+   "getting_spare_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "getting_spare_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2575",
+  "text": "Can I make a withdraw if I am out of country from with out any fees at an ATM?",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support"
+  ]
+ },
+ {
+  "id": "banking77-test-2506",
+  "text": "Where can I receive my card?",
+  "options": [
+   "order_physical_card",
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-131",
+  "text": "The rate of exchange for my card payment is incorrect",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-219",
+  "text": "Hey, my card was declined at an ATM in the city centre theatre. My account says the transaction is pending, though. I didn't get the money, though, so what does that mean?",
+  "options": [
+   "declined_cash_withdrawal",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "declined_cash_withdrawal"
+  ],
+  "fits": [
+   "declined_cash_withdrawal",
+   "pending_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1201",
+  "text": "I am having trouble verifying my identity.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1326",
+  "text": "Use credit card to transfer money",
+  "options": [
+   "topping_up_by_card",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "topping_up_by_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1619",
+  "text": "How long do card transactions take to clear?",
+  "options": [
+   "pending_card_payment",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2176",
+  "text": "How come I'm not allowed to transfer funds right now? I just keep getting an error message.",
+  "options": [
+   "beneficiary_not_allowed",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_transfer"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1592",
+  "text": "Why could I not choose cash at the ATM?",
+  "options": [
+   "atm_support",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support",
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2487",
+  "text": "Do you ship cards to where I live?",
+  "options": [
+   "card_delivery_estimate",
+   "country_support",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "card_delivery_estimate",
+   "country_support"
+  ],
+  "fits": [
+   "country_support"
+  ]
+ },
+ {
+  "id": "banking77-test-2069",
+  "text": "How long is it going to take for my funds to show in my account?",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1189",
+  "text": "what is the identity check?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-237",
+  "text": "how long does it take to post atm with drawl",
+  "options": [
+   "atm_support",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "pending_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2781",
+  "text": "how much you charge for exhcange",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1733",
+  "text": "Why was I unable to do a transfer?",
+  "options": [
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2565",
+  "text": "A wrong exchange rate was applied to a transaction made abroad.",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "card_payment_wrong_exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2626",
+  "text": "How do disposable cards work?",
+  "options": [
+   "get_disposable_virtual_card",
+   "disposable_card_limits"
+  ],
+  "alternatives": [
+   "disposable_card_limits"
+  ],
+  "fits": [
+   "get_disposable_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-781",
+  "text": "Where is the money that I asked for? I asked for more than I got!",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-2194",
+  "text": "i tried to make a transfer to a beneficiary and it didn't go through",
+  "options": [
+   "declined_transfer",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "declined_transfer"
+  ],
+  "fits": [
+   "beneficiary_not_allowed",
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2464",
+  "text": "how come i can't find anywhere to load using cash",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "top_up_by_cash_or_cheque"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "top_up_by_cash_or_cheque"
+  ]
+ },
+ {
+  "id": "banking77-test-2076",
+  "text": "I think my card payment has been stopped",
+  "options": [
+   "reverted_card_payment",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2205",
+  "text": "What is the maximum I can transfer before I incur fees?",
+  "options": [
+   "top_up_limits",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-41",
+  "text": "I would like to reactivate my card.",
+  "options": [
+   "activate_my_card",
+   "card_linking"
+  ],
+  "alternatives": [
+   "activate_my_card"
+  ],
+  "fits": [
+   "activate_my_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2238",
+  "text": "Can I receive my salary in a currency other than what it is deposited in?",
+  "options": [
+   "exchange_rate",
+   "receiving_money",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "exchange_rate",
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-1246",
+  "text": "I don't know where to look to find my PIN.",
+  "options": [
+   "get_physical_card",
+   "change_pin",
+   "passcode_forgotten"
+  ],
+  "alternatives": [
+   "change_pin",
+   "passcode_forgotten"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1970",
+  "text": "I noticed after looking over my transactions that I have been charged twice from an earlier restaurant visit this week. Is it possible that one of these can be removed so I get the money back for the one that is not accurate?",
+  "options": [
+   "transaction_charged_twice",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund",
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-1265",
+  "text": "So what about the card PIN?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-919",
+  "text": "How do you get a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-265",
+  "text": "What currencies are used in your exchange?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-276",
+  "text": "How do I accept exchanges to EU?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1198",
+  "text": "I cannot verify my identity",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1276",
+  "text": "What is my card's PIN?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1863",
+  "text": "Someone transferred money to me and it doesn't show",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-1764",
+  "text": "How long does it take for a refund?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-431",
+  "text": "Can I exchange between GBP and USD on the app?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-2559",
+  "text": "Can you look to make sure the exchange rate is correct",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1318",
+  "text": "How can I top up my account with a card?",
+  "options": [
+   "topping_up_by_card",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": [
+   "topping_up_by_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2590",
+  "text": "I took out cash abroad and the exchange rate isn't correct.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2259",
+  "text": "I received my salary in GBP. How do I change this to my currency?",
+  "options": [
+   "exchange_rate",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-188",
+  "text": "What is this \u20ac1 fee in my statement?",
+  "options": [
+   "exchange_charge",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "exchange_charge"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-427",
+  "text": "What currency's can i exchange for?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1700",
+  "text": "I would appreciate it if I could get an item refunded",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2707",
+  "text": "My transfer is pending.",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-154",
+  "text": "Why was the exchange rate incorrect for an item I recently bought?",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-406",
+  "text": "How are currencies exchanged?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1576",
+  "text": "Why did the ATM machine fail to give me a cash withdrawal?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1094",
+  "text": "Can you freeze my account?  I just saw there are transactions on my account that I don't recognize.  How can I fix this?",
+  "options": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2419",
+  "text": "I was looking to buy another card today.",
+  "options": [
+   "get_physical_card",
+   "getting_spare_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "getting_spare_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2334",
+  "text": "How do I top up my card?",
+  "options": [
+   "transfer_into_account",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-321",
+  "text": "Is there a limit when using auto top-up?",
+  "options": [
+   "top_up_limits",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up",
+   "top_up_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-809",
+  "text": "Why did I have to pay extra because I paid with card?",
+  "options": [
+   "extra_charge_on_statement",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-25",
+  "text": "What is the tracking number for my card that was mailed?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-426",
+  "text": "Where do I go to change GBP?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1930",
+  "text": "My ATM got stuck and I'm not sure what to do.",
+  "options": [
+   "atm_support",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support",
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2286",
+  "text": "I could not get my transfer to happen correctly and was wondering why?",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1248",
+  "text": "Where in the app can I find my PIN?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-883",
+  "text": "What kind of currencies can I use to add money?",
+  "options": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-1004",
+  "text": "The app wouldn't accept my top up.",
+  "options": [
+   "top_up_reverted",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1818",
+  "text": "My card payment did not work.",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-761",
+  "text": "How come the ATM gave me less cash than what I asked for?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "wrong_amount_of_cash_received"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-625",
+  "text": "Do you do SWIFT transfers?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-797",
+  "text": "did not receive correct cash upon withdrawal",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-1591",
+  "text": "Oh my goodness, my card has been declined twice at ATM! I tried two different ATM, but each one declined my card! Can you tell me what's going on with my account?",
+  "options": [
+   "declined_cash_withdrawal",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1565",
+  "text": "I want to know why I have been unable to withdrawn funds.",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2761",
+  "text": "My work sends me all over the world, can I get a discount for all the money I have to exchange?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1208",
+  "text": "The app failed to verify my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-832",
+  "text": "Why do you charge for payments? Why aren't your charges clearly laid out in the agreement?",
+  "options": [
+   "exchange_charge",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "exchange_charge"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-759",
+  "text": "I don't know if this is an issue with the ATM or my account, but I just tried withdrawing 30 pounds from the ATM I'm at now and it only gave me 10. Is this a glitch or what exactly is going on?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "wrong_amount_of_cash_received"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-1052",
+  "text": "I have paid money into my account but it doesn't show.",
+  "options": [
+   "balance_not_updated_after_cheque_or_cash_deposit",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer",
+   "balance_not_updated_after_cheque_or_cash_deposit"
+  ]
+ },
+ {
+  "id": "banking77-test-1176",
+  "text": "May I use my account now, even though the identity verification has not gone through yet?",
+  "options": [
+   "unable_to_verify_identity",
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-37",
+  "text": "Is there tracking info available?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-2292",
+  "text": "My transfer will not go through.",
+  "options": [
+   "declined_transfer",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "declined_transfer"
+  ],
+  "fits": [
+   "declined_transfer",
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-638",
+  "text": "can i do a transfer with swift",
+  "options": [
+   "transfer_into_account",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1862",
+  "text": "I would like to know why my payment is still pending, can you help?",
+  "options": [
+   "pending_transfer",
+   "pending_card_payment"
+  ],
+  "alternatives": [
+   "pending_card_payment"
+  ],
+  "fits": [
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2232",
+  "text": "I was charged for something I didn't expect",
+  "options": [
+   "transfer_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-31",
+  "text": "I was expecting my new card and am wondering why I haven't received it yet?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1015",
+  "text": "I believed crypto top up with something you offered. This does not seem to be working. The money has been removed from my account though so what's going on?",
+  "options": [
+   "top_up_failed",
+   "top_up_reverted"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-45",
+  "text": "I received my new card, but I don't see it in the app anywhere.  What do I do?",
+  "options": [
+   "card_arrival",
+   "card_linking"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_linking"
+  ]
+ },
+ {
+  "id": "banking77-test-2606",
+  "text": "Can you explain the disposable cards to me?",
+  "options": [
+   "disposable_card_limits",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "disposable_card_limits"
+  ],
+  "fits": [
+   "get_disposable_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2933",
+  "text": "My card is about to expire. How much does it cost to order a new one and how fast will I get it?",
+  "options": [
+   "card_about_to_expire",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_about_to_expire"
+  ]
+ },
+ {
+  "id": "banking77-test-1810",
+  "text": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+  "options": [
+   "declined_card_payment",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1257",
+  "text": "what is the process for setting up a pin",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "change_pin"
+  ]
+ },
+ {
+  "id": "banking77-test-664",
+  "text": "Hi I'm a new customer and tried topping up for the first time today, seems it's not working, the thing shows up as pending since half an hour already! Please fix it!",
+  "options": [
+   "pending_top_up",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "pending_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1611",
+  "text": "I am waiting for a payment to go through.",
+  "options": [
+   "pending_card_payment",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_card_payment",
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1181",
+  "text": "Do I really need to verify my identity?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2097",
+  "text": "what happens to the funds if a merchant refuses the payment",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2080",
+  "text": "Why was my payment cancelled?",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1236",
+  "text": "Why can't I verify my id?",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1373",
+  "text": "What is the maximum number of transactions I can make with one card?",
+  "options": [
+   "top_up_limits",
+   "disposable_card_limits"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2712",
+  "text": "I need to know the time frame that is typical for a transfer from a UK account. I just made a transfer and it doesn't appear. I want to make sure everything is okay.",
+  "options": [
+   "transfer_timing",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-260",
+  "text": "What options do I have for holding currencies?",
+  "options": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2499",
+  "text": "can I have a non virtual card?",
+  "options": [
+   "order_physical_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2098",
+  "text": "I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",
+  "options": [
+   "reverted_card_payment",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-2260",
+  "text": "How can my friend transfer money to me?",
+  "options": [
+   "transfer_into_account",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "receiving_money",
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-304",
+  "text": "When will the card arrive?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-2789",
+  "text": "Is there a discount for frequently exchanging currencies?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2188",
+  "text": "Why couldn't I do a transfer to a beneficiary?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-404",
+  "text": "Will this app exchange currencies?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-619",
+  "text": "What are the charges for receiving money?",
+  "options": [
+   "receiving_money",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-2579",
+  "text": "I need the right foreign money, at the right rate, at ATMs, when I go abroad.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1207",
+  "text": "Help my verify my id.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1679",
+  "text": "Get an item refund",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-612",
+  "text": "Will there be any charges for money received?",
+  "options": [
+   "receiving_money",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-1923",
+  "text": "I think the atm ate my card.",
+  "options": [
+   "lost_or_stolen_card",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-429",
+  "text": "Can this app help me exchange currencies?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-871",
+  "text": "When will my funds transfer?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-519",
+  "text": "How do I get my PIN unlocked?",
+  "options": [
+   "pin_blocked",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "pin_blocked"
+  ]
+ },
+ {
+  "id": "banking77-test-2242",
+  "text": "Do I need to choose GBP to get my salary deposited properly?",
+  "options": [
+   "fiat_currency_support",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-1220",
+  "text": "I am having difficulties to verify my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-462",
+  "text": "How can I freeze a stolen card?",
+  "options": [
+   "lost_or_stolen_card",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "lost_or_stolen_card"
+  ]
+ },
+ {
+  "id": "banking77-test-15",
+  "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1868",
+  "text": "For how long will my transfer be pending?",
+  "options": [
+   "transfer_timing",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_transfer",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1955",
+  "text": "What happens if my card is stuck in the ATM?",
+  "options": [
+   "card_swallowed",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2947",
+  "text": "How can I get a new card ASAP to replace an old, soon to expire one?",
+  "options": [
+   "card_about_to_expire",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_about_to_expire"
+  ]
+ },
+ {
+  "id": "banking77-test-1645",
+  "text": "Can I used my card even if my phone has been stolen?",
+  "options": [
+   "lost_or_stolen_card",
+   "lost_or_stolen_phone"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "lost_or_stolen_phone"
+  ]
+ },
+ {
+  "id": "banking77-test-2478",
+  "text": "What do you charge for physical cards?",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1226",
+  "text": "I am experiencing difficulty providing my identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2258",
+  "text": "Is it possible to deposit money in GBP?",
+  "options": [
+   "fiat_currency_support",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1338",
+  "text": "Is there a way to transfer funds directly from my card?",
+  "options": [
+   "topping_up_by_card",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "topping_up_by_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2482",
+  "text": "Send me a physical card",
+  "options": [
+   "order_physical_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2162",
+  "text": "How do I do a successful transfer to an account?",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1175",
+  "text": "How come you need to know my identity?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1167",
+  "text": "Do I have to do an identity check?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2752",
+  "text": "There is a problem with my card. Somebody has removed money from my account in a town I haven't been to. Can you please freeze my account immediately?",
+  "options": [
+   "compromised_card",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-787",
+  "text": "The ATM gave me less cash than I requested",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-696",
+  "text": "Is there a way to revert my transaction from this morning?",
+  "options": [
+   "reverted_card_payment",
+   "cancel_transfer",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund",
+   "reverted_card_payment"
+  ],
+  "fits": [
+   "cancel_transfer",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2252",
+  "text": "What are the ways for others to transfer me money?",
+  "options": [
+   "receiving_money",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "receiving_money",
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-2099",
+  "text": "Why was my card payment cancelled?",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-250",
+  "text": "Where can I exchange my money for EUR?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1260",
+  "text": "Why isn't my PIN available yet?",
+  "options": [
+   "get_physical_card",
+   "pin_blocked"
+  ],
+  "alternatives": [
+   "pin_blocked"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-808",
+  "text": "Why was I charged an extra fee when paying with my card?",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-952",
+  "text": "I would like a virtual card- where can I purchase one?",
+  "options": [
+   "getting_virtual_card",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-663",
+  "text": "Your top-up function isn't working, it still says pending even though I know my card works.",
+  "options": [
+   "top_up_failed",
+   "pending_top_up"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "pending_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-120",
+  "text": "I purchased something in a foreign currency but the rate applied is wrong",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1835",
+  "text": "How do you fix  my card payment?",
+  "options": [
+   "declined_card_payment",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-891",
+  "text": "Will you accept my other card?",
+  "options": [
+   "supported_cards_and_currencies",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-1482",
+  "text": "im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please.",
+  "options": [
+   "refund_not_showing_up",
+   "direct_debit_payment_not_recognised",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2442",
+  "text": "Need to deposit a cheque into my account",
+  "options": [
+   "top_up_by_cash_or_cheque",
+   "balance_not_updated_after_cheque_or_cash_deposit"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_cheque_or_cash_deposit"
+  ],
+  "fits": [
+   "top_up_by_cash_or_cheque"
+  ]
+ },
+ {
+  "id": "banking77-test-1335",
+  "text": "I did a top-up, but I'm not seeing it in my wallet yet.",
+  "options": [
+   "pending_top_up",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "pending_top_up"
+  ],
+  "fits": [
+   "pending_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1523",
+  "text": "Something is wrong with my password.",
+  "options": [
+   "passcode_forgotten",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-29",
+  "text": "i want to track the card you sent",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1725",
+  "text": "My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.",
+  "options": [
+   "declined_transfer",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2498",
+  "text": "Can I get a physical card through this app?",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1242",
+  "text": "I cannot seem to find my PIN. Where is it?",
+  "options": [
+   "get_physical_card",
+   "passcode_forgotten",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin",
+   "passcode_forgotten"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-643",
+  "text": "Is there a reason my top up hasn't gone through",
+  "options": [
+   "pending_top_up",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "pending_top_up",
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-811",
+  "text": "im not sure what this charge is for",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2799",
+  "text": "Any hidden fees associated with the international card if money is added?",
+  "options": [
+   "exchange_charge",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "exchange_charge"
+  ],
+  "fits": [
+   "top_up_by_card_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1200",
+  "text": "Why doesn't the app believe I am who I say I am?",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1110",
+  "text": "Somebody used my card to make a purchase",
+  "options": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1111",
+  "text": "There's a recent charge on my card that I know I didn't make because I've never seen the name before. Can we investigate this?",
+  "options": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "card_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-2492",
+  "text": "Where are cards delivered to?",
+  "options": [
+   "order_physical_card",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-874",
+  "text": "How long until my friend receives my transaction?",
+  "options": [
+   "transfer_timing",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-520",
+  "text": "Where can I view my PIN?",
+  "options": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1323",
+  "text": "Can friends add to my account",
+  "options": [
+   "beneficiary_not_allowed",
+   "receiving_money",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "beneficiary_not_allowed",
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-1950",
+  "text": "What should I do with my atm that got stuck?",
+  "options": [
+   "card_swallowed",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support",
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1336",
+  "text": "i know i entered the right info, but my top up isn't in my balance",
+  "options": [
+   "topping_up_by_card",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-129",
+  "text": "My exchange went wrong. I swapped Russian Ruble for UK pounds and was charged too much.",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1976",
+  "text": "Hello. I checked my transactions and saw I was double charged on my card for a restaurant visit. I would like to get my money back.",
+  "options": [
+   "transaction_charged_twice",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund",
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-197",
+  "text": "What is the \u20ac1 fee for?",
+  "options": [
+   "exchange_charge",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "exchange_charge"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2320",
+  "text": "I don't understand the money transfer process.",
+  "options": [
+   "transfer_timing",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1702",
+  "text": "I don't want the item, I bought it on accident, can I get a refund?",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2229",
+  "text": "What extra charges are there?",
+  "options": [
+   "transfer_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2096",
+  "text": "I was contacted by a seller with a message that they never received my money. I am 100% sure it was taken from my account so I definitely need this sorted out soon.",
+  "options": [
+   "reverted_card_payment",
+   "request_refund",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "request_refund",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-2633",
+  "text": "how many transactions can i make with a disposable card",
+  "options": [
+   "get_disposable_virtual_card",
+   "disposable_card_limits"
+  ],
+  "alternatives": [
+   "disposable_card_limits"
+  ],
+  "fits": [
+   "disposable_card_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-1698",
+  "text": "Can you cancel my purchase?",
+  "options": [
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2489",
+  "text": "I need to get an actual card so that I can use it for in person transactions. How would I do this?",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1160",
+  "text": "do I need to verify my identity every time I log into my account?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-703",
+  "text": "I made a mistake with a transaction!",
+  "options": [
+   "transaction_charged_twice",
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "request_refund",
+   "transaction_charged_twice"
+  ],
+  "fits": [
+   "cancel_transfer",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2709",
+  "text": "Where is my transfer from [country]?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient",
+   "transfer_timing"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2561",
+  "text": "Hello. I'm on holiday and didn't bring any cash with me. I need to withdrawal my home currency from one of your machines. Do you have any that will do this and is there a charge?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "cash_withdrawal_charge"
+  ],
+  "alternatives": [
+   "cash_withdrawal_charge",
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2309",
+  "text": "help me with my transfer",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1933",
+  "text": "My card was confiscated by an ATM. How do I get my card back?",
+  "options": [
+   "card_swallowed",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2667",
+  "text": "I'm not sure why my top up request was denied",
+  "options": [
+   "top_up_failed",
+   "top_up_reverted"
+  ],
+  "alternatives": [
+   "top_up_reverted"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1859",
+  "text": "When will my transfer go through?",
+  "options": [
+   "transfer_timing",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_transfer",
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-2583",
+  "text": "I withdrew some cash out of the ATM over the holiday. It seems that I was charged some outrageous fees. I would not have done that had I been aware of these outrageous charges!",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "cash_withdrawal_charge"
+  ],
+  "alternatives": [
+   "cash_withdrawal_charge"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-901",
+  "text": "I want to add money but don't know what currencies you accept, can you tell me?",
+  "options": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2172",
+  "text": "I have tried transferring money numerous times.  All I keep getting is an error message.  Can you tell me what is going on and how this van be fixed?",
+  "options": [
+   "beneficiary_not_allowed",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "failed_transfer"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1577",
+  "text": "My ATM transaction was unsuccessful.",
+  "options": [
+   "declined_cash_withdrawal",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-158",
+  "text": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1559",
+  "text": "This is very frustrating. I can't get my card to work on any ATM I try and I've tried 3 of them so far. What's going on? Can you please fix this issue immediately?",
+  "options": [
+   "card_not_working",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_not_working",
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-601",
+  "text": "I need to make a transfer, what will the fee be?",
+  "options": [
+   "transfer_fee_charged",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2288",
+  "text": "I transferred my funds, why did it not go through?",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2477",
+  "text": "I want a card. What is the procedure?",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2553",
+  "text": "I was trying to use my virtual card at a merchant and it was rejected. How can I fix this?",
+  "options": [
+   "card_not_working",
+   "virtual_card_not_working",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "card_not_working",
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-2578",
+  "text": "There was an error in exchange rate for my cash withdrawal",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1681",
+  "text": "I need to do a refund",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1949",
+  "text": "I was taking out funds and was unable to regain my card.",
+  "options": [
+   "lost_or_stolen_card",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-597",
+  "text": "How can I find out where my contactless works?",
+  "options": [
+   "card_acceptance",
+   "contactless_not_working"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance"
+  ]
+ },
+ {
+  "id": "banking77-test-1230",
+  "text": "It doesn't let me verify my identity.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2012",
+  "text": "I need my funds verified.",
+  "options": [
+   "verify_source_of_funds",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_source_of_funds"
+  ]
+ },
+ {
+  "id": "banking77-test-2171",
+  "text": "Can I transfer money to a beneficiery?",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1205",
+  "text": "I'm having trouble verifying my ID.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-940",
+  "text": "I want one of those virtual cards!",
+  "options": [
+   "getting_virtual_card",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-551",
+  "text": "How do I reset my PIN?",
+  "options": [
+   "pin_blocked",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "change_pin"
+  ]
+ },
+ {
+  "id": "banking77-test-1483",
+  "text": "someone stole my money",
+  "options": [
+   "lost_or_stolen_card",
+   "direct_debit_payment_not_recognised"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2757",
+  "text": "whats your exchange rate",
+  "options": [
+   "exchange_rate",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1224",
+  "text": "I tried verifying my ID, but it won't let me.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1751",
+  "text": "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?",
+  "options": [
+   "declined_transfer",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1295",
+  "text": "What are the available cards?",
+  "options": [
+   "visa_or_mastercard",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-774",
+  "text": "My cash withdrawal was partly declined",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "declined_cash_withdrawal"
+  ],
+  "fits": [
+   "declined_cash_withdrawal",
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-939",
+  "text": "I want a virtual card!",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-807",
+  "text": "I would appreciate that someone let me know when there is an extra charge for payments. I was checking the app earlier and saying a charge on one of my payments that was additional that no one made me aware of before.",
+  "options": [
+   "extra_charge_on_statement",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-1341",
+  "text": "Help me transfer money to my credit card.",
+  "options": [
+   "topping_up_by_card",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1710",
+  "text": "I bought this item and was charged the wrong amount can I get a refund?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2773",
+  "text": "Do you offer a discount on multiple currency exchanges?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1084",
+  "text": "What should I do if I see a payment I didn't make?",
+  "options": [
+   "request_refund",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "card_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-2313",
+  "text": "I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-700",
+  "text": "I made a mistake when I did a transfer so now what can I do to fix that?",
+  "options": [
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2750",
+  "text": "Someone has stolen my card. Even though I have my card with me, someone just made a 500\u00a3 cash withdrawal. Please help as soon as possible.",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-1787",
+  "text": "I did what you told me earlier and contacted the seller for a refund directly, but nothing is happening! It's been a week and I still haven't got anything. Please just give me back my money",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up",
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-227",
+  "text": "Why am I unable to take money from my card but the statement says the transaction is still pending?",
+  "options": [
+   "pending_card_payment",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "pending_card_payment"
+  ],
+  "fits": [
+   "pending_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1513",
+  "text": "Someone has taken my money and I don't know who",
+  "options": [
+   "lost_or_stolen_card",
+   "direct_debit_payment_not_recognised"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-137",
+  "text": "Why is your exchange rate for my card payment wrong",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2090",
+  "text": "why did the app refuse to make an approved payment",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1820",
+  "text": "My card was not accepted.",
+  "options": [
+   "declined_card_payment",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance",
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-632",
+  "text": "Is a SWIFT transfer okay?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-428",
+  "text": "What currencies will this app exchange?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-2307",
+  "text": "My transfer did not seem to work.",
+  "options": [
+   "failed_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1542",
+  "text": "I forgot my password",
+  "options": [
+   "passcode_forgotten",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-1294",
+  "text": "Am I allowed to use any card to make a payment?",
+  "options": [
+   "visa_or_mastercard",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance"
+  ]
+ },
+ {
+  "id": "banking77-test-620",
+  "text": "What is the fee to receive money?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money",
+   "top_up_by_bank_transfer_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2237",
+  "text": "How can I get paid in a different currency?",
+  "options": [
+   "exchange_rate",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-2722",
+  "text": "There is a suspicious cash withdraw on the account.",
+  "options": [
+   "compromised_card",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-1736",
+  "text": "When I try and to buy something using my card it keeps getting declined.",
+  "options": [
+   "declined_card_payment",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1848",
+  "text": "How long can an EU transfer take?",
+  "options": [
+   "pending_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-2777",
+  "text": "I was wondering if there were any discounts offered for frequent currency exchanges?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-268",
+  "text": "I want to make a currency exchange to EU.",
+  "options": [
+   "exchange_via_app",
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-599",
+  "text": "how much do you charge to accept transfers",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2700",
+  "text": "Why isn't the transfer on my account showing up?",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-18",
+  "text": "Where is my new card? I have been waiting a week!",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1839",
+  "text": "Why is my transfer not done yet?",
+  "options": [
+   "transfer_timing",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1752",
+  "text": "I tried to buy something online yesterday but it wouldn't stop saying declined. Tried again today but same thing happened. What's Broken?",
+  "options": [
+   "declined_card_payment",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2164",
+  "text": "Hey I want to buy some crypto but the app doesn't allow me to! What's the issue, I really want to exchange this",
+  "options": [
+   "beneficiary_not_allowed",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_via_app"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-21",
+  "text": "Status of the card I ordered.",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-2612",
+  "text": "Can you explain disposable cards?",
+  "options": [
+   "get_disposable_virtual_card",
+   "disposable_card_limits"
+  ],
+  "alternatives": [
+   "disposable_card_limits"
+  ],
+  "fits": [
+   "get_disposable_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1195",
+  "text": "Do I have to verify my identity?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-135",
+  "text": "I bought something overseas and the wrong exchange rate is on my statement.",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2348",
+  "text": "I would like use the bank transfer, but I don't understand the process, can you please explain, topping up?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1347",
+  "text": "Can I transfer money to my credit card?",
+  "options": [
+   "transfer_into_account",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1594",
+  "text": "Is there a reason that the ATM declined my transaction?",
+  "options": [
+   "declined_cash_withdrawal",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1814",
+  "text": "Do you know why my card payment did not work?",
+  "options": [
+   "declined_card_payment",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-132",
+  "text": "The rate for a currency exchange was wrong when I bought something.",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-609",
+  "text": "Do I have to pay any fees in order to receive money?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "receiving_money"
+  ],
+  "fits": [
+   "receiving_money",
+   "top_up_by_bank_transfer_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1325",
+  "text": "Why can't I see my topup in my wallet anymore?",
+  "options": [
+   "topping_up_by_card",
+   "top_up_reverted"
+  ],
+  "alternatives": [
+   "top_up_reverted"
+  ],
+  "fits": [
+   "top_up_reverted"
+  ]
+ },
+ {
+  "id": "banking77-test-337",
+  "text": "Why are there limits on auto top-up?",
+  "options": [
+   "top_up_limits",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up",
+   "top_up_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-2585",
+  "text": "Can you explain your exchange rate policy? I don't think I received the correct amount of cash in my ATM transaction.",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2654",
+  "text": "I need to know why my credit card was declined for top up? What is the deal here and why did it not go through?",
+  "options": [
+   "top_up_failed",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-10",
+  "text": "How do I track my card?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-424",
+  "text": "How do I go through the process of currency exchange?",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-127",
+  "text": "The rate applied to my foreign purchase was incorrect",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-765",
+  "text": "I'm at an ATM and withdrew 30 pounds and was only given 10. What should I do?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "wrong_amount_of_cash_received"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-2324",
+  "text": "Can I add funds to the card directly from my bank account?",
+  "options": [
+   "transfer_into_account",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-2486",
+  "text": "Do you charge for physical cards",
+  "options": [
+   "order_physical_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-921",
+  "text": "Is there an option to have a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2576",
+  "text": "I took out a foreign currency and the exchange rate is wrong.",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1568",
+  "text": "Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.",
+  "options": [
+   "declined_cash_withdrawal",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2301",
+  "text": "What is stopping my money from transferring?",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2114",
+  "text": "If my card payment is cancelled, what should I do?",
+  "options": [
+   "cancel_transfer",
+   "reverted_card_payment",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "cancel_transfer",
+   "declined_card_payment"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-799",
+  "text": "I payed with a card and was charged an extra fee",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-133",
+  "text": "Why is the exchange rate wrong when I purchase something abroad?",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-841",
+  "text": "I am still waiting for a transaction to be completed",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-628",
+  "text": "is there a fee for a transfer? if so how much will it be?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-828",
+  "text": "Someone needs to make me aware when there are extra charges for payments. I happened to be looking at the app earlier and noticed a charge associated to a payment that was extra that no one made me aware of before at all.",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-2541",
+  "text": "My disposable card seems not to be working am I doing something wrong?",
+  "options": [
+   "virtual_card_not_working",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-1178",
+  "text": "Why am I required to do an identity check?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1602",
+  "text": "Why has my payment not gone through?",
+  "options": [
+   "declined_card_payment",
+   "pending_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-827",
+  "text": "For the first time I got a fee on my account. How do I know when you charge these fees?",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-1808",
+  "text": "My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?",
+  "options": [
+   "card_not_working",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_not_working",
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2848",
+  "text": "WHAT CAN I DO AFTER THE CARD MISSING",
+  "options": [
+   "lost_or_stolen_card",
+   "activate_my_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "lost_or_stolen_card"
+  ]
+ },
+ {
+  "id": "banking77-test-932",
+  "text": "Is it possible for me to get a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2347",
+  "text": "How does a transfer work?",
+  "options": [
+   "transfer_timing",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-2507",
+  "text": "Where do you deliver cards by mail?",
+  "options": [
+   "card_delivery_estimate",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-550",
+  "text": "Can I reactivate my PIN?",
+  "options": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "pin_blocked"
+  ]
+ },
+ {
+  "id": "banking77-test-1600",
+  "text": "How do i finalize a card payment",
+  "options": [
+   "card_payment_not_recognised",
+   "pending_card_payment"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2185",
+  "text": "I am trying to exchange crypto and it's not working. Tell me how to fix this.",
+  "options": [
+   "beneficiary_not_allowed",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_via_app"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-2291",
+  "text": "Why hasn't my transfer been made?",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer",
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2300",
+  "text": "My transfer appeared not to work.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-670",
+  "text": "It doesn't look like the top-up completed.",
+  "options": [
+   "top_up_failed",
+   "pending_top_up"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "pending_top_up",
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1586",
+  "text": "Why didn't the ATM give me my money?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "atm_support",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "atm_support",
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1215",
+  "text": "I cannot prove my own identity.",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1253",
+  "text": "And what about the Card's PIN?",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1633",
+  "text": "What does a pending transaction mean?",
+  "options": [
+   "pending_card_payment",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_card_payment",
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2501",
+  "text": "What are the fees to get a physical card?",
+  "options": [
+   "order_physical_card",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-934",
+  "text": "What are the steps to getting a virtual card?",
+  "options": [
+   "getting_virtual_card",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2884",
+  "text": "Why is there an extra charge for money that was withdrawn?",
+  "options": [
+   "cash_withdrawal_charge",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2772",
+  "text": "How much is a cross currency exchange, and can I check to see if I have any discounts available?",
+  "options": [
+   "exchange_rate",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1173",
+  "text": "I don't like that I have to fill out so much information about my identity.",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2210",
+  "text": "Hi,  Please help me, as i have transferred some amount but receiver did not get the same amount. He received a bit less. Due to this again i need to transfer the difference.   I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-1916",
+  "text": "What do I do if an ATM \"stole\" my card?",
+  "options": [
+   "lost_or_stolen_card",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2753",
+  "text": "There is an ATM withdrawl in the app I don't recognize.",
+  "options": [
+   "atm_support",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-1793",
+  "text": "I am waiting patiently for a week now for the seller to get back to me and there has been no response, could you please help me further with getting my money back.  Thank you.",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1083",
+  "text": "I did not make this card payment.",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "card_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-1192",
+  "text": "Do I need to verify my identity each time I wish to use my account?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-995",
+  "text": "Where am I able to use the card?",
+  "options": [
+   "card_acceptance",
+   "country_support"
+  ],
+  "alternatives": [
+   "country_support"
+  ],
+  "fits": [
+   "card_acceptance"
+  ]
+ },
+ {
+  "id": "banking77-test-345",
+  "text": "Can I space out how often money is transferred along my travels?",
+  "options": [
+   "transfer_timing",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "automatic_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1093",
+  "text": "There is a payment that is not mine.",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "card_payment_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-1231",
+  "text": "app doesnt think its me",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-770",
+  "text": "I did not get as much cash as I requested at the ATM.",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-1313",
+  "text": "What major card payments are accepted?",
+  "options": [
+   "card_acceptance",
+   "supported_cards_and_currencies",
+   "visa_or_mastercard"
+  ],
+  "alternatives": [
+   "card_acceptance",
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "card_acceptance",
+   "supported_cards_and_currencies",
+   "visa_or_mastercard"
+  ]
+ },
+ {
+  "id": "banking77-test-2087",
+  "text": "I'm not sure why my account has been refunded a payment for an item I've already received about 2 weeks ago. Can you please tell me what is going on?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1273",
+  "text": "What do I need to do for a PIN?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "change_pin"
+  ]
+ },
+ {
+  "id": "banking77-test-2157",
+  "text": "I've transferred money before without issue but now I am encountering an error stating that it isn't possible. Why is that?",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1385",
+  "text": "How many disposable virtual cards can I have?",
+  "options": [
+   "get_disposable_virtual_card",
+   "disposable_card_limits"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "disposable_card_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-66",
+  "text": "The app doesn't show the card I received.",
+  "options": [
+   "card_linking",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_linking"
+  ]
+ },
+ {
+  "id": "banking77-test-950",
+  "text": "Where can I go to get a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-844",
+  "text": "How long does it take for a transfer to get to a recipient?",
+  "options": [
+   "transfer_timing",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1522",
+  "text": "My password isn't being accepted and I need to reset it.",
+  "options": [
+   "passcode_forgotten",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-1695",
+  "text": "I am unhappy with my purchase, how do I cancel the order?",
+  "options": [
+   "cancel_transfer",
+   "request_refund"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-55",
+  "text": "Hello, I found the card I misplaced and I need to reactive it, how do I do that?",
+  "options": [
+   "activate_my_card",
+   "card_linking"
+  ],
+  "alternatives": [
+   "activate_my_card"
+  ],
+  "fits": [
+   "activate_my_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1946",
+  "text": "I was getting cash and can't get my card back.",
+  "options": [
+   "card_swallowed",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1575",
+  "text": "What are some reasons that would cause ATM machines to decline my card? It has happened to me multiple times!",
+  "options": [
+   "declined_cash_withdrawal",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1623",
+  "text": "I was double charged, and the second charge is showing as \"pending\". How long will it be before I get my money back once the second charge has been refunded?",
+  "options": [
+   "refund_not_showing_up",
+   "transaction_charged_twice",
+   "pending_card_payment"
+  ],
+  "alternatives": [
+   "refund_not_showing_up",
+   "transaction_charged_twice"
+  ],
+  "fits": [
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-2159",
+  "text": "I was unable to make a transfer to another account.",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1556",
+  "text": "What is the code I need to get into the app?",
+  "options": [
+   "activate_my_card",
+   "passcode_forgotten"
+  ],
+  "alternatives": [
+   "activate_my_card"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-1811",
+  "text": "Why doesn't the card payment work",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working",
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "card_not_working",
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1570",
+  "text": "I can't get money out of the ATM",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support",
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-437",
+  "text": "Can I exchange currencies with my account?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1544",
+  "text": "I have forgotten my password.",
+  "options": [
+   "change_pin",
+   "passcode_forgotten"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "passcode_forgotten"
+  ]
+ },
+ {
+  "id": "banking77-test-1331",
+  "text": "I am missing some funds from my account - I tried to transfer them using my credit card number, and it disappeared.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "topping_up_by_card",
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-2355",
+  "text": "Can I use a bank transfer to refill my account?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-1704",
+  "text": "I would like a refund on one of your products that has been sold to me",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-813",
+  "text": "When would my card be charged an extra fee for a transaction?",
+  "options": [
+   "card_payment_fee_charged",
+   "extra_charge_on_statement"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-1179",
+  "text": "Why am I being asked to have an identity check",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2249",
+  "text": "Do I need to establish I am paid in GBP before a transfer?",
+  "options": [
+   "verify_source_of_funds",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "verify_source_of_funds"
+  ],
+  "fits": [
+   "receiving_money",
+   "verify_source_of_funds"
+  ]
+ },
+ {
+  "id": "banking77-test-1225",
+  "text": "How do I show this stupid system that this is really my identity?",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1711",
+  "text": "I would like to cancel a payment. I purchased something several days ago and i still have not received it.",
+  "options": [
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1792",
+  "text": "I keep checking my bank statements but I don't see a refund that I've requested from a seller. Can you ensure that I receive the refund from the seller?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1050",
+  "text": "I made a deposit this morning but it is still pending?",
+  "options": [
+   "pending_top_up",
+   "balance_not_updated_after_cheque_or_cash_deposit"
+  ],
+  "alternatives": [
+   "pending_top_up"
+  ],
+  "fits": [
+   "balance_not_updated_after_cheque_or_cash_deposit",
+   "pending_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-407",
+  "text": "Can I exchange currencies with this app?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1734",
+  "text": "Trouble transferring transaction contact for help",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-2174",
+  "text": "Why wasn't I able to transfer to another account?",
+  "options": [
+   "beneficiary_not_allowed",
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed",
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-145",
+  "text": "The exchange rate seems off on this transaction",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2079",
+  "text": "My card payment was cancelled.",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-782",
+  "text": "I withdrew money but the full amount wasn't dispensed.",
+  "options": [
+   "wrong_amount_of_cash_received",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "wrong_amount_of_cash_received"
+  ]
+ },
+ {
+  "id": "banking77-test-2528",
+  "text": "Why was my virtual card declined when attempting to setup automatic billing?",
+  "options": [
+   "card_payment_not_recognised",
+   "virtual_card_not_working"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-192",
+  "text": "Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but \"Pending\", and that status has never changed during the last two days.",
+  "options": [
+   "extra_charge_on_statement",
+   "pending_card_payment"
+  ],
+  "alternatives": [
+   "pending_card_payment"
+  ],
+  "fits": [
+   "extra_charge_on_statement",
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2954",
+  "text": "My card is about to expire. How do I get a new one?",
+  "options": [
+   "card_arrival",
+   "card_about_to_expire"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_about_to_expire"
+  ]
+ },
+ {
+  "id": "banking77-test-1709",
+  "text": "I am chatting about an order from a long while back.  I never got it to this day and am deeply upset by this!  I want all of my money back!  I just can not accept paying for something I never got.",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-2496",
+  "text": "How much does it cost in fees to use your card?",
+  "options": [
+   "order_physical_card",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "card_payment_fee_charged"
+  ],
+  "fits": [
+   "card_payment_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-1170",
+  "text": "Why do you require all my identity details?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-5",
+  "text": "When will I get my card?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1187",
+  "text": "I do not wish to verify my identity.",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1392",
+  "text": "What can I use a virtual disposable card for?",
+  "options": [
+   "disposable_card_limits",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "disposable_card_limits",
+   "get_disposable_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-798",
+  "text": "Will declined funds I tried to withdraw be returned to me?",
+  "options": [
+   "declined_cash_withdrawal",
+   "wrong_amount_of_cash_received"
+  ],
+  "alternatives": [
+   "declined_cash_withdrawal"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1595",
+  "text": "The cash I tried to draw from the ATM was not approved.",
+  "options": [
+   "declined_cash_withdrawal",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2409",
+  "text": "I need to get some more physical cards.",
+  "options": [
+   "get_physical_card",
+   "getting_spare_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "getting_spare_card"
+  ]
+ },
+ {
+  "id": "banking77-test-334",
+  "text": "Are there limits on auto top-up?",
+  "options": [
+   "automatic_top_up",
+   "top_up_limits"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up",
+   "top_up_limits"
+  ]
+ },
+ {
+  "id": "banking77-test-357",
+  "text": "Is there a top-up feature, if there isn't a lot of money left?",
+  "options": [
+   "top_up_limits",
+   "automatic_top_up"
+  ],
+  "alternatives": [
+   "top_up_limits"
+  ],
+  "fits": [
+   "automatic_top_up"
+  ]
+ },
+ {
+  "id": "banking77-test-1089",
+  "text": "Has someone accessed my card there are payments I did not make that are showing up on the app.",
+  "options": [
+   "compromised_card",
+   "card_payment_not_recognised"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2571",
+  "text": "Will there be additional costs of I make a withdrawal from a local ATM of British pounds? I need some cash to feel comfortable on the journey home",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "cash_withdrawal_charge"
+  ],
+  "alternatives": [
+   "cash_withdrawal_charge"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2433",
+  "text": "My daughter needs a card. Can I give her one of mine that's linked to my account?",
+  "options": [
+   "card_linking",
+   "getting_spare_card"
+  ],
+  "alternatives": [
+   "card_linking"
+  ],
+  "fits": [
+   "getting_spare_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1748",
+  "text": "Double check your funds may be declined",
+  "options": [
+   "declined_card_payment",
+   "declined_transfer"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2744",
+  "text": "Can anyone help me, I lost my wallet and they've started withdrawing from my account.",
+  "options": [
+   "lost_or_stolen_card",
+   "cash_withdrawal_not_recognised"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised",
+   "lost_or_stolen_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2161",
+  "text": "Can you please help me with this exchange?  I am trying to get crypto and the app won't let me.",
+  "options": [
+   "exchange_via_app",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "exchange_via_app"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-261",
+  "text": "Do you happen to do exchanges of EUR?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-2484",
+  "text": "Can I request a physical card?",
+  "options": [
+   "get_physical_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1379",
+  "text": "How can I create many temporary cards daily?",
+  "options": [
+   "disposable_card_limits",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "disposable_card_limits",
+   "get_disposable_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2244",
+  "text": "Is it possible for me to get money out in a different currency?",
+  "options": [
+   "receiving_money",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2181",
+  "text": "My transfer to beneficiary didn't go through",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-141",
+  "text": "When I made a purchase last Saturday, I was charged extra. Did I receive the right exchange rate?",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-422",
+  "text": "I was wondering whether exchanging currencies can be done on this app.",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1677",
+  "text": "Hello- It is urgent I get a refund on this product. The merchant has not been helpful, what can I do now to get this resolved ASAP?",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1177",
+  "text": "Do I need to verify my identity to use my account?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1571",
+  "text": "The ATM is declining my card. I tried at two different ATMs. Can you tell me if there's anything wrong with my account?",
+  "options": [
+   "declined_card_payment",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-521",
+  "text": "Will you reinstate my PIN?",
+  "options": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": [
+   "pin_blocked"
+  ]
+ },
+ {
+  "id": "banking77-test-159",
+  "text": "I go the wrong exchange rate applied to my purchase in a foreign country.",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-14",
+  "text": "I am still waiting for my card after 1 week.  Is this ok?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-2505",
+  "text": "What locations can a card be delivered to?",
+  "options": [
+   "order_physical_card",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1244",
+  "text": "How do I find my card PIN?",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1438",
+  "text": "Do all ATMs take this card?",
+  "options": [
+   "atm_support",
+   "card_acceptance"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "atm_support"
+  ]
+ },
+ {
+  "id": "banking77-test-2473",
+  "text": "How can I top-up my card?",
+  "options": [
+   "top_up_by_cash_or_cheque",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2271",
+  "text": "Can I get paid in a different currency?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "exchange_rate",
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-2747",
+  "text": "Help!  My wallet was stolen and someone is taking money out.  I need this money!  What can I do?",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised",
+   "lost_or_stolen_card"
+  ]
+ },
+ {
+  "id": "banking77-test-884",
+  "text": "I only own one other credit card from the USA. Will it be accepted?",
+  "options": [
+   "card_acceptance",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "card_acceptance"
+  ],
+  "fits": [
+   "card_acceptance",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-630",
+  "text": "Is there a fee for transfer top-up?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": [
+   "top_up_by_bank_transfer_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2092",
+  "text": "My credit card cancelled a payment for a purchase.",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1190",
+  "text": "What other methods are there to verify my identity?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2106",
+  "text": "Hi, I would like to file a claim for an inquiry. I am a frequent customer of the company in question and have never had any issue with my purchases, payments, or otherwise. However, the price deducted for an item I purchased a couple of weeks ago has been returned to my checking account. Was there an issue with my payment? The item has already been delivered to me.",
+  "options": [
+   "request_refund",
+   "reverted_card_payment",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "fits": [
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2659",
+  "text": "Can you tell me if my pop-up went through?",
+  "options": [
+   "pending_transfer",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1101",
+  "text": "What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!",
+  "options": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "card_payment_not_recognised",
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2568",
+  "text": "Why is the exchange rate so exorbitant? This should have been a much higher amount of cash for that to apply.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-1214",
+  "text": "I am having trouble proving my identity.",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1222",
+  "text": "What's with not verifying my Id?",
+  "options": [
+   "unable_to_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1291",
+  "text": "What do I have to do to get a Visa credit card?",
+  "options": [
+   "get_physical_card",
+   "visa_or_mastercard"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "visa_or_mastercard"
+  ]
+ },
+ {
+  "id": "banking77-test-2246",
+  "text": "My salary is received in the form of GBP. Do I need to do anything specific to configure this?",
+  "options": [
+   "receiving_money",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "receiving_money"
+  ]
+ },
+ {
+  "id": "banking77-test-2703",
+  "text": "I did a transfer to my account but it doesn't show up",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "balance_not_updated_after_bank_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1238",
+  "text": "What do I do with my card PIN?",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-136",
+  "text": "The exchange rate for my transaction last Saturday seems to have been wrong I got charged extra.  Please fix.",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2570",
+  "text": "When I got cash, my exchange rate was wrong.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2567",
+  "text": "Is there a fee for exchanging cash?",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_charge"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1641",
+  "text": "If I was mugged and lost everything, how do I access my account and app?",
+  "options": [
+   "lost_or_stolen_phone",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "lost_or_stolen_phone"
+  ]
+ },
+ {
+  "id": "banking77-test-1486",
+  "text": "I may have a fraud charge on my debit statement.",
+  "options": [
+   "compromised_card",
+   "direct_debit_payment_not_recognised"
+  ],
+  "alternatives": [
+   "compromised_card"
+  ],
+  "fits": [
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1934",
+  "text": "What do I do if the ATM ate my card?",
+  "options": [
+   "card_swallowed",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1590",
+  "text": "I couldn't get cash at the atm",
+  "options": [
+   "atm_support",
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "atm_support",
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2319",
+  "text": "I don't understand how to top up my account, can you please explain the process?",
+  "options": [
+   "top_up_by_card_charge",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "top_up_by_card_charge"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-2572",
+  "text": "It seems I was overcharged when I used an ATM while on vacation. If I knew about your fees in advance I sure would have gone somewhere else.",
+  "options": [
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "cash_withdrawal_charge"
+  ],
+  "alternatives": [
+   "cash_withdrawal_charge"
+  ],
+  "fits": [
+   "cash_withdrawal_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-410",
+  "text": "What all currencies can be exchanged?",
+  "options": [
+   "supported_cards_and_currencies",
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate",
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2563",
+  "text": "I attempted to get money using a foreign currency at an ATM but the rate was highly inaccurate!",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2704",
+  "text": "How long until my transfer will be available to me",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1186",
+  "text": "I want to skip verification of my identity.",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2764",
+  "text": "How much does it cost to exchange currencies?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-706",
+  "text": "I want to go back on what I did this morning",
+  "options": [
+   "cancel_transfer",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "reverted_card_payment"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-218",
+  "text": "Hi,I tried to get some money out but the machine was not working .The transaction still seems in progress! Can you please check what's going on.I don't want to be charged for money that I did not received.",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "cash_withdrawal_not_recognised"
+  ],
+  "fits": [
+   "pending_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-600",
+  "text": "I would like to make a transfer. How much does it cost?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2302",
+  "text": "Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "failed_transfer"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "failed_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-147",
+  "text": "Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-274",
+  "text": "How man currencies can I hold?",
+  "options": [
+   "supported_cards_and_currencies",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "supported_cards_and_currencies"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-2509",
+  "text": "Where will I find my card?",
+  "options": [
+   "card_arrival",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-282",
+  "text": "i need my card quick",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-420",
+  "text": "What is the best way to exchange currency?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-6",
+  "text": "Do you know if there is a tracking number for the new card you sent me?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-2183",
+  "text": "I couldn't make a transfer to a beneficiary!",
+  "options": [
+   "beneficiary_not_allowed",
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "declined_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed",
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1689",
+  "text": "I want a refund because my package has been taking too long to arrive. How do I go about doing that?",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1191",
+  "text": "Do I need to verify my identity?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-27",
+  "text": "I'm still waiting for delivery of my new card, why is it taking so long?",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1432",
+  "text": "I think my child used my card while I wasn't home.",
+  "options": [
+   "lost_or_stolen_card",
+   "compromised_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "compromised_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2717",
+  "text": "There is a withdrawal that isn't mind in the app.",
+  "options": [
+   "cash_withdrawal_not_recognised",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "pending_cash_withdrawal"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-2398",
+  "text": "I want to order another crad",
+  "options": [
+   "getting_spare_card",
+   "order_physical_card"
+  ],
+  "alternatives": [
+   "order_physical_card"
+  ],
+  "fits": [
+   "getting_spare_card",
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-882",
+  "text": "What currencies are accepted for adding money?",
+  "options": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support",
+   "supported_cards_and_currencies"
+  ]
+ },
+ {
+  "id": "banking77-test-865",
+  "text": "I made a transaction and it is taking a very long time to go through.",
+  "options": [
+   "pending_transfer",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-149",
+  "text": "I wasn't applied the correct exchange rate for an item I bought",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1684",
+  "text": "I want to return an item.",
+  "options": [
+   "request_refund",
+   "refund_not_showing_up"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1250",
+  "text": "do i need a pin",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-2646",
+  "text": "How can I check to see if my top-up worked?",
+  "options": [
+   "top_up_failed",
+   "pending_top_up"
+  ],
+  "alternatives": [
+   "pending_top_up"
+  ],
+  "fits": [
+   "pending_top_up",
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-1275",
+  "text": "Where is the card PIN?",
+  "options": [
+   "get_physical_card",
+   "pin_blocked",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin",
+   "pin_blocked"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1660",
+  "text": "I was mugged and everything taken.  What do I do to protect my account?",
+  "options": [
+   "compromised_card",
+   "lost_or_stolen_phone",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "compromised_card",
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "lost_or_stolen_card",
+   "lost_or_stolen_phone"
+  ]
+ },
+ {
+  "id": "banking77-test-2160",
+  "text": "I had a transfer blocked",
+  "options": [
+   "declined_transfer",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "declined_transfer"
+  ],
+  "fits": [
+   "declined_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1329",
+  "text": "Where's the money that got charged to my card? It's not showing up in my account balance",
+  "options": [
+   "topping_up_by_card",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "topping_up_by_card"
+  ]
+ },
+ {
+  "id": "banking77-test-920",
+  "text": "Where can I find a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-280",
+  "text": "I need my card now!",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-1944",
+  "text": "How do I retrieve a trapped card from a ATM?",
+  "options": [
+   "atm_support",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2113",
+  "text": "Someone stopped my payment",
+  "options": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "reverted_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-2780",
+  "text": "Does it cost to exchange currencies with this card?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2116",
+  "text": "What kind of cash machines would allow me to change my PIN?",
+  "options": [
+   "change_pin",
+   "atm_support"
+  ],
+  "alternatives": [
+   "atm_support"
+  ],
+  "fits": [
+   "atm_support",
+   "change_pin"
+  ]
+ },
+ {
+  "id": "banking77-test-1008",
+  "text": "I put money into my account for the minimum balance but the application didn't accept.",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "top_up_reverted",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer",
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_failed"
+  ]
+ },
+ {
+  "id": "banking77-test-2167",
+  "text": "I am having problems transferring to a beneficiary.",
+  "options": [
+   "beneficiary_not_allowed",
+   "transfer_not_received_by_recipient"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "beneficiary_not_allowed"
+  ]
+ },
+ {
+  "id": "banking77-test-1607",
+  "text": "I made this payment days ago so why hasn't it gone through yet?",
+  "options": [
+   "pending_card_payment",
+   "pending_transfer"
+  ],
+  "alternatives": [
+   "pending_transfer"
+  ],
+  "fits": [
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-627",
+  "text": "Will I be charged for a SEPA transfer?",
+  "options": [
+   "transfer_fee_charged",
+   "top_up_by_bank_transfer_charge"
+  ],
+  "alternatives": [
+   "transfer_fee_charged"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-2738",
+  "text": "There is an unauthorized cash withdrawal from my account for 500\u00a3.  I definitely didn't make this withdrawal.  I need your help.",
+  "options": [
+   "compromised_card",
+   "cash_withdrawal_not_recognised",
+   "declined_cash_withdrawal"
+  ],
+  "alternatives": [
+   "compromised_card",
+   "declined_cash_withdrawal"
+  ],
+  "fits": [
+   "cash_withdrawal_not_recognised"
+  ]
+ },
+ {
+  "id": "banking77-test-2618",
+  "text": "how does a virtual card work",
+  "options": [
+   "getting_virtual_card",
+   "get_disposable_virtual_card"
+  ],
+  "alternatives": [
+   "getting_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1969",
+  "text": "It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?",
+  "options": [
+   "transaction_charged_twice",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "request_refund",
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-536",
+  "text": "I attempted to use my card while I was intoxicated, and I failed to input my PIN, and the machine kept my card. How soon can I have it back?",
+  "options": [
+   "card_swallowed",
+   "pin_blocked"
+  ],
+  "alternatives": [
+   "card_swallowed"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-2520",
+  "text": "Why did the disposable virtual card which I used to pay a gym subscription get denied?",
+  "options": [
+   "virtual_card_not_working",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "declined_card_payment"
+  ],
+  "fits": [
+   "declined_card_payment",
+   "virtual_card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-34",
+  "text": "Does the card you sent have a way to track to it?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-26",
+  "text": "I think something went wrong with my card delivery as I haven't received it yet.",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-1031",
+  "text": "Causes of top-up cancellation",
+  "options": [
+   "top_up_reverted",
+   "top_up_failed"
+  ],
+  "alternatives": [
+   "top_up_failed"
+  ],
+  "fits": [
+   "top_up_reverted"
+  ]
+ },
+ {
+  "id": "banking77-test-2584",
+  "text": "The exchange rate for my withdrawal isn't correct and doesn't match the actual exchange rate.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "wrong_exchange_rate_for_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-802",
+  "text": "I show another charge on my card from when I used it, why?",
+  "options": [
+   "transaction_charged_twice",
+   "card_payment_fee_charged"
+  ],
+  "alternatives": [
+   "transaction_charged_twice"
+  ],
+  "fits": [
+   "card_payment_fee_charged",
+   "transaction_charged_twice"
+  ]
+ },
+ {
+  "id": "banking77-test-2785",
+  "text": "Does it cost money for currency exchange services?",
+  "options": [
+   "exchange_rate",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-236",
+  "text": "My account was charged for a withdraw I tried to make that was decline.",
+  "options": [
+   "declined_cash_withdrawal",
+   "pending_cash_withdrawal"
+  ],
+  "alternatives": [
+   "declined_cash_withdrawal"
+  ],
+  "fits": [
+   "declined_cash_withdrawal"
+  ]
+ },
+ {
+  "id": "banking77-test-2491",
+  "text": "Where can you deliver cards?",
+  "options": [
+   "order_physical_card",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "order_physical_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1203",
+  "text": "It is impossible to verify my identity",
+  "options": [
+   "verify_my_identity",
+   "unable_to_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "unable_to_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2829",
+  "text": "Is there a charge or discount if I use a European bank in a top up?",
+  "options": [
+   "top_up_by_bank_transfer_charge",
+   "top_up_by_card_charge"
+  ],
+  "alternatives": [
+   "top_up_by_bank_transfer_charge"
+  ],
+  "fits": [
+   "top_up_by_bank_transfer_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-2264",
+  "text": "Can i deposit my salary to this account?",
+  "options": [
+   "transfer_into_account",
+   "receiving_money"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "receiving_money",
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-405",
+  "text": "How do I convert currencies with the app?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-40",
+  "text": "Why won't my card show up on the app?",
+  "options": [
+   "card_linking",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_linking"
+  ]
+ },
+ {
+  "id": "banking77-test-278",
+  "text": "Do you support the exchange of EUR from my currency.",
+  "options": [
+   "exchange_rate",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1928",
+  "text": "The ATM machine stole my card.",
+  "options": [
+   "lost_or_stolen_card",
+   "card_swallowed"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_swallowed"
+  ]
+ },
+ {
+  "id": "banking77-test-412",
+  "text": "If I wanted to make a change from GBP to AUD what is the process?",
+  "options": [
+   "exchange_rate",
+   "exchange_via_app"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-382",
+  "text": "I broke my card",
+  "options": [
+   "card_not_working",
+   "lost_or_stolen_card"
+  ],
+  "alternatives": [
+   "lost_or_stolen_card"
+  ],
+  "fits": [
+   "card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-1699",
+  "text": "How do I cancel a previous purchase",
+  "options": [
+   "request_refund",
+   "cancel_transfer"
+  ],
+  "alternatives": [
+   "cancel_transfer"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-76",
+  "text": "Could you help me reactivate my card? It was previously lost, but I found it this morning in my jacket.",
+  "options": [
+   "activate_my_card",
+   "card_linking"
+  ],
+  "alternatives": [
+   "activate_my_card"
+  ],
+  "fits": [
+   "activate_my_card"
+  ]
+ },
+ {
+  "id": "banking77-test-2168",
+  "text": "What's the deal with no cryptocurrency on your app?",
+  "options": [
+   "fiat_currency_support",
+   "beneficiary_not_allowed"
+  ],
+  "alternatives": [
+   "fiat_currency_support"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1261",
+  "text": "Is my PIN located on my account somewhere?",
+  "options": [
+   "get_physical_card",
+   "change_pin"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-1288",
+  "text": "What steps must I follow to get a Visa credit card?",
+  "options": [
+   "visa_or_mastercard",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "visa_or_mastercard"
+  ]
+ },
+ {
+  "id": "banking77-test-2681",
+  "text": "How long does it take for an international transfer into my account?",
+  "options": [
+   "balance_not_updated_after_bank_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "transfer_timing"
+  ],
+  "fits": [
+   "transfer_timing"
+  ]
+ },
+ {
+  "id": "banking77-test-1039",
+  "text": "How come I don't see my deposit in my account yet?",
+  "options": [
+   "balance_not_updated_after_cheque_or_cash_deposit",
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "alternatives": [
+   "balance_not_updated_after_bank_transfer"
+  ],
+  "fits": [
+   "balance_not_updated_after_cheque_or_cash_deposit"
+  ]
+ },
+ {
+  "id": "banking77-test-2402",
+  "text": "I would like to receive a few more physical cards.",
+  "options": [
+   "get_physical_card",
+   "getting_spare_card"
+  ],
+  "alternatives": [
+   "get_physical_card"
+  ],
+  "fits": [
+   "get_physical_card",
+   "getting_spare_card"
+  ]
+ },
+ {
+  "id": "banking77-test-956",
+  "text": "Is there a way to obtain a virtual card?",
+  "options": [
+   "get_disposable_virtual_card",
+   "getting_virtual_card"
+  ],
+  "alternatives": [
+   "get_disposable_virtual_card"
+  ],
+  "fits": [
+   "getting_virtual_card"
+  ]
+ },
+ {
+  "id": "banking77-test-1009",
+  "text": "Can you tell me if my top-up has been cancelled?",
+  "options": [
+   "top_up_reverted",
+   "pending_top_up"
+  ],
+  "alternatives": [
+   "pending_top_up"
+  ],
+  "fits": [
+   "top_up_reverted"
+  ]
+ },
+ {
+  "id": "banking77-test-2227",
+  "text": "In the past month I often used this account to manage payments for my new holiday villa. Now all of a sudden your fees have increased exorbitantly! Don't you have a rewards programme for frequent users?",
+  "options": [
+   "extra_charge_on_statement",
+   "transfer_fee_charged"
+  ],
+  "alternatives": [
+   "extra_charge_on_statement"
+  ],
+  "fits": [
+   "transfer_fee_charged"
+  ]
+ },
+ {
+  "id": "banking77-test-401",
+  "text": "Tell me how I can exchange between different currency.",
+  "options": [
+   "exchange_via_app",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_via_app"
+  ]
+ },
+ {
+  "id": "banking77-test-1270",
+  "text": "Help me find my card pin!",
+  "options": [
+   "change_pin",
+   "get_physical_card"
+  ],
+  "alternatives": [
+   "change_pin"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-9",
+  "text": "Is it normal to have to wait over a week for my new card?",
+  "options": [
+   "card_delivery_estimate",
+   "card_arrival"
+  ],
+  "alternatives": [
+   "card_delivery_estimate"
+  ],
+  "fits": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ]
+ },
+ {
+  "id": "banking77-test-2787",
+  "text": "I will need to exchange currencies frequently, will I be able to get a discount?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-156",
+  "text": "How can I check the exchange rate applied to my transaction?",
+  "options": [
+   "card_payment_wrong_exchange_rate",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-686",
+  "text": "I would like to revert a transaction I did this morning",
+  "options": [
+   "request_refund",
+   "cancel_transfer",
+   "reverted_card_payment"
+  ],
+  "alternatives": [
+   "request_refund",
+   "reverted_card_payment"
+  ],
+  "fits": [
+   "cancel_transfer"
+  ]
+ },
+ {
+  "id": "banking77-test-1822",
+  "text": "My card payment didn't work, can you help?",
+  "options": [
+   "card_payment_not_recognised",
+   "declined_card_payment"
+  ],
+  "alternatives": [
+   "card_payment_not_recognised"
+  ],
+  "fits": [
+   "declined_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-255",
+  "text": "How do I change currencies to euros?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-271",
+  "text": "Can I exchange currencies?",
+  "options": [
+   "fiat_currency_support",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": []
+ },
+ {
+  "id": "banking77-test-896",
+  "text": "How do I transfer funds from my American Express into my account?",
+  "options": [
+   "supported_cards_and_currencies",
+   "transfer_into_account"
+  ],
+  "alternatives": [
+   "transfer_into_account"
+  ],
+  "fits": [
+   "transfer_into_account"
+  ]
+ },
+ {
+  "id": "banking77-test-252",
+  "text": "Can I exchange to EUR?",
+  "options": [
+   "exchange_rate",
+   "fiat_currency_support"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "fiat_currency_support"
+  ]
+ },
+ {
+  "id": "banking77-test-1696",
+  "text": "I bought something but now I would like a refund. How do I do that?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "refund_not_showing_up"
+  ],
+  "fits": [
+   "request_refund"
+  ]
+ },
+ {
+  "id": "banking77-test-1328",
+  "text": "I followed the instructions to transfer money using my card, but then the money disappeared and I don't know what happened.",
+  "options": [
+   "transfer_not_received_by_recipient",
+   "topping_up_by_card"
+  ],
+  "alternatives": [
+   "transfer_not_received_by_recipient"
+  ],
+  "fits": [
+   "topping_up_by_card",
+   "transfer_not_received_by_recipient"
+  ]
+ },
+ {
+  "id": "banking77-test-142",
+  "text": "They charged me wrong for a currency exchange on a purchase.",
+  "options": [
+   "exchange_rate",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "card_payment_wrong_exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-1164",
+  "text": "Do I have to do the identity check?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-2577",
+  "text": "I feel like too much money was taken during my currency exchange.",
+  "options": [
+   "exchange_rate",
+   "wrong_exchange_rate_for_cash_withdrawal",
+   "exchange_charge"
+  ],
+  "alternatives": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_charge"
+  ]
+ },
+ {
+  "id": "banking77-test-1794",
+  "text": "I would like some help getting a refund back from a seller. It still isn't showing up on my statement and I requested this a long time ago. I'm not sure why it's not returned yet. Can you assist me in getting this money back?",
+  "options": [
+   "refund_not_showing_up",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "refund_not_showing_up"
+  ]
+ },
+ {
+  "id": "banking77-test-2759",
+  "text": "Where do I find the exchange rate?",
+  "options": [
+   "exchange_charge",
+   "exchange_rate"
+  ],
+  "alternatives": [
+   "exchange_rate"
+  ],
+  "fits": [
+   "exchange_rate"
+  ]
+ },
+ {
+  "id": "banking77-test-2540",
+  "text": "My card is just not working at this time.",
+  "options": [
+   "virtual_card_not_working",
+   "card_not_working"
+  ],
+  "alternatives": [
+   "card_not_working"
+  ],
+  "fits": [
+   "card_not_working"
+  ]
+ },
+ {
+  "id": "banking77-test-312",
+  "text": "I am waiting for my card to arrive.",
+  "options": [
+   "card_arrival",
+   "card_delivery_estimate"
+  ],
+  "alternatives": [
+   "card_arrival"
+  ],
+  "fits": [
+   "card_arrival"
+  ]
+ },
+ {
+  "id": "banking77-test-196",
+  "text": "It's been two weeks, why has the transaction for $1.00 not been reversed?",
+  "options": [
+   "extra_charge_on_statement",
+   "request_refund"
+  ],
+  "alternatives": [
+   "request_refund"
+  ],
+  "fits": [
+   "extra_charge_on_statement"
+  ]
+ },
+ {
+  "id": "banking77-test-1166",
+  "text": "Why is identity verification mandatory?",
+  "options": [
+   "verify_my_identity",
+   "why_verify_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ },
+ {
+  "id": "banking77-test-1629",
+  "text": "How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.",
+  "options": [
+   "pending_card_payment",
+   "pending_transfer",
+   "transfer_timing"
+  ],
+  "alternatives": [
+   "pending_transfer",
+   "transfer_timing"
+  ],
+  "fits": [
+   "pending_card_payment"
+  ]
+ },
+ {
+  "id": "banking77-test-1182",
+  "text": "Why do I have to give you all of my identification details?",
+  "options": [
+   "why_verify_identity",
+   "verify_my_identity"
+  ],
+  "alternatives": [
+   "verify_my_identity"
+  ],
+  "fits": [
+   "why_verify_identity"
+  ]
+ }
+]

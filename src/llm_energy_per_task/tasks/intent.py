@@ -15,11 +15,24 @@ from .. import TASK_DATA
 from .base import Task
 
 LABELS_FILE = TASK_DATA / "intent_labels.json"
+# Labels that a review found to fit an item as well as its own; see label_review.py.
+# Missing until the review has been accepted, and then nothing but its own counts.
+ACCEPTED_FILE = TASK_DATA / "intent_accepted.json"
 
 
 @cache
 def labels() -> tuple[str, ...]:
     return tuple(json.loads(LABELS_FILE.read_text()))
+
+
+@cache
+def _also_accepted() -> dict[str, list[str]]:
+    return json.loads(ACCEPTED_FILE.read_text()) if ACCEPTED_FILE.exists() else {}
+
+
+def accepted(item: dict) -> set[str]:
+    """The intents that count as right for an item: its own, and any that fit too."""
+    return {normalise(item["label"]), *_also_accepted().get(item.get("id"), [])}
 
 
 def prompt(item: dict) -> str:
@@ -76,7 +89,13 @@ def named(output: str) -> set[str]:
 
 
 def score(item: dict, output: str) -> float:
-    """Right when the reply names the item's intent and no other."""
+    """Right when the reply names one intent, and that one fits the message."""
+    found = named(output)
+    return float(len(found) == 1 and found <= accepted(item))
+
+
+def original_label(item: dict, output: str) -> float:
+    """The score before the labels were reviewed: only the dataset's own label is right."""
     return float(named(output) == {normalise(item["label"])})
 
 
@@ -96,5 +115,5 @@ TASK = Task(
     max_tokens=24,
     prompt=prompt,
     score=score,
-    also={"first_line": first_line_match},
+    also={"first_line": first_line_match, "original_label": original_label},
 )

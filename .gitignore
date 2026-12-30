@@ -8,4 +8,4 @@ __pycache__/
 
 # Smoke runs use a handful of items and are not measurements.
 results/smoke/
-results/logs/
+results/**/logs/
