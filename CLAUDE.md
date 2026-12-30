@@ -32,16 +32,19 @@ What is where:
   writes all four byte for byte.
 - The second run writes to `results/`, with answers compressed (`.jsonl.gz`).
   A model measured with thinking on has `__thinking` after its slug.
-- **Second labels on `intent` wait on Steven.** He judges 100 with
-  `python -m llm_energy_per_task.label_review`, and that writes
-  `data/tasks/intent_accepted.json` if he and Claude disagree on 10 or fewer. It
-  has to be settled before the run. Until then the intent score is the old one.
-  Two Claude judges, each reading blind, differed on 4 of the same 100.
+- **Second labels on `intent` are settled: not used.** Steven judged his 100 on
+  2026-12-30 and disagreed with Claude on 26, where 10 was the limit, so
+  `data/tasks/intent_accepted.json` must not exist and the intent score is the
+  old one. Do not reword the instructions and judge again until it passes. If
+  better labels ever turn up, stored answers can be rescored without a GPU.
 - `code` has no score until `score_code.py` has run here, in Docker, and
   `frontier.py` stops and says so. Never run those programs outside it.
 
 What was learnt in preparing it:
 
+- Two Claude judges, each reading blind, differed on 4 of the 100 labels where
+  Steven and Claude differed on 26. Claude agreeing with itself says nothing
+  about whether a person would agree.
 - vLLM 0.36.0 takes all of a CUDA card's memory by default, where 0.31.0 took
   0.92. `run.py` sets 0.92, which October's models are known to load with. If
   the references show many preemptions, that is the first setting to look at,

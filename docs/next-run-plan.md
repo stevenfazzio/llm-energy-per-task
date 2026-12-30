@@ -1,8 +1,7 @@
 # Plan for the next measuring run
 
-Status: agreed by Steven on 2026-12-30. Everything that needs no GPU is built,
-except his check of the routing labels. Nothing is rented, and renting needs a
-yes of its own.
+Status: agreed by Steven on 2026-12-30. Everything that needs no GPU is done.
+Nothing is rented, and renting needs a yes of its own.
 
 What building it changed:
 
@@ -13,6 +12,8 @@ What building it changed:
 - The estimate does not allow for long answers overfilling the card's memory.
   How often that happens is now recorded. The check after the five references
   is where it would show in the time.
+- Routing keeps its original labels. Steven and Claude disagreed on 26 of the
+  100 labels he checked, and the limit was 10.
 
 ## In short
 
@@ -58,7 +59,7 @@ hours ($2.60) and removes the problem.
 | `maths` (new) | 1,000 | Written for this run | the final number is right | 1,024 tokens |
 | `code` (new) | 537 | MBPP+ (374) and HumanEval+ (163), Apache-2.0 | the code passes the tests | 768 tokens |
 | `toolchoice` (new) | 910 | Berkeley leaderboard v3, Apache-2.0 | right function and arguments | 192 tokens |
-| `intent`, `extraction`, `toolcall` | as now | as now | as now, with the label change below | as now |
+| `intent`, `extraction`, `toolcall` | as now | as now | as now | as now |
 
 **Maths.** 125 problem templates with 8 number draws each, generated from a
 seed. Each template computes its own answer in code. Writing them fresh means no
@@ -165,6 +166,10 @@ makes 707 message and label pairs to judge. The proposal:
   newer models most.
 - It needs no GPU, and is finished before the run starts.
 
+**Result, 2026-12-30: not used.** They disagreed on 26 of the 100. Steven found
+that 51 of the second labels fit and Claude 35, with 30 in common. `intent` is
+scored as in October.
+
 The 2022 paper on Banking77 label errors cannot be used for this, as was
 suggested earlier. It covers the training messages, and these items come from
 the test set.
@@ -220,7 +225,7 @@ total is 9.7 hours, at the 1,500 assumed here 10.5, and at 2,500 it is 11.7.
 - [x] Thinking as a second entry for a model.
 - [x] Raise the size limit to 16.5B and add the 21 models.
 - [x] Judge the 707 routing labels.
-- [ ] Steven judges 100 of them: `python -m llm_energy_per_task.label_review`.
+- [x] Steven judges 100 of them. 26 disagreements, so they are not used.
 - [x] Read the new models' licences.
 - [x] Move October's results to their own folder.
 

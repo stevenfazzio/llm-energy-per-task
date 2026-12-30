@@ -99,14 +99,19 @@ two are still understated on intent.
   Three with faulty reference answers were dropped, as were prompts too long for
   the 2,048 tokens that the oldest models hold.
 
-**Second labels on `intent`.** Some messages fit two of the 77 intents. Where
-many models gave the same other label (657 messages, 707 labels), Claude judged
-whether it fits too, without being told which label was the dataset's or that
-models had picked the others. It found that 269 do. They count only if a person
-agrees: `label_review.py` asks for a random 100, blind in the same way, and with
-more than 10 disagreements they are not used. The dataset's label always stays
-right, so no score can fall. The old score is published beside the new one as
-`original_label`.
+**Second labels on `intent` were tried, and are not used.** Some messages fit
+two of the 77 intents. Where many models gave the same other label (657
+messages, 707 labels), Claude judged whether it fits too, without being told
+which label was the dataset's or that models had picked the others. It found
+that 269 do. They were to count only if a person agreed on a random 100, blind
+in the same way, with at most 10 disagreements. There were 26: the person found
+that 51 of the 100 fit and Claude 35, with 30 in common. So only the dataset's
+own label is right, as in October, and `original_label` equals the score.
+
+It would have changed little. With Claude's 269 accepted, October's line for
+matching Mistral-7B-Instruct-v0.1 has the same models at every step and falls
+6.0 times, as it does without them. With all 707 accepted it falls 5.0 times.
+Both sets of judgements are in `data/label_review/`.
 
 ## The protocol
 
