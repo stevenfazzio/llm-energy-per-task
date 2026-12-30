@@ -91,6 +91,16 @@ Decided, with what the full run added:
   From first step to last, the chart bars' lines fall by: intent 3.7x (0.55)
   and 2.0x (0.70), extraction 4.2x (0.90) and 3.2x (0.95), tool calls 22.8x
   (0.85, from Llama-2-13b at 38 J; 7.2x from the next step) and 2.7x (0.95).
+- **Lines match a 2023 model, 2026-12-30.** Steven chose this over a fixed
+  percentage and adopted the rule as drafted. It is in the README under
+  "Matching a 2023 model", and `frontier.py` writes it to `matched.csv` and
+  `falls.csv`. The reason: the 2023 percentage bar turned out to pick the
+  smallest fall of any bar starting in 2023 on all three tasks (extraction falls
+  4.2x at 0.90 but 22.5x at 0.80), and 90%, 55% and 85% are not alike. The rule
+  came after the data and the README says so; it counts as set in advance only
+  for what is measured from here on, so do not adjust it after a new run.
+  `frontier.csv` is unchanged, byte for byte, because the `ai-trends` chart
+  reads it. Quote a headline fall only with its range.
 - **Intent scorer, 2026-10-12.** The score is whether the reply names the right
   intent and no other (`names_intent`). A name counts wherever it is written as
   the label is, underscores and all, or when the first line is nothing but the
@@ -194,10 +204,10 @@ What they do not say:
 
 ## Next steps
 
-Nothing is waiting in this repo. The chart is being made in an `ai-trends`
-session from `results/frontier.csv`; near misses and straddling steps want
-their own marks there. The one extension discussed, large models, is described
-under "Where this is going".
+The `ai-trends` chart is live and still reads the 2023 percentage bars from
+`results/frontier.csv`. Moving it to `matched.csv` is a change in that repo, and
+its page cannot draw a shaded range yet. The one extension discussed, large
+models, is described under "Where this is going".
 
 All 14 gated models are measured. The read-only token went to the pod as a
 file piped over SSH, so its value was never shown, and it went with the pod's

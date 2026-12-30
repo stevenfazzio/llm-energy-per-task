@@ -3,17 +3,19 @@
 How much GPU energy an open-weight LLM needs to do an everyday task, and
 whether that has kept falling.
 
-For each task and each score bar, the question is: among open models released
-by a given date, what is the least energy per item that still scores at least
-the bar? Plotted over time that is a running minimum, stepping down only when a
-more frugal model clears it. Fixing the score is what makes the comparison mean
-something, since the most frugal model is always a weak one.
+For each task the question is: among open models released by a given date, what
+is the least energy per item that still does the task at least as well as a
+given 2023 model? Plotted over time that is a running minimum, stepping down
+only when a more frugal model is good enough. Fixing the quality is what makes
+the comparison mean something, since the most frugal model is always a weak one.
 
-**Status: measured, and the lines are drawn; the chart is not.** All 80 models
+**Status: measured, and the lines are published.** The chart on
+[AI Trends](https://stevenfazzio.com/ai-trends/) still draws the first version
+of them, set by percentage bars (see "Bars and lines"). All 80 models
 ran on one NVIDIA L40S on 11 October 2026. Two of them turned out to be
 reasoning-only and are left out, which makes the dataset 78 models.
 `results/summary.csv` has every model's scores and energy, and
-`results/frontier.csv` the lines. A four-model pilot ran first, on 500 items a
+`results/matched.csv` the lines. A four-model pilot ran first, on 500 items a
 task; the item sets were then enlarged, so its numbers are not comparable.
 They are kept under `results/pilot/` for the record.
 
@@ -101,9 +103,82 @@ shortly after warm-up; in a test at the end of the run that reading caught
 
 ## Bars and lines
 
-`results/summary.csv` has one row per model and task. `results/frontier.csv`
-has the lines: for each task and each bar from 0.05 to 0.95, the models that
-set a new low in energy at or above the bar, in order of release.
+`results/summary.csv` has one row per model and task. The lines are built from
+it in two ways: by matching a 2023 model, which is the rule since 30 December
+2026, and by percentage bars, which came first.
+
+### Matching a 2023 model
+
+`results/matched.csv` has the lines and `results/falls.csv` how far each one
+falls. The rule:
+
+1. **The question.** Among open models released to date, what is the least
+   energy per item that does the task at least as well as a given 2023 model?
+2. **The references are five named models, the same on every task:**
+   Llama-2-7b-chat, Mistral-7B-Instruct-v0.1, zephyr-7b-beta,
+   stablelm-zephyr-3b and Mistral-7B-Instruct-v0.2. They are the measured 2023
+   models that score at least half the best 2023 score on all three tasks. The
+   list is fixed. A 2023 model measured later can set a step but does not become
+   a reference.
+3. **The headline reference is Mistral-7B-Instruct-v0.1.** By score it is the
+   middle one of the five on extraction and intent, and the best on tool calls.
+4. **Matching means scoring at or above the reference** on the same items.
+5. **A line starts on its reference's release date,** at the least energy among
+   the models out by then that match it. That need not be the reference itself.
+   The `date` column is when a row counts from.
+6. **A step has to be 3% or more below the last one.** Energy repeats to within
+   1% on one card.
+7. **Uncertainty is judged item by item against the reference.** A step is
+   `step_straddling` when the 95% interval for the difference in score, paired
+   by item, reaches below zero. A `near_miss` is a model that scores below the
+   reference, but whose interval reaches zero, and that would otherwise have
+   been a step. It does not move the line.
+8. **The range is always given with the headline.** Any fall quoted for the
+   headline comes with the smallest and largest across the five references.
+9. **Falls are quoted twice:** from the start of the line, and from the least
+   energy at the end of 2023. Only eight 2023 models are measured, so a fall
+   within that year may only show which models were included.
+10. **New tasks use the same references.** One that gets under 20% right on a
+    new task has no line there, because matching it would mean little. If that
+    happens to the headline model, the task needs a rule of its own, written
+    before any other model is measured on it.
+
+On the October 2026 data that gives:
+
+| Task | Fall from start | Range | Fall since end of 2023 | Range |
+|---|---|---|---|---|
+| `extraction` | 4.2x | 1.7x to 7.0x | 1.8x | 1.7x to 4.1x |
+| `intent` | 6.0x | 2.5x to 11.2x | 6.0x | 2.5x to 6.0x |
+| `toolcall` | 7.2x | 7.2x to 48.7x | 7.2x | 7.2x to 25.1x |
+
+What to know when reading it:
+
+- **It was written after the results were in.** The percentage bars below were
+  settled before measuring, so that the results could not choose them. This rule
+  cannot claim that for the three tasks and 78 models here. It can for any
+  measured after 30 December 2026.
+- **The headline is the low end of the range on tool calls,** because the
+  reference is the best of the five there.
+- **The last tool-call step is a tie.** Qwen3-0.6B and Mistral-7B v0.1 both get
+  353 of 400 right. One fewer would remove the step and make the fall 5.3x, and
+  scores moved by up to four items between repeat runs in the pilot.
+- **Half the later steps on the headline lines straddle,** six of twelve.
+- **Other definitions of matching change little.** Allowing a score one point
+  below the reference changes no headline fall. Requiring the paired interval
+  to stay above minus two points changes only tool calls, to 5.3x.
+- **Llama-2-13b is not a reference because of its intent score,** 46% of the
+  best 2023 score, which the 24-token cap understates. Including it would
+  stretch the top of two ranges: extraction to 8.1x and intent to 11.5x.
+
+### Percentage bars
+
+`results/frontier.csv` has a line for each task and each bar from 0.05 to 0.95:
+the models that set a new low in energy at or above the bar, in order of
+release. These were replaced as the main rule for three reasons. On every task,
+the bar the rule picks from 2023 has the smallest fall of any whose line starts
+that year. The bars it picks are not equally hard, so slopes cannot be compared
+across tasks. And measuring another 2023 model could raise a bar and redraw its
+line.
 
 How a bar is chosen and what counts as clearing one were settled before the
 models were measured, so the result could not pick its own bars:
@@ -144,7 +219,7 @@ the gap between bars.
 - **Not every open model.** Size is no part of the question: if the most frugal
   model to clear a bar is a large one, it belongs on the line. But one 48 GB
   card holds about 15B parameters at 16 bits a weight, and nothing larger was
-  measured. That shows in two ways. Three of the six chart lines begin on the
+  measured. That shows in two ways. Three of the six charted percentage lines begin on the
   largest models measured (Llama-2-13b, Phi-3-medium and gemma-3-12b), so a
   larger model released earlier may have cleared those bars sooner and at a
   higher cost, and the 2023 bars were picked from 2023 models under the limit.
@@ -192,7 +267,7 @@ src/llm_energy_per_task/
   run_all.py         loop over models, resumable  (pod)
   calibrate.py       what the card draws doing nothing, once per pod  (pod)
   rescore.py         score the stored answers again, after a scorer changes
-  frontier.py        results -> summary.csv and frontier.csv
+  frontier.py        results -> summary.csv, matched.csv, falls.csv and frontier.csv
 scripts/pod_run.sh   install and run, on the pod
 scripts/pod_guard.sh has the pod terminate itself after a time limit
 results/
@@ -297,7 +372,8 @@ Exact dataset commits are in `data/tasks/manifest.json`.
 ## Licence
 
 The code and this repo's own measurements (`results/summary.csv`,
-`results/frontier.csv`, `results/runs/` and `results/calibration.json`) are
+`results/matched.csv`, `results/falls.csv`, `results/frontier.csv`,
+`results/runs/` and `results/calibration.json`) are
 under the MIT licence in `LICENSE`.
 
 Two things here are not this repo's to license:

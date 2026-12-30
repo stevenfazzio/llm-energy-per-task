@@ -1,12 +1,23 @@
 """From measurements to the chart's lines.
 
-For a task and a score bar, the line is the least energy per item among models
-released to date that score at least the bar: a running minimum, stepping down
-only when something more frugal clears it. Fixing the score is what makes
-energy comparable over time, since the most frugal model is always a weak one.
+A line is the least energy per item among models released to date that do a task
+well enough: a running minimum, stepping down only when something more frugal
+qualifies. Fixing the quality is what makes energy comparable over time, since
+the most frugal model is always a weak one.
 
-Which bars, and what counts as clearing one or as a step, were settled before
-the models were measured, so that the result could not choose them:
+"Well enough" is set in two ways. The rule since 2026-12-30 is to do at least as
+well as a given 2023 model, on the same items:
+
+- matched.csv has a line for each task and each of five reference models, which
+  are named below and do not change when more models are measured.
+- A step whose score interval, paired by item against the reference, reaches
+  below it is marked as straddling. Near misses are recorded and left off.
+- falls.csv has how far each line falls, so that the headline reference's fall
+  can always be given with the range across all five.
+
+The first rule was a percentage. Which bars, and what counts as clearing one or
+as a step, were settled before the models were measured, so that the result
+could not choose them:
 
 - frontier.csv has the line at every bar from 0.05 to 0.95.
 - Two bars a task are marked for the chart: the highest that some model released
@@ -30,7 +41,7 @@ import json
 import math
 
 from . import RESULTS
-from .files import write_atomic
+from .files import read_jsonl, write_atomic
 from .models import load_models
 
 GRID = [n / 20 for n in range(1, 20)]
@@ -40,6 +51,21 @@ BASE_YEAR = "2023"
 MIN_CLEARING = 3
 # A new low has to be under this share of the last step to count as one.
 STEP = 0.97
+
+# The 2023 models a line can be matched to, the same on every task. They are the
+# measured 2023 models with at least half the best 2023 score on each of intent,
+# extraction and toolcall. The list is named, not worked out, so that measuring
+# another model cannot move a line's level.
+HEADLINE = "mistralai/Mistral-7B-Instruct-v0.1"
+REFERENCES = (
+    "meta-llama/Llama-2-7b-chat-hf",
+    HEADLINE,
+    "HuggingFaceH4/zephyr-7b-beta",
+    "stabilityai/stablelm-zephyr-3b",
+    "mistralai/Mistral-7B-Instruct-v0.2",
+)
+# Matching a reference that gets fewer than this right would mean little.
+FLOOR = 0.20
 
 COLUMNS = [
     "task",
@@ -61,6 +87,28 @@ COLUMNS = [
     "joules_per_billion_params_per_1000_tokens",
     "energy_source",
     "gpu",
+]
+MATCHED_COLUMNS = [
+    "reference",
+    "headline",
+    "kind",
+    "date",
+    "difference",
+    "difference_low",
+    "difference_high",
+    *COLUMNS,
+]
+FALLS_COLUMNS = [
+    "task",
+    "reference",
+    "headline",
+    "reference_score",
+    "start",
+    "start_joules",
+    "end_2023_joules",
+    "latest_joules",
+    "fall",
+    "fall_since_2023",
 ]
 
 
@@ -166,6 +214,99 @@ def chart_bars(rows: list[dict]) -> dict[float, str]:
     return bars
 
 
+def difference(scores: list[float], reference: list[float]) -> tuple[float, float, float]:
+    """How much better than the reference, with its 95% interval, paired by item.
+
+    Both answered the same items, so what they get right or wrong together
+    cancels, and the interval is about the items on which they differ.
+    """
+    gaps = [ours - theirs for ours, theirs in zip(scores, reference, strict=True)]
+    n = len(gaps)
+    mean = sum(gaps) / n
+    half = 1.96 * math.sqrt(sum((gap - mean) ** 2 for gap in gaps) / (n - 1) / n)
+    return mean, mean - half, mean + half
+
+
+def matched_line(rows: list[dict], answers: dict[str, list[float]], reference: str) -> list[dict]:
+    """One task's line for doing at least as well as `reference`, in order of date.
+
+    `answers` has each model's score on every item. The line starts on the
+    reference's release date, at the least energy among the models out by then
+    that match it, so a row's `date` is when it counts from and can be later
+    than its model's release. Kinds are as in `line`; the reference matches
+    itself by definition, so it never straddles.
+    """
+    start = next(row["released"] for row in rows if row["model"] == reference)
+    marked = []
+    for row in rows:
+        mean, low, high = difference(answers[row["model"]], answers[reference])
+        if mean >= 0:
+            kind = "step" if low >= 0 or row["model"] == reference else "step_straddling"
+        elif high >= 0:
+            kind = "near_miss"
+        else:
+            continue
+        gap = {"difference": mean, "difference_low": low, "difference_high": high}
+        marked.append({"kind": kind, "date": max(row["released"], start), **gap, **row})
+
+    # Of the models out by the start, the most frugal match is the only step.
+    matches = [m for m in marked if m["date"] == start and m["kind"] != "near_miss"]
+    first = min(matches, key=lambda m: m["joules_per_item"])
+    best = first["joules_per_item"]
+    out = [first]
+    for row in sorted(marked, key=lambda m: (m["date"], m["released"], m["joules_per_item"])):
+        if row["joules_per_item"] >= best * STEP:
+            continue
+        if row["kind"] == "near_miss":
+            out.append(row)
+        elif row["date"] > start:
+            best = row["joules_per_item"]
+            out.append(row)
+    return out
+
+
+def fall(rows: list[dict], answers: dict[str, list[float]], reference: str) -> dict:
+    """How far a matched line falls: from its start, and from the end of 2023.
+
+    Few 2023 models are measured, so a fall inside that year may only show which
+    ones were. The second figure leaves it out.
+    """
+    steps = [m for m in matched_line(rows, answers, reference) if m["kind"] != "near_miss"]
+    latest = steps[-1]["joules_per_item"]
+    in_base_year = min(
+        row["joules_per_item"]
+        for row in rows
+        if row["released"][:4] <= BASE_YEAR
+        and difference(answers[row["model"]], answers[reference])[0] >= 0
+    )
+    return {
+        "reference_score": sum(answers[reference]) / len(answers[reference]),
+        "start": steps[0]["date"],
+        "start_joules": steps[0]["joules_per_item"],
+        "end_2023_joules": in_base_year,
+        "latest_joules": latest,
+        "fall": steps[0]["joules_per_item"] / latest,
+        "fall_since_2023": in_base_year / latest,
+    }
+
+
+def load_answers(rows: list[dict]) -> dict[str, list[float]]:
+    """Each model's score on every item of one task, from the stored answers."""
+    answers, ids = {}, None
+    for row in rows:
+        name = f"{row['model'].replace('/', '__')}/{row['task']}.jsonl"
+        stored = read_jsonl(RESULTS / "outputs" / name)
+        if ids is None:
+            ids = [answer["id"] for answer in stored]
+        elif ids != [answer["id"] for answer in stored]:
+            raise ValueError(f"{name}: not the same items, in the same order, as the others")
+        scores = [answer["score"] for answer in stored]
+        if not math.isclose(sum(scores) / len(scores), row["score"], abs_tol=1e-9):
+            raise ValueError(f"{name}: the answers do not average to the score in the run file")
+        answers[row["model"]] = scores
+    return answers
+
+
 def _csv(rows: list[dict], columns: list[str]) -> str:
     buffer = io.StringIO()
     writer = csv.DictWriter(buffer, fieldnames=columns, lineterminator="\n")
@@ -213,6 +354,31 @@ def main() -> None:
                         f"{row['joules_per_item']:8.3f} J  {kind}"
                     )
     write_atomic(RESULTS / "frontier.csv", _csv(marked, ["bar", "chart", "kind", *COLUMNS]))
+
+    matched, falls = [], []
+    for task in sorted({row["task"] for row in rows}):
+        of_task = [row for row in rows if row["task"] == task]
+        # With no reference measured there is nothing to match, and no need of the answers.
+        measured = {row["model"] for row in of_task}
+        answers = load_answers(of_task) if measured.intersection(REFERENCES) else {}
+        usable = [
+            r for r in REFERENCES if r in answers and sum(answers[r]) >= FLOOR * len(answers[r])
+        ]
+        if HEADLINE not in usable:
+            print(f"\nWARNING: {task} has no headline line; it needs a rule of its own")
+        for reference in usable:
+            head = {"reference": reference, "headline": "yes" if reference == HEADLINE else ""}
+            matched += [{**head, **row} for row in matched_line(of_task, answers, reference)]
+            falls.append({"task": task, **head, **fall(of_task, answers, reference)})
+        print(f"\n{task}, at least as good as a 2023 model")
+        for row in (row for row in falls if row["task"] == task):
+            print(
+                f"  {row['reference']:42s} {row['reference_score']:.3f} "
+                f"{row['start_joules']:8.3f} -> {row['latest_joules']:7.3f} J  "
+                f"{row['fall']:5.1f}x  {row['fall_since_2023']:5.1f}x since 2023  {row['headline']}"
+            )
+    write_atomic(RESULTS / "matched.csv", _csv(matched, MATCHED_COLUMNS))
+    write_atomic(RESULTS / "falls.csv", _csv(falls, FALLS_COLUMNS))
 
 
 if __name__ == "__main__":
