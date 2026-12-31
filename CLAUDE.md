@@ -22,8 +22,8 @@ under "Not every open model".
 All 88 models on six tasks, and 16 with thinking on, ran on one pod on 2026-12-30
 (`9cnkcnu52gkapi`: one L40S, driver 595.112.13, vLLM 0.36.0, EPYC 7702). No model
 crashed. The results, exceptions and falls are in the README. The CSVs in `results/`
-are the new run's, and the `ai-trends` chart reads them from `main`, so **pushing
-them changes the live chart**: see "Next steps" first.
+are the new run's. The `ai-trends` charts read them from `main`, so **pushing a change
+to them changes the live site**.
 
 What is where:
 
@@ -236,7 +236,7 @@ billable: state the hourly price and the estimate, and wait for a yes. Give ever
 pod a guard that terminates it. The account carries other projects' spend, so
 count by pod, not by account total.
 
-Spent so far: **about $18.80**, by pod, so there is about $1 left:
+Spent so far: **about $18.81**, by pod, so there is about $1.20 left:
 
 - `rm2ki4tybbbtyc`, the pilot: $0.37 billed. Secure cloud, 20 minutes on
   2026-10-11.
@@ -244,9 +244,8 @@ Spent so far: **about $18.80**, by pod, so there is about $1 left:
   disk, alive 5.33 hours from 19:47 UTC on 2026-10-11. The billing API had
   posted $4.89 of it, for 4.43 hours, when this was written; `runpodctl
   billing pods --grouping podId` has the final figure.
-- `9cnkcnu52gkapi`, the second run: about $12.50. Secure cloud, $1.09/hr plus
-  disk, alive 11.4 hours from 16:33 UTC on 2026-12-30. $12.19 had been posted when
-  this was written.
+- `9cnkcnu52gkapi`, the second run: $12.56 billed. Secure cloud, $1.09/hr plus
+  disk, alive 11.4 hours from 16:33 UTC on 2026-12-30.
 
 The guard is two timers, because nothing RunPod offers does it: `runpodctl pod
 create` has no terminate-after flag through 2.15.0 (the RunPod plugin's docs say
@@ -287,18 +286,14 @@ What they do not say:
 
 ## Next steps
 
-**Publishing the second run** is the next step, and has to be done with the chart in
-one go. The new CSVs have six tasks, and by rule 13 of the README the chart's
-function-call line is now `toolchoice`, not `toolcall`. The site's loader names
-October's three tasks and ignores the rest, so it would go on working, but with
-`toolcall` for the function-call line and a note that quotes October's falls.
-
-The `ai-trends` chart is live and, since 2026-12-30, reads `results/matched.csv`:
-the headline line for each task, with the range across the five references
-shaded. It reads `summary.csv` for the newest model's date, and no longer reads
-`frontier.csv`. Its note quotes the falls by hand, so when `falls.csv` changes,
-update the note in that repo's `registry.py`. The one extension discussed, large
-models, is described under "Where this is going".
+`ai-trends` draws two charts from `results/matched.csv` since 2026-12-31: passages,
+messages and `toolchoice` on `#energy-per-task`, and `maths` and `code` on
+`#energy-maths-code`. Each has the headline lines, with the range across the five
+references shaded. By rule 13 of the README the function-call line is `toolchoice`;
+`toolcall` is published here and not drawn. The site reads `summary.csv` only for the
+newest model's date. Its notes quote the falls by hand, so when `falls.csv` changes,
+update them in that repo's `registry.py`, and publish the two together. The one
+extension discussed, large models, is described under "Where this is going".
 
 All 14 gated models are measured. The read-only token went to the pod as a
 file piped over SSH, so its value was never shown, and it went with the pod's

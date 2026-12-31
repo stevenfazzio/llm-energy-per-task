@@ -1,6 +1,6 @@
 # Plan for the next measuring run
 
-Status: **done on 2026-12-30**, in 11.4 hours for about $12.50. The results are in the
+Status: **done on 2026-12-30**, in 11.4 hours for $12.56. The results are in the
 README. What differed from this plan:
 
 - Thinking on `code` was measured for 7 of the 16 models, not all, under the 11.5-hour

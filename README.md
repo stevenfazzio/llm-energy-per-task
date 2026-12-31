@@ -13,9 +13,10 @@ the comparison mean something, since the most frugal model is always a weak one.
 30 December 2026: 90 models on one NVIDIA L40S, over six tasks, 16 of them with
 thinking on. It measured October's three tasks again, so nothing here mixes the
 two runs. The first run, 80 models on three tasks on 11 October 2026, is kept
-whole in `results/2026-10/`. The chart on
-[AI Trends](https://stevenfazzio.com/ai-trends/#energy-per-task) draws the
-headline lines, with the range across the five references shaded.
+whole in `results/2026-10/`. Two charts on AI Trends draw the headline lines, with
+the range across the five references shaded: one for the
+[short tasks](https://stevenfazzio.com/ai-trends/#energy-per-task) and one for
+[maths and code](https://stevenfazzio.com/ai-trends/#energy-maths-code).
 
 `results/summary.csv` has every model's scores and energy, and
 `results/matched.csv` the lines.
