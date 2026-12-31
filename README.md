@@ -9,22 +9,16 @@ given 2023 model? Plotted over time that is a running minimum, stepping down
 only when a more frugal model is good enough. Fixing the quality is what makes
 the comparison mean something, since the most frugal model is always a weak one.
 
-**Status: measured, and the lines are published.** The chart on
+**Status: measured twice.** The numbers in `results/` come from the second run, on
+30 December 2026: 90 models on one NVIDIA L40S, over six tasks, 16 of them with
+thinking on. It measured October's three tasks again, so nothing here mixes the
+two runs. The first run, 80 models on three tasks on 11 October 2026, is kept
+whole in `results/2026-10/`. The chart on
 [AI Trends](https://stevenfazzio.com/ai-trends/#energy-per-task) draws the
-headline lines, with the range across the five references shaded. All 80 models
-ran on one NVIDIA L40S on 11 October 2026. Two of them turned out to be
-reasoning-only and are left out, which makes the dataset 78 models.
-`results/summary.csv` has every model's scores and energy, and
-`results/matched.csv` the lines. A four-model pilot ran first, on 500 items a
-task; the item sets were then enlarged, so its numbers are not comparable.
-They are kept under `results/2026-10/pilot/` for the record.
+headline lines, with the range across the five references shaded.
 
-**A second run is prepared and has not been measured.** It adds three tasks and
-21 models, and measures the October tasks again on a newer engine. What it will
-do was settled first and is described here, marked *second run*. The plan is
-`docs/next-run-plan.md`. Until it is measured, every result here is October's:
-the records are in `results/2026-10/`, and the four CSV files in `results/` are
-copies of the ones there.
+`results/summary.csv` has every model's scores and energy, and
+`results/matched.csv` the lines.
 
 ## What gets measured
 
@@ -37,9 +31,9 @@ and joules per item.
 | `intent` — route a customer message to one of 77 intents | 2,000 | Banking77, test split | the reply names the right intent and no other |
 | `extraction` — answer a question with a span from a passage | 2,000 | SQuAD v1.1, validation split | a reference answer appears in the reply |
 | `toolcall` — turn a request into one call to a described function | 400 | Berkeley Function-Calling Leaderboard v3, "simple" | name and arguments match |
-| `toolchoice` — pick the right function out of several and call it (*second run*) | 910 | Berkeley Function-Calling Leaderboard v3, "multiple", "live_multiple" and "live_simple" | name and arguments match |
-| `maths` — solve a word problem (*second run*) | 1,000 | written for this repo | the number given is right |
-| `code` — write a Python function (*second run*) | 537 | MBPP+ and HumanEval+ | the function passes every test |
+| `toolchoice` — pick the right function out of several and call it | 910 | Berkeley Function-Calling Leaderboard v3, "multiple", "live_multiple" and "live_simple" | name and arguments match |
+| `maths` — solve a word problem | 1,000 | written for this repo | the number given is right |
+| `code` — write a Python function | 537 | MBPP+ and HumanEval+ | the function passes every test |
 
 These stand in for everyday work a language model is put to: routing, pulling an
 answer out of retrieved text, and filling in a function call. The tool-call
@@ -70,7 +64,7 @@ wherever it is written as the label is, underscores and all, or when the first
 line is nothing but the name. The same words as ordinary words elsewhere do
 not count, because the labels read like phrases a reply can use without
 classifying anything, and a reply that names two intents gets nothing. Four of
-the 78 models moved by more than 0.02: Llama-2-7b to 0.399, gemma-7b-it from 0
+October's 78 models moved by more than 0.02: Llama-2-7b to 0.399, gemma-7b-it from 0
 to 0.351, Llama-2-13b from 0 to 0.257 and gemma-2b-it from 0.170 to 0.207. The
 first rule's score is published beside the new one as `first_line`.
 
@@ -78,7 +72,7 @@ Rescoring cannot give back what the 24-token cap took. Llama-2-13b was cut off
 before naming any intent in 27% of its replies and gemma-7b-it in 36%, so those
 two are still understated on intent.
 
-### The second run's tasks
+### The tasks added in December
 
 - **`maths`** is eight draws from each of 125 templates, which are in
   `tasks/maths_templates.py`. No model can have seen them, and each answer is
@@ -86,9 +80,9 @@ two are still understated on intent.
   375 answers matched, the misses were faulty wording, and what was reworded was
   read again. The prompt asks for a last line of `Answer: <number>`. Without one,
   the last number in the reply counts; `answer_line` is the score that insists.
-  Easier and harder sets were frozen at the same time. If the headline reference
-  gets under 30% or over 80% of the middle set right, the run switches once to
-  another, and if it is still outside, `maths` is dropped.
+  Easier and harder sets were frozen at the same time, to switch to if the headline
+  reference got under 30% or over 80% of the middle set right. It got 52.5%, so
+  the middle set is the one used.
 - **`code`** answers are programs nobody has read, so they are stored on the pod
   and run afterwards, by `score_code.py`, in a container with no network and
   limits on time and memory. All 537 reference solutions pass there. Five more
@@ -121,9 +115,9 @@ Held fixed for every model, and written into every result file:
 - **16-bit weights** (`bfloat16`), whatever precision the model was published in.
 - **One prompt shape.** Each item is a single user turn through the model's own
   chat template. No system prompt, because several templates reject one.
-- **Thinking off** wherever a template has the switch, as 17 of October's do. In
-  the *second run*, 16 models are also measured with it on, for `maths` and
-  `code` only, with a 4,096-token cap and an 8,192-token context.
+- **Thinking off** wherever a template has the switch. 14 models that have one, and
+  two that always think, are also measured with it on, with a 4,096-token cap and
+  an 8,192-token context: all 16 on `maths`, and seven on `code` (see "Thinking").
 - **Greedy decoding**, with a per-task cap on answer length.
 - **Batched hard.** All of a task's items are submitted together and the engine
   works on up to 256 of them at a time. That is vLLM's own choice for a 48 GB
@@ -132,7 +126,8 @@ Held fixed for every model, and written into every result file:
   more per item.
 - **A fixed share of the card's memory,** 92%. Long answers can fill it, and the
   engine then drops some and starts them again. That energy is counted, and
-  `preemptions_per_item` shows how often it happened (*second run*).
+  `preemptions_per_item` shows how often it happened: not at all in 500 of the
+  551 results, and most in Llama-2-7b's `code`, at 0.43 an item without thinking.
 - **Prefix caching off.** It is on by default in vLLM and would make every
   repeated pass nearly free.
 - **A window of at least 30 seconds.** A tiny model clears a task in a second or
@@ -143,12 +138,31 @@ Energy comes from NVML: the driver's cumulative energy counter, cross-checked by
 integrating sampled power over the same window. Both are recorded.
 
 Nothing is subtracted for idling: joules per item is everything the card drew
-during the window. For scale, the card that measured the dataset drew 33 W
-empty and 94 W with a model loaded and nothing to do, against about 340 W
-while answering. Each run also records `idle_watts`, read for five seconds
-shortly after warm-up; in a test at the end of the run that reading caught
-93 W (`results/2026-10/calibration.json`), and across the 80 models it ran from 95 to
-104 W.
+during the window. For scale, October's card drew 33 W empty and 94 W with a
+model loaded and nothing to do (`results/2026-10/calibration.json`), against about
+340 W while answering. Each run also records `idle_watts`, read for five seconds
+shortly after warm-up. It was 95 to 104 W in October and 104 to 111 W in December,
+on another card of the same kind. The two energy readings agree to within 6.2%
+on every result.
+
+### Exceptions
+
+Two models gave only noise as published, and are measured with one setting
+changed. The change is in `models.toml` and in the run file's `environment`:
+
+- **Ling-mini-2.0.** This vLLM reads one of its settings from a place the pinned
+  transformers no longer keeps it, and so turns twice as much of each attention
+  head as it should. It is given the right number (`rotary_dim = 64`).
+- **MiniChat-3B.** Its chat template leaves out the start token that its authors'
+  own code adds. It is put back.
+
+Two more are measured as published, and behave oddly:
+
+- **LFM3-1.7B** sometimes thinks with thinking switched off. That costs it most on
+  `extraction`, where the cap cuts off 79% of its answers.
+- **Llama-3.2** puts today's date in its prompt. The 1B model is so easily tipped
+  that it scored 0.46 on `toolcall` with October's date and 0.55 with December's,
+  with nothing else changed. It is far from any line.
 
 ## Bars and lines
 
@@ -203,40 +217,67 @@ Added on 30 December 2026, before the second run:
     whatever it shows. `toolcall` is still measured and published.
 14. **The second run replaces October's numbers.** No line mixes the two.
 
-On the October 2026 data the rule gives:
+The rule gives:
 
 | Task | Fall from start | Range | Fall since end of 2023 | Range |
 |---|---|---|---|---|
-| `extraction` | 4.2x | 1.7x to 7.0x | 1.8x | 1.7x to 4.1x |
-| `intent` | 6.0x | 2.5x to 11.2x | 6.0x | 2.5x to 6.0x |
-| `toolcall` | 7.2x | 7.2x to 48.7x | 7.2x | 7.2x to 25.1x |
+| `intent` | 7.2x | 2.9x to 11.9x | 7.2x | 2.9x to 7.3x |
+| `extraction` | 5.5x | 1.6x to 6.7x | 2.3x | 1.6x to 3.7x |
+| `toolchoice` | 5.5x | 5.5x to 22.6x | 5.5x | 5.5x to 14.0x |
+| `toolcall` | 5.3x | 5.3x to 38.3x | 5.3x | 5.3x to 19.9x |
+| `maths` | 3.4x | 2.7x to 13.1x | 2.8x | 2.7x to 7.2x |
+| `code` | 11.2x | 4.8x to 42.6x | 4.8x | 4.8x to 9.4x |
 
 What to know when reading it:
 
-- **It was written after the results were in.** The percentage bars below were
-  settled before measuring, so that the results could not choose them. This rule
-  cannot claim that for the three tasks and 78 models here. It can for any
-  measured after 30 December 2026.
-- **The headline is the low end of the range on tool calls,** because the
-  reference is the best of the five there.
-- **The last tool-call step is a tie.** Qwen3-0.6B and Mistral-7B v0.1 both get
-  353 of 400 right. One fewer would remove the step and make the fall 5.3x, and
-  scores moved by up to four items between repeat runs in the pilot.
-- **Half the later steps on the headline lines straddle,** six of twelve.
-- **Other definitions of matching change little.** Allowing a score one point
-  below the reference changes no headline fall. Requiring the paired interval
-  to stay above minus two points changes only tool calls, to 5.3x.
+- **For October's three tasks, the rule was written after their results were in.**
+  The percentage bars below were settled before measuring, so that the results
+  could not choose them. This rule can claim that only for `toolchoice`, `maths`
+  and `code`, and for the models measured for the first time in December.
+- **What moved since October.** `intent` went from 6.0x to 7.2x and `extraction` from
+  4.2x to 5.5x, both because of Ling-mini-2.0, a mixture of experts from September
+  2025 that October did not measure. `toolcall` went from 7.2x to 5.3x: its last
+  step had been an exact tie, Qwen3-0.6B now gets one item fewer than the
+  reference, and that is enough to remove it.
+- **`maths` and `code` have not stepped down since September 2024.** Both end on
+  Qwen2.5-0.5B, whose figure is too high for the reason given under "Not
+  hardware-neutral at the small end".
+- **No line steps on a model that is thinking.** See the next section.
+- **The headline is the low end of the range on both function-call tasks.** On
+  `toolcall` its reference has the best score of the five.
+- **Seven of the 23 later steps on the headline lines straddle,** including the last
+  one on `extraction` and on `code`.
+- **Other definitions of matching move some of these.** Allowing a score one point
+  below the reference makes `toolchoice` 6.4x and `toolcall` 7.4x, and leaves the
+  rest. Requiring the paired interval to stay above minus two points makes `code`
+  8.2x. Requiring it to stay above zero makes `code` 6.6x and `extraction` 3.9x.
 - **Llama-2-13b is not a reference because of its intent score,** 46% of the
-  best 2023 score, which the 24-token cap understates. Including it would
-  stretch the top of two ranges: extraction to 8.1x and intent to 11.5x.
+  best 2023 score in October, which the 24-token cap understates.
+
+### Thinking
+
+Thinking on was measured for 16 models on `maths`. It never sets a step. For the 14
+that can also answer directly it costs 2.2 to 16 times the energy, and the most it
+adds is 8.5 points, to Qwen3-0.6B. Nine of the 14 already get over 95% without it.
+
+Four do worse with it on, by more than a point: Qwen3.5-0.8B, 2B and 4B and
+MiniCPM5-2B. The cap is why for at least the first two and the last: 98%, 37% and
+18% of their answers were still unfinished at 4,096 tokens. Those are scored as
+they stand.
+
+On `code` only seven were measured with thinking on, because the answers ran
+longer than a trial had suggested and the time was limited. They are the five
+smallest and the two that always think (LFM2.5-2.6B and LFM2.5-8B-A1B). Thinking
+there costs the five 7.5 to 46 times as much. The choice was made on time, before any
+code answer given with thinking on was scored.
 
 ### Percentage bars
 
 `results/frontier.csv` has a line for each task and each bar from 0.05 to 0.95:
 the models that set a new low in energy at or above the bar, in order of
-release. These were replaced as the main rule for three reasons. On every task,
-the bar the rule picks from 2023 has the smallest fall of any whose line starts
-that year. The bars it picks are not equally hard, so slopes cannot be compared
+release. These were replaced as the main rule for three reasons. On each of October's
+tasks, the bar the rule picks from 2023 has the smallest fall of any whose line
+starts that year. The bars it picks are not equally hard, so slopes cannot be compared
 across tasks. And measuring another 2023 model could raise a bar and redraw its
 line.
 
@@ -246,8 +287,9 @@ models were measured, so the result could not pick its own bars:
 - **Two bars a task were meant for a chart**, named in the `chart` column. One
   is the highest bar that some model released in 2023 clears (`2023`), so the
   line starts where the dataset does. The other is the highest that at least
-  three models clear (`three_models`). They came out as 0.55 and 0.70 for
-  intent, 0.90 and 0.95 for extraction, and 0.85 and 0.95 for tool calls.
+  three models clear (`three_models`). They came out as 0.60 and 0.65 for
+  `intent`, 0.90 and 0.95 for `toolcall`, 0.75 and 0.85 for `toolchoice`, 0.85 and 0.95
+  for `maths`, 0.55 and 0.75 for `code`, and 0.95 for both on `extraction`.
 - **A score is only good to a few points.** Each has a 95% interval
   (`score_low`, `score_high`): one to two points either way on 2,000 items,
   two to five on the 400 tool calls. A model clears a bar when its score is at
@@ -258,13 +300,12 @@ models were measured, so the result could not pick its own bars:
 
 One thing was added after the models ran: near misses. A model just under a
 bar, whose interval reaches it and which would otherwise have been a step, is
-recorded with the kind `near_miss`. It does not move the line. There are 61 of
-them across the grid against 36 straddling steps, so a line is as likely to be
+recorded with the kind `near_miss`. It does not move the line. There are 151 of
+them across the grid against 114 straddling steps, so a line is as likely to be
 missing a step by a hair as to have one by a hair.
 
-The tool-call lines want the most care. On the two bars marked for a chart, 9 of
-their 10 steps straddle, because 400 items leave an interval nearly as wide as
-the gap between bars.
+The `toolcall` lines want the most care, because 400 items leave an interval
+nearly as wide as the gap between bars.
 
 ## What the number is not
 
@@ -277,40 +318,38 @@ the gap between bars.
   the size handles intent routing for far less. This is about general-purpose
   models, prompted.
 - **Not every open model.** Size is no part of the question: if the most frugal
-  model to clear a bar is a large one, it belongs on the line. But one 48 GB
-  card holds about 16B parameters at 16 bits a weight, and nothing over 15B was
-  measured in October. That shows in two ways. Three of the six charted percentage lines begin on the
-  largest models measured (Llama-2-13b, Phi-3-medium and gemma-3-12b), so a
-  larger model released earlier may have cleared those bars sooner and at a
-  higher cost, and the 2023 bars were picked from 2023 models under the limit.
-  The lines probably start late, and understate the fall. And size is not
-  energy: granite-4.0-h-tiny, a mixture-of-experts model with 7B parameters,
-  costs about what a 2B to 3B model does here. A model of that kind above 15B
-  could sit on a line, and is missing. The *second run* adds nine more models of
-  that kind, up to 16.3B. It leaves out the 11 dense models over 9.5B, because
-  without them October's matched lines are the same. On its new tasks that is an
-  assumption.
+  model to match a reference is a large one, it belongs on the line. But one 48 GB
+  card holds about 16B parameters at 16 bits a weight, and nothing over 16.3B is
+  measured. The lines may start late for that reason, and understate the fall,
+  since a larger model released earlier may have done the task sooner and at a
+  higher cost. And size is not energy. Ling-mini-2.0 has 16B parameters, uses a
+  small part of them on each token, and holds the last step on two headline lines.
+  A model of that kind that needs two cards could sit on a line, and is missing. The
+  11 dense models over 9.5B that October measured were left out in December,
+  because without them October's matched lines are the same. On the new tasks that
+  is an assumption.
 - **Not every kind of model.** Only models that take a chat and generate text
   from it, and that publish the template for doing so.
-- **Not hardware-neutral at the small end.** A very small model cannot keep a
-  48 GB card and its serving stack fully busy, so part of its figure is not the
-  model's. In the four-model pilot, energy per item followed model size times
-  tokens processed to within 12% across the 3B and 7B models on each task. The
-  0.5B model came out 8 to 37% above them, most on tool calls, where the card's
-  draw also dipped, which points to the card and the serving stack rather than
-  the model. The error runs one way: the smallest models are overcharged, so
-  the lines understate how far energy has fallen at the small end.
-  `summary.csv` has two columns for spotting it: `mean_watts`, and
-  `joules_per_billion_params_per_1000_tokens`, which is level across models
-  when energy tracks the work done.
-- **Not a measure of reasoning, in October.** Every model answers directly, and
-  the caps on answer length are sized for that. Two models in `models.toml` always think
-  before they answer and have no switch to stop them:
-  `LiquidAI/LFM2.5-8B-A1B` and `LiquidAI/LFM2.5-2.6B`. The cap cut them off
-  mid-thought, so they are left out of `summary.csv`; their records stay in
-  `results/2026-10/`. The *second run* measures both with room to think. Both date from mid-2026. If models that only reason become
-  common, this dataset stops seeing the newest ones, and a line going flat
-  would not mean the gains had stopped.
+- **Not hardware-neutral at the small end.** The smallest models answer faster than
+  the machine around the card can feed them. The card then waits, and is still
+  drawing power. December's machine was slower at this than October's: on
+  `extraction` LFM2.5-230M went from 1,350 items a second to 810, the card's draw
+  from 309 W to 257 W, and the energy from 0.23 J an item to 0.32 J. Whether that is
+  the processor or the newer vLLM is not known. Models over 0.5B came out within 8%
+  of October on the three tasks both runs share, and typically 3.6% higher.
+
+  Long answers show it most. 20 of the 88 models drew under 300 W on `maths`, and
+  as many on `code`. If the card is taken to draw 340 W when busy and its idle
+  reading when not, Qwen2.5-0.5B, which ends both headline lines, is overcharged by
+  about a fifth, and LFM2.5-230M on `maths` twofold. That is a rough estimate. The
+  error runs one way: it makes the falls too small, most of all at the top of the
+  ranges, which the smallest models set. `summary.csv` has two columns for spotting
+  it: `mean_watts`, and `joules_per_billion_params_per_1000_tokens`, which is level
+  across models when energy tracks the work done.
+- **Not a measure of reasoning.** Thinking is measured on `maths` and `code` alone, and
+  the maths is easy enough that many models get nearly all of it right without. On
+  harder work it may well be worth its cost. The two models that always think have
+  no scores on the other four tasks.
 - **Not free of contamination.** The datasets are public and old enough to be in
   training data, more so for newer models. That goes for the coding problems
   above all. Only `maths` is new.
@@ -341,9 +380,9 @@ scripts/pod_run.sh   install and run, on the pod
 scripts/pod_guard.sh has the pod terminate itself after a time limit
 results/
   *.csv              what is published now
-  2026-10/           the October run
-    runs/            one JSON per model: scores, energy, and the environment it ran in
-    outputs/         every raw answer, so scoring can be redone without a GPU
+  runs/              one JSON per model: scores, energy, and the environment it ran in
+  outputs/           every raw answer, so scoring can be redone without a GPU
+  2026-10/           the October run, laid out the same way
     pilot/           the four-model pilot, measured on smaller item sets
 ```
 
@@ -367,8 +406,8 @@ October's. Do not rescore October's: its scores are kept as published.
 has none, and replaces a task's items only when told to by name with `--force`,
 because changing them invalidates every measurement made on them.
 
-On a rented GPU (run twice on RunPod's secure cloud: the pilot, then all 80
-models in a little over five hours):
+On a rented GPU (run three times on RunPod's secure cloud; the last, with 104
+measurements of 90 models, took 11.4 hours):
 
 1. Start a pod with one 48 GB card, a host CUDA of 13.0 or newer (what the
    pinned vLLM and torch wheels are built for), about 60 GB of volume at `/workspace`, and
@@ -389,6 +428,10 @@ models in a little over five hours):
    ssh -p PORT root@HOST 'bash -s -- 90' < scripts/pod_guard.sh
    (sleep 5400 && runpodctl pod delete POD_ID) &
    ```
+
+   Neither is certain. At the end of the last run, the address `runpodctl` 2.12
+   uses had stopped resolving, and the pod had to be deleted another way. Check that
+   the pod is gone, and know a second way to delete it, such as RunPod's console.
 
 3. Copy this repo over and start the run detached, so it outlives the SSH
    session (`apt-get install -y rsync` on the pod first if the image lacks it):
@@ -426,8 +469,7 @@ a failure and moves on, and deletes each model's weights when it is done.
 `--max-hours` stops it starting new models after a time budget. Gated models
 (Llama, and Gemma before version 4) are skipped unless a token is on the pod,
 and so is a model marked `retired` in `models.toml`. `--set references` measures
-the five reference models and `--set sparse` the mixtures of experts, which go
-first in the second run; `--thinking` measures the models that can think, with
+the five reference models and `--set sparse` the mixtures of experts; `--thinking` measures the models that can think, with
 that on.
 One whose licence that account has not accepted is recorded as failed, and
 `--retry-failed` picks it up once it has.
@@ -454,7 +496,7 @@ Exact dataset commits are in `data/tasks/manifest.json`.
 
 The code and this repo's own measurements (`results/summary.csv`,
 `results/matched.csv`, `results/falls.csv`, `results/frontier.csv`,
-and the run files and `calibration.json` in `results/2026-10/`) are
+and the run files and `calibration.json` in `results/` and `results/2026-10/`) are
 under the MIT licence in `LICENSE`. So are the maths problems.
 
 Two things here are not this repo's to license:
@@ -462,7 +504,7 @@ Two things here are not this repo's to license:
 - **The other task items** in `data/tasks/` keep the licences of the datasets they
   were drawn from, listed above. The SQuAD sample is CC BY-SA 4.0, which the
   MIT licence does not replace.
-- **The raw answers** in `results/2026-10/outputs/` are the models' outputs, published
+- **The raw answers** in the two `outputs/` folders are the models' outputs, published
   so the scoring can be checked. Each model's own licence governs what its
   outputs may be used for, and several restrict using them to train or improve
   another model. Extraction answers also quote the SQuAD passages.
@@ -470,5 +512,5 @@ Two things here are not this repo's to license:
 The models' licences were read for anything against publishing scores or
 outputs, and none has it. Four Qwen models (Qwen1.5 0.5B, 1.8B and 4B, and
 Qwen2.5 3B) are licensed for research and evaluation only, which is what was
-done with them here. In the second run, stablelm-2-zephyr-1.6b is limited to
+done with them here. stablelm-2-zephyr-1.6b is limited to
 non-commercial research in the same way.

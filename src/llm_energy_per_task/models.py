@@ -39,6 +39,10 @@ class Model:
     license: str | None
     pilot: bool = False
     trust_remote_code: bool = False
+    # Settings from its own config that the engine misreads, handed over directly.
+    hf_overrides: dict | None = None
+    # Whether its chat template leaves out the start token that its authors' own code adds.
+    add_bos: bool = False
     # How it reasons before answering: "switch" when its template can turn that on
     # and off, "always" when it cannot be turned off, None when it does not.
     thinking: str | None = None
@@ -92,6 +96,8 @@ def load_models() -> list[Model]:
                 license=facts["license"],
                 pilot=entry.get("pilot", False),
                 trust_remote_code=entry.get("trust_remote_code", False),
+                hf_overrides=entry.get("hf_overrides"),
+                add_bos=entry.get("add_bos", False),
                 thinking=entry.get("thinking"),
                 sparse=entry.get("sparse", False),
                 retired=entry.get("retired"),

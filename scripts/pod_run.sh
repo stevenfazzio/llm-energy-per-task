@@ -18,6 +18,10 @@ if [ -d /workspace ]; then
   export UV_CACHE_DIR="${UV_CACHE_DIR:-/workspace/uv-cache}"
 fi
 
+# vLLM keeps compiled kernels per model unless told where, and spends about 30
+# seconds on each model compiling the same two.
+export TRITON_CACHE_DIR="${TRITON_CACHE_DIR:-/root/triton-shared}"
+
 # Gated models need a Hugging Face token. One left where huggingface_hub keeps
 # its own is picked up here, so it never has to appear in a command line.
 TOKEN_FILE="${HF_HOME:-$HOME/.cache/huggingface}/token"

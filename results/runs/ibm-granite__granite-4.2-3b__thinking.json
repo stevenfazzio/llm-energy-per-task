@@ -1,0 +1,48 @@
+{
+ "model": "ibm-granite/granite-4.2-3b",
+ "revision": "e459acceac81e5fe67c07d9cfc72329a332e7eb1",
+ "released": "2026-08-07",
+ "params": 3659737600,
+ "thinking": true,
+ "measured": "2026-12-31T03:17:01+00:00",
+ "environment": {
+  "gpu": "NVIDIA L40S",
+  "driver": "595.112.13",
+  "energy_counter": true,
+  "vllm": "0.36.0",
+  "torch": "2.14.0+cu130",
+  "dtype": "bfloat16",
+  "max_model_len": 8192,
+  "max_num_seqs": 256,
+  "max_num_batched_tokens": 8192,
+  "gpu_memory_utilization": 0.92,
+  "prefix_caching": false,
+  "min_window_s": 30.0
+ },
+ "load_seconds": 56.421237900154665,
+ "idle_watts": 106.69452878110954,
+ "tasks": {
+  "maths": {
+   "metric": "accuracy",
+   "score": 0.981,
+   "also": {
+    "answer_line": 0.981
+   },
+   "items": 1000,
+   "max_tokens": 4096,
+   "joules_per_item": 53.05904500001669,
+   "energy_source": "counter",
+   "passes": 1,
+   "window_seconds": 161.59200293500908,
+   "counter_joules": 53059.04500001669,
+   "sampled_joules": 52964.92778241145,
+   "mean_watts": 328.35192358718757,
+   "peak_watts": 359.202,
+   "prompt_tokens_per_item": 76.1,
+   "output_tokens_per_item": 734.686,
+   "truncated": 0.016,
+   "preemptions_per_item": 0.0,
+   "cached_prompt_tokens": 0
+  }
+ }
+}

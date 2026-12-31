@@ -11,6 +11,8 @@
 #   released = 2025-03-12      when the repo's creation date is not the launch date
 #   params = 6_740_000_000     when the repo publishes no parameter count
 #   trust_remote_code = true   when the engine cannot load the model without it
+#   hf_overrides = { }         settings of its own that the engine misreads
+#   add_bos = true             its template leaves out the start token it needs
 #   sparse = true              a mixture of experts: part of it works on each token
 #   thinking = "switch"        can reason first; measured again with that turned on
 #   thinking = "always"        cannot answer without reasoning; only measured so
@@ -48,6 +50,9 @@ params = 7_241_748_480
 id = "deepseek-ai/deepseek-coder-1.3b-instruct"
 [[model]]
 id = "GeneZC/MiniChat-3B"
+# Its template has no <s>, which its authors' code adds when it tokenizes the prompt.
+# Without it every answer is one symbol repeated, and every score is zero.
+add_bos = true
 [[model]]
 id = "01-ai/Yi-6B-Chat"
 
@@ -209,6 +214,10 @@ sparse = true
 id = "inclusionAI/Ling-mini-2.0"
 sparse = true
 trust_remote_code = true
+# Its config rotates half of each 128-wide head. transformers 5 moves that setting to
+# where vLLM 0.36.0's code for this model does not look, so it rotated all of it, and
+# every answer was noise.
+hf_overrides = { rotary_dim = 64 }
 [[model]]
 id = "LiquidAI/LFM2-8B-A1B"
 sparse = true

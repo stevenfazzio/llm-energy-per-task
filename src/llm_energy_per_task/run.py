@@ -120,17 +120,21 @@ class Engine:
 
     llm: object
     thinking: bool
+    # Used in place of the model's own template, when that one needs mending.
+    template: str | None = None
 
     def answer(self, prompts: list[str], max_tokens: int) -> list:
         from vllm import SamplingParams
 
         # Gemma marks its reasoning with special tokens, which are dropped unless kept.
         keep = {"skip_special_tokens": False} if self.thinking else {}
+        mended = {"chat_template": self.template} if self.template else {}
         return self.llm.chat(
             [[{"role": "user", "content": prompt}] for prompt in prompts],
             SamplingParams(temperature=0.0, max_tokens=max_tokens, **keep),
             use_tqdm=False,
             chat_template_kwargs={"enable_thinking": self.thinking},
+            **mended,
         )
 
     def text(self, result) -> str:
@@ -159,6 +163,7 @@ def load_engine(model: Model, thinking: bool = False) -> Engine:
     """Start the engine as every measurement uses it."""
     from vllm import LLM
 
+    overrides = {"hf_overrides": model.hf_overrides} if model.hf_overrides else {}
     llm = LLM(
         model=model.id,
         revision=model.revision,
@@ -173,9 +178,13 @@ def load_engine(model: Model, thinking: bool = False) -> Engine:
         seed=0,
         # Off by default offline; the count of preemptions comes from them.
         disable_log_stats=False,
+        **overrides,
     )
 
-    return Engine(llm, thinking)
+    template = None
+    if model.add_bos:
+        template = "{{ bos_token }}" + llm.get_tokenizer().chat_template
+    return Engine(llm, thinking, template)
 
 
 def measure(
@@ -278,6 +287,8 @@ def measure(
             "gpu_memory_utilization": GPU_MEMORY_UTILIZATION,
             "prefix_caching": False,
             "min_window_s": min_window_s,
+            **({"hf_overrides": model.hf_overrides} if model.hf_overrides else {}),
+            **({"add_bos": True} if model.add_bos else {}),
         },
         "load_seconds": load_seconds,
         "idle_watts": idle_watts,

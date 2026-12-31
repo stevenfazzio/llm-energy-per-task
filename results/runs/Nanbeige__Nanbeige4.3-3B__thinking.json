@@ -1,0 +1,48 @@
+{
+ "model": "Nanbeige/Nanbeige4.3-3B",
+ "revision": "1839e48bbb22c1991b1b7ff53122a26d981fc82d",
+ "released": "2026-12-08",
+ "params": 4169800704,
+ "thinking": true,
+ "measured": "2026-12-31T03:26:20+00:00",
+ "environment": {
+  "gpu": "NVIDIA L40S",
+  "driver": "595.112.13",
+  "energy_counter": true,
+  "vllm": "0.36.0",
+  "torch": "2.14.0+cu130",
+  "dtype": "bfloat16",
+  "max_model_len": 8192,
+  "max_num_seqs": 256,
+  "max_num_batched_tokens": 8192,
+  "gpu_memory_utilization": 0.92,
+  "prefix_caching": false,
+  "min_window_s": 30.0
+ },
+ "load_seconds": 66.78806440602057,
+ "idle_watts": 110.16307884869781,
+ "tasks": {
+  "maths": {
+   "metric": "accuracy",
+   "score": 0.981,
+   "also": {
+    "answer_line": 0.981
+   },
+   "items": 1000,
+   "max_tokens": 4096,
+   "joules_per_item": 50.88702799999714,
+   "energy_source": "counter",
+   "passes": 1,
+   "window_seconds": 163.31100983405486,
+   "counter_joules": 50887.02799999714,
+   "sampled_joules": 50823.63032134673,
+   "mean_watts": 311.59581985136793,
+   "peak_watts": 358.898,
+   "prompt_tokens_per_item": 94.064,
+   "output_tokens_per_item": 340.797,
+   "truncated": 0.001,
+   "preemptions_per_item": 0.0,
+   "cached_prompt_tokens": 0
+  }
+ }
+}

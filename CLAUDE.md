@@ -17,30 +17,59 @@ any task there was a time when only the biggest models could do it, and this
 dataset catches each line after that expensive beginning. The README says so
 under "Not every open model".
 
-## State (2026-12-30): a second run is prepared, and nothing is rented
+## State (2026-12-31): the second run is measured, and nothing is rented
 
-Steven approved `docs/next-run-plan.md` on 2026-12-30: three new tasks, 21 more
-models, thinking on for 16 models on `maths` and `code`, and October's tasks
-measured again on vLLM 0.36.0. Everything that needs no GPU is built. **Renting
-the pod needs its own yes**, with the price and the estimate.
+All 88 models on six tasks, and 16 with thinking on, ran on one pod on 2026-12-30
+(`9cnkcnu52gkapi`: one L40S, driver 595.112.13, vLLM 0.36.0, EPYC 7702). No model
+crashed. The results, exceptions and falls are in the README. The CSVs in `results/`
+are the new run's, and the `ai-trends` chart reads them from `main`, so **pushing
+them changes the live chart**: see "Next steps" first.
 
 What is where:
 
-- October's records moved to `results/2026-10/`. The CSVs in `results/` are
-  copies that the live `ai-trends` chart reads from `main`, so they stay until
-  the new run replaces them. `frontier.py --results results/2026-10` still
-  writes all four byte for byte.
-- The second run writes to `results/`, with answers compressed (`.jsonl.gz`).
-  A model measured with thinking on has `__thinking` after its slug.
+- October's records are in `results/2026-10/`. `frontier.py --results
+  results/2026-10` still writes its four CSVs.
+- The second run is in `results/`, with answers compressed (`.jsonl.gz`). A model
+  measured with thinking on has `__thinking` after its slug.
 - **Second labels on `intent` are settled: not used.** Steven judged his 100 on
   2026-12-30 and disagreed with Claude on 26, where 10 was the limit, so
   `data/tasks/intent_accepted.json` must not exist and the intent score is the
   old one. Do not reword the instructions and judge again until it passes. If
   better labels ever turn up, stored answers can be rescored without a GPU.
 - `code` has no score until `score_code.py` has run here, in Docker, and
-  `frontier.py` stops and says so. Never run those programs outside it.
+  `frontier.py` stops and says so. Never run those programs outside it. It took
+  about 40 minutes for 94 sets of answers, and already uses six cores: running two at
+  once risks false timeouts.
 
-What was learnt in preparing it:
+What the run taught:
+
+- **Read the answers behind any score near zero.** Ling-mini-2.0 and MiniChat-3B
+  each came back as pure noise with exit code 0. Both had a cause outside the model
+  and were fixed with a setting (`hf_overrides`, `add_bos`). The tiny SmolLMs' zeros
+  are real: they repeat October's.
+- **Noise with cut-off 1.00 on every task is the sign.** The causes were a rotary
+  setting that transformers 5 moved and vLLM still read from the old place, and a
+  chat template without the start token.
+- **The smallest models are held back by the machine, not the card,** and more so
+  here than in October. The README has the figures. The host's processor was not
+  recorded in October, so record it (`lscpu`) next time. A faster processor would
+  matter more for the smallest models than a faster card.
+- **Thinking was longer than the smoke run said:** a median of about 750 tokens an
+  answer on `maths` and 1,800 on `code`, against 284 to 513 and 1,250 to 1,654 for three
+  models on ten items. Qwen3.5-0.8B averaged 4,040 of the 4,096 allowed. So `code` was dropped
+  with thinking on for nine models, under the plan's 11.5-hour rule. That change
+  also moved the two models that always think to the front, with both tasks, and
+  Qwen3.5-2B and 4B to the back.
+- vLLM keeps its Triton kernel cache per model, so every model spent about 30
+  seconds compiling the same two kernels. `pod_run.sh` now sets one shared
+  `TRITON_CACHE_DIR`.
+- `uv sync` on the pod stalled near 1 MB/s on the largest wheels. Fetching those
+  with parallel `curl`, and checking them against the hashes in `uv.lock`, got past
+  it.
+- A copy loop that is still running overwrites `score_code.py`'s results with the
+  pod's unscored files. Stop it and see it gone before scoring.
+
+What was learnt in preparing it, before the run:
 
 - Two Claude judges, each reading blind, differed on 4 of the 100 labels where
   Steven and Claude differed on 26. Claude agreeing with itself says nothing
@@ -49,9 +78,6 @@ What was learnt in preparing it:
   0.92. `run.py` sets 0.92, which October's models are known to load with. If
   the references show many preemptions, that is the first setting to look at,
   before anything else is measured. Its wheels are built for CUDA 13.0.
-- **Untested until a pod runs it:** `get_metrics()` with `disable_log_stats=False`,
-  which counts preemptions, and thinking mode. Both were written from the
-  0.36.0 source. The smoke run has to cover them.
 - Some templates open `<think>` in the prompt (LFM2.5-2.6B, Qwen3.5, granite-4.2
   and others). `run.py` puts the mark back on the stored answer, or a cut-off
   thought would be scored as an answer. Gemma 4 marks thinking with special
@@ -61,9 +87,9 @@ What was learnt in preparing it:
   modelling files beside them were not read; vLLM has its own.
 - Nanbeige4.3-3B runs its 22 layers twice, so its energy per parameter will look
   about double.
-- 256 long answers at once may not fit in the card's memory for models without
-  grouped attention, such as Llama-2-7b. The plan's time estimate does not allow
-  for that, and the check after the five references is where it would show.
+- 256 long answers at once overfill the card for a few models without grouped
+  attention, Llama-2-7b above all, at 0.43 restarts an item on `code`. At 0.92 of the
+  card's memory it was rare enough to leave.
 
 ## State (2026-10-12)
 
@@ -210,7 +236,7 @@ billable: state the hourly price and the estimate, and wait for a yes. Give ever
 pod a guard that terminates it. The account carries other projects' spend, so
 count by pod, not by account total.
 
-Spent so far: **about $6.25**, by pod:
+Spent so far: **about $18.80**, by pod, so there is about $1 left:
 
 - `rm2ki4tybbbtyc`, the pilot: $0.37 billed. Secure cloud, 20 minutes on
   2026-10-11.
@@ -218,12 +244,19 @@ Spent so far: **about $6.25**, by pod:
   disk, alive 5.33 hours from 19:47 UTC on 2026-10-11. The billing API had
   posted $4.89 of it, for 4.43 hours, when this was written; `runpodctl
   billing pods --grouping podId` has the final figure.
+- `9cnkcnu52gkapi`, the second run: about $12.50. Secure cloud, $1.09/hr plus
+  disk, alive 11.4 hours from 16:33 UTC on 2026-12-30. $12.19 had been posted when
+  this was written.
 
 The guard is two timers, because nothing RunPod offers does it: `runpodctl pod
 create` has no terminate-after flag through 2.15.0 (the RunPod plugin's docs say
 it does), and neither has the MCP `create-pod`. The API's GraphQL input does
 define `terminateAfter`; that is untried. So `scripts/pod_guard.sh` runs on the
-pod and a `sleep && runpodctl pod delete` runs here. Terminating deletes the
+pod and a `sleep && runpodctl pod delete` runs here. **The local one would have failed
+on 2026-12-31:** `runpodctl` 2.12.0 calls `rest.runpod.io`, which had stopped
+resolving. The pod's own 1.14.15 calls `api.runpod.io`, which still did. The MCP
+`delete-pod` worked. Before relying on a local timer, check that `runpodctl pod list`
+answers, and check again near the end. Terminating deletes the
 pod's disk, so on a long run copy `results/` back as it goes.
 
 ## Running on a pod
@@ -253,6 +286,12 @@ What they do not say:
   that while the lid is open.
 
 ## Next steps
+
+**Publishing the second run** is the next step, and has to be done with the chart in
+one go. The new CSVs have six tasks, and by rule 13 of the README the chart's
+function-call line is now `toolchoice`, not `toolcall`. The site's loader names
+October's three tasks and ignores the rest, so it would go on working, but with
+`toolcall` for the function-call line and a note that quotes October's falls.
 
 The `ai-trends` chart is live and, since 2026-12-30, reads `results/matched.csv`:
 the headline line for each task, with the range across the five references

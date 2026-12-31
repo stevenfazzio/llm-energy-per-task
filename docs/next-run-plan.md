@@ -1,7 +1,16 @@
 # Plan for the next measuring run
 
-Status: agreed by Steven on 2026-12-30. Everything that needs no GPU is done.
-Nothing is rented, and renting needs a yes of its own.
+Status: **done on 2026-12-30**, in 11.4 hours for about $12.50. The results are in the
+README. What differed from this plan:
+
+- Thinking on `code` was measured for 7 of the 16 models, not all, under the 11.5-hour
+  rule below. The two models that always think went first and kept both tasks;
+  Qwen3.5-2B and 4B went last.
+- Ling-mini-2.0 and MiniChat-3B needed a setting changed and were measured again.
+- The headline reference got 52.5% on `maths`, 71% on `toolchoice` and 36% on `code`, so
+  all three tasks stayed, with the middle set of maths problems.
+
+The rest is the plan as it was agreed.
 
 What building it changed:
 

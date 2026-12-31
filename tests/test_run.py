@@ -39,6 +39,7 @@ class FakeLLM:
     engine_args: dict = {}
     calls: list = []
     params: list = []
+    templates: set = set()
     # What the prompt ends with, which some templates use to open the reasoning.
     prompt_end = "assistant\n"
     text = "<think>hm</think>card_arrival"
@@ -47,6 +48,7 @@ class FakeLLM:
         FakeLLM.engine_args = engine_args
         FakeLLM.calls = []
         FakeLLM.params = []
+        FakeLLM.templates = set()
 
     def get_metrics(self):
         # One answer pushed out of memory every batch, among counters that are not that.
@@ -54,9 +56,12 @@ class FakeLLM:
         return [types.SimpleNamespace(name="vllm:prompt_tokens", value=999), count]
 
     def get_tokenizer(self):
-        return types.SimpleNamespace(decode=lambda ids, skip_special_tokens: self.prompt_end)
+        return types.SimpleNamespace(
+            decode=lambda ids, skip_special_tokens: self.prompt_end, chat_template="its own"
+        )
 
-    def chat(self, conversations, params, use_tqdm, chat_template_kwargs):
+    def chat(self, conversations, params, use_tqdm, chat_template_kwargs, chat_template=None):
+        FakeLLM.templates.add(chat_template)
         FakeLLM.params.append(params)
         FakeLLM.calls.append((len(conversations), params.max_tokens, chat_template_kwargs))
         completion = types.SimpleNamespace(
@@ -130,6 +135,27 @@ def test_measure_builds_a_complete_record(fake_gpu):
     assert intent["metric"] == "names_intent"
     assert intent["also"] == {"first_line": intent["score"], "original_label": intent["score"]}
     assert record["tasks"]["toolcall"]["score"] == 0.0
+
+
+def test_a_setting_the_engine_misreads_is_handed_over_and_recorded(fake_gpu):
+    record, _ = run.measure(MODEL, ["toolcall"], limit=2, min_window_s=0.05)
+    assert "hf_overrides" not in FakeLLM.engine_args
+    assert "hf_overrides" not in record["environment"]
+
+    misread = replace(MODEL, hf_overrides={"rotary_dim": 64})
+    record, _ = run.measure(misread, ["toolcall"], limit=2, min_window_s=0.05)
+    assert FakeLLM.engine_args["hf_overrides"] == {"rotary_dim": 64}
+    assert record["environment"]["hf_overrides"] == {"rotary_dim": 64}
+
+
+def test_a_template_without_the_start_token_gets_it_and_the_record_says_so(fake_gpu):
+    record, _ = run.measure(MODEL, ["toolcall"], limit=2, min_window_s=0.05)
+    assert FakeLLM.templates == {None}
+    assert "add_bos" not in record["environment"]
+
+    record, _ = run.measure(replace(MODEL, add_bos=True), ["toolcall"], limit=2, min_window_s=0.05)
+    assert FakeLLM.templates == {"{{ bos_token }}its own"}
+    assert record["environment"]["add_bos"] is True
 
 
 def test_reasoning_has_its_own_limits_and_keeps_the_marks_it_is_known_by(fake_gpu, monkeypatch):
